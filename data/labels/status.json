@@ -1,46 +1,46 @@
 {
-  "menuCapturedAtUTC": "2026-11-28T19:18:04.555514+00:00",
-  "lastCheckedUTC": "2026-11-29T06:24:45.125292+00:00",
-  "totalDishEntries": 13439,
-  "withRecentLabels": 13439,
-  "withIngredientsField": 12627,
-  "labelCoveragePercent": 100.0,
+  "menuCapturedAtUTC": "2026-11-29T07:39:01.411334+00:00",
+  "lastCheckedUTC": "2026-11-29T07:54:14.978029+00:00",
+  "totalDishEntries": 13314,
+  "withRecentLabels": 12223,
+  "withIngredientsField": 11465,
+  "labelCoveragePercent": 91.81,
   "byVenue": [
     {
       "venue": "Square",
       "venueId": "11",
-      "total": 440,
-      "withLabels": 440
+      "total": 417,
+      "withLabels": 417
     },
     {
       "venue": "Park Eat Food",
       "venueId": "1",
-      "total": 1910,
-      "withLabels": 1910
+      "total": 1907,
+      "withLabels": 1907
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
-      "total": 1558,
-      "withLabels": 1558
+      "total": 1559,
+      "withLabels": 1381
     },
     {
       "venue": "Wantage",
       "venueId": "15",
       "total": 911,
-      "withLabels": 911
+      "withLabels": 888
     },
     {
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 371,
-      "withLabels": 371
+      "withLabels": 343
     },
     {
       "venue": "Park House",
       "venueId": "12",
-      "total": 286,
-      "withLabels": 286
+      "total": 291,
+      "withLabels": 247
     },
     {
       "venue": "Street Food Markets",
@@ -51,20 +51,20 @@
     {
       "venue": "Greenlands Bar",
       "venueId": "2",
-      "total": 369,
-      "withLabels": 369
+      "total": 307,
+      "withLabels": 272
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
-      "total": 979,
-      "withLabels": 979
+      "total": 939,
+      "withLabels": 813
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2681,
-      "withLabels": 2681
+      "withLabels": 2298
     },
     {
       "venue": "Library Cafe",
@@ -105,13 +105,13 @@
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
-      "total": 1929,
-      "withLabels": 1929
+      "total": 1926,
+      "withLabels": 1652
     }
   ],
   "lastBatch": {
-    "attempted": 0,
-    "newLabels": 0,
+    "attempted": 350,
+    "newLabels": 350,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
