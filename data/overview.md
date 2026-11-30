@@ -1,27 +1,27 @@
 # University of Reading: NetNutrition menu overview
 
-**Actual data-derived snapshot.** Captured at 2026-11-29T19:18:09.572313+00:00
+**Actual data-derived snapshot.** Captured at 2026-11-30T08:00:18.689969+00:00
 This is a small companion to the full menu JSON for retrieval-limited readers.
 
 - Locations: **17**
-- Published menus: **205**
-- Menu dish entries: **13314**
-- Unique dishes (distinct displayed names): **1454**
+- Published menus: **203**
+- Menu dish entries: **13217**
+- Unique dishes (distinct displayed names): **1409**
 - Extraction status: **success** (0 errors)
-- Published menu dates: Sunday, November 29, 2026 to Saturday, December 5, 2026
+- Published menu dates: Monday, November 30, 2026 to Sunday, December 6, 2026
 
 | Location | Menus | Dish entries |
 | --- | ---: | ---: |
 | Square | 5 | 417 |
-| Park Eat Food | 29 | 1907 |
-| St Patrick's | 21 | 1559 |
+| Park Eat Food | 29 | 1908 |
+| St Patrick's | 21 | 1560 |
 | Wantage | 17 | 911 |
 | Dairy Bar | 17 | 371 |
-| Park House | 13 | 291 |
+| Park House | 14 | 296 |
 | Street Food Markets | 0 | 0 |
-| Greenlands Bar | 10 | 307 |
-| Greenlands Heyworth | 23 | 939 |
-| Greenlands Hospitality and Events | 14 | 2681 |
+| Greenlands Bar | 7 | 245 |
+| Greenlands Heyworth | 23 | 898 |
+| Greenlands Hospitality and Events | 14 | 2680 |
 | Library Cafe | 5 | 570 |
 | Dol.che Vita | 5 | 465 |
 | HBS Cafe (Whiteknights) | 5 | 380 |

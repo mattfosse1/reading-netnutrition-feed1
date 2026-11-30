@@ -1,21 +1,21 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-11-29T19:18:09.572313+00:00",
+  "capturedAtUTC": "2026-11-30T08:00:18.689969+00:00",
   "status": "success",
   "venuesFound": 17,
-  "menus": 205,
-  "dishEntries": 13314,
-  "uniqueDishes": 1454,
+  "menus": 203,
+  "dishEntries": 13217,
+  "uniqueDishes": 1409,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Sunday, November 29, 2026",
     "Monday, November 30, 2026",
     "Tuesday, December 1, 2026",
     "Wednesday, December 2, 2026",
     "Thursday, December 3, 2026",
     "Friday, December 4, 2026",
-    "Saturday, December 5, 2026"
+    "Saturday, December 5, 2026",
+    "Sunday, December 6, 2026"
   ],
   "locations": [
     {
@@ -26,12 +26,12 @@
     {
       "name": "Park Eat Food",
       "menus": 29,
-      "dishEntries": 1907
+      "dishEntries": 1908
     },
     {
       "name": "St Patrick's",
       "menus": 21,
-      "dishEntries": 1559
+      "dishEntries": 1560
     },
     {
       "name": "Wantage",
@@ -45,8 +45,8 @@
     },
     {
       "name": "Park House",
-      "menus": 13,
-      "dishEntries": 291
+      "menus": 14,
+      "dishEntries": 296
     },
     {
       "name": "Street Food Markets",
@@ -55,18 +55,18 @@
     },
     {
       "name": "Greenlands Bar",
-      "menus": 10,
-      "dishEntries": 307
+      "menus": 7,
+      "dishEntries": 245
     },
     {
       "name": "Greenlands Heyworth",
       "menus": 23,
-      "dishEntries": 939
+      "dishEntries": 898
     },
     {
       "name": "Greenlands Hospitality and Events",
       "menus": 14,
-      "dishEntries": 2681
+      "dishEntries": 2680
     },
     {
       "name": "Library Cafe",
