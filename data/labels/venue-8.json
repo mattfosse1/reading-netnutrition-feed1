@@ -1142,5 +1142,49 @@
     "labelText": "Pulled Brisket & Barkham Blue Ciabatta Nutrition Typical values per 100g per Ciabatta Energy kJ 1413 3786 Energy kcal 337.42 904.30 Protein 15.54g 41.66g Fat 20.21g 54.16g of which saturates 7.93g 21.26g Carbohydrate 25.30g 67.81g of which sugars 1.06g 2.84g Salt 1.62g 4.35g of which sodium 0.65g 1.74g Vitamins and Minerals Ingredients: Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Brisket : Boneless : Flat (W), Cheese : Blue : Barkham : Village Maid, Mayonnaise : Vegan : 10LT, Spinach : Baby : pre-packed (Baby Spinach : pre-packed), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Flour : Plain (flour (**Wheat**, calcium carbonate, niacin, iron, folic acid, thiamine).), Onions : Red (W), Buttermilk (Skimmed **Milk**, Skimmed **Milk** Powder, **Milk** Proteins, Starter Culture.), Sour Cream (Skimmed **Milk**, Cream (**Milk**), Bacterial Starter Culture), Chives (W) (Chives), Chillies : Green (W) (Chillies : Green), Lemon : Juice (Lemon Juice from Concentrate, Lemon Oil, Preservative (Potassium **Metabisulphite** ).), Parsley : Flat Leaf (Parsley : Flat Leaf), Cayenne Pepper (Cayenne Pepper.), Garlic : Peeled (W) (Garlic : Peeled), Dill (W) (Dill), Maldon Sea Salt (W, B) (Salt), Pepper : Black : Whole (Black Pepper.) Contains: Cereals containing gluten, Milk, Mustard, Sulphur Dioxide and Sulphites, Wheat",
     "ingredients": "Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Brisket : Boneless : Flat (W), Cheese : Blue : Barkham : Village Maid, Mayonnaise : Vegan : 10LT, Spinach : Baby : pre-packed (Baby Spinach : pre-packed), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Flour : Plain (flour (**Wheat**, calcium carbonate, niacin, iron, folic acid, thiamine).), Onions : Red (W), Buttermilk (Skimmed **Milk**, Skimmed **Milk** Powder, **Milk** Proteins, Starter Culture.), Sour Cream (Skimmed **Milk**, Cream (**Milk**), Bacterial Starter Culture), Chives (W) (Chives), Chillies : Green (W) (Chillies : Green), Lemon : Juice (Lemon Juice from Concentrate, Lemon Oil, Preservative (Potassium **Metabisulphite** ).), Parsley : Flat Leaf (Parsley : Flat Leaf), Cayenne Pepper (Cayenne Pepper.), Garlic : Peeled (W) (Garlic : Peeled), Dill (W) (Dill), Maldon Sea Salt (W, B) (Salt), Pepper : Black : Whole (Black Pepper.)",
     "contains": "Cereals containing gluten, Milk, Mustard, Sulphur Dioxide and Sulphites, Wheat"
+  },
+  "4992806": {
+    "id": "4992806",
+    "venueId": "8",
+    "dish": "Bacon & Egg Ciabatta",
+    "dateText": "Monday, December 7, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-01T19:24:42.062904+00:00",
+    "labelText": "Bacon & Egg Ciabatta Nutrition Typical values per 100g per Ea. Energy kJ 865 2897 Energy kcal 206.56 691.98 Protein 8.62g 28.88g Fat 12.03g 40.31g of which saturates 2.92g 9.77g Carbohydrate 17.33g 58.06g of which sugars 0.32g 1.08g Salt 1.64g 5.51g of which sodium 0.66g 2.20g Vitamins and Minerals Ingredients: Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Bacon : Streaky : UK : Unsmoked, Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life Contains: Cereals containing gluten, Eggs, Wheat",
+    "ingredients": "Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Bacon : Streaky : UK : Unsmoked, Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life",
+    "contains": "Cereals containing gluten, Eggs, Wheat"
+  },
+  "4992807": {
+    "id": "4992807",
+    "venueId": "8",
+    "dish": "Bacon & Egg Ciabatta GA",
+    "dateText": "Monday, December 7, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-01T19:24:42.698353+00:00",
+    "labelText": "Bacon & Egg Ciabatta GA Nutrition Typical values per 100g per recipe Energy kJ 972 3887 Energy kcal 232.07 928.30 Protein 8.16g 32.64g Fat 12.58g 50.32g of which saturates 2.64g 10.54g Carbohydrate 19.00g 76.00g of which sugars 2.30g 9.20g Salt 1.30g 5.20g of which sodium 0.52g 2.08g Vitamins and Minerals Ingredients: Ciabatta : Brown : Gluten Alternative, Bacon : Streaky : UK : Unsmoked, Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life Contains: Eggs, Soy",
+    "ingredients": "Ciabatta : Brown : Gluten Alternative, Bacon : Streaky : UK : Unsmoked, Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life",
+    "contains": "Eggs, Soy"
+  },
+  "4992808": {
+    "id": "4992808",
+    "venueId": "8",
+    "dish": "Bacon Ciabatta",
+    "dateText": "Monday, December 7, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-01T19:24:43.332991+00:00",
+    "labelText": "Bacon Ciabatta Nutrition Typical values per 100g per Ea. Energy kJ 1075 2527 Energy kcal 256.83 603.55 Protein 12.29g 28.88g Fat 12.90g 30.31g of which saturates 3.86g 9.07g Carbohydrate 24.71g 58.06g of which sugars 0.46g 1.08g Salt 2.34g 5.51g of which sodium 0.94g 2.20g Vitamins and Minerals Ingredients: Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Bacon : Streaky : UK : Unsmoked Contains: Cereals containing gluten, Wheat",
+    "ingredients": "Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Bacon : Streaky : UK : Unsmoked",
+    "contains": "Cereals containing gluten, Wheat"
+  },
+  "4992809": {
+    "id": "4992809",
+    "venueId": "8",
+    "dish": "Bacon Ciabatta GA",
+    "dateText": "Monday, December 7, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-01T19:24:43.965402+00:00",
+    "labelText": "Bacon Ciabatta GA Nutrition Typical values per 100g per recipe Energy kJ 1161 2323 Energy kcal 277.37 554.73 Protein 12.92g 25.84g Fat 15.46g 30.92g of which saturates 4.42g 8.84g Carbohydrate 19.00g 38.00g of which sugars 2.30g 4.60g Salt 2.14g 4.28g of which sodium 0.86g 1.71g Vitamins and Minerals Ingredients: Ciabatta : Brown : Gluten Alternative, Bacon : Streaky : UK : Unsmoked Contains: Soy",
+    "ingredients": "Ciabatta : Brown : Gluten Alternative, Bacon : Streaky : UK : Unsmoked",
+    "contains": "Soy"
   }
 }
