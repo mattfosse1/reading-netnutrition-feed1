@@ -1,42 +1,42 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-01T20:27:29.240549+00:00",
+  "capturedAtUTC": "2026-12-02T08:54:28.318783+00:00",
   "status": "success",
   "venuesFound": 17,
   "menus": 203,
-  "dishEntries": 13206,
-  "uniqueDishes": 1404,
+  "dishEntries": 13365,
+  "uniqueDishes": 1410,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Tuesday, December 1, 2026",
     "Wednesday, December 2, 2026",
     "Thursday, December 3, 2026",
     "Friday, December 4, 2026",
     "Saturday, December 5, 2026",
     "Sunday, December 6, 2026",
-    "Monday, December 7, 2026"
+    "Monday, December 7, 2026",
+    "Tuesday, December 8, 2026"
   ],
   "locations": [
     {
       "name": "Square",
       "menus": 5,
-      "dishEntries": 417
+      "dishEntries": 420
     },
     {
       "name": "Park Eat Food",
       "menus": 29,
-      "dishEntries": 1906
+      "dishEntries": 1905
     },
     {
       "name": "St Patrick's",
       "menus": 21,
-      "dishEntries": 1557
+      "dishEntries": 1556
     },
     {
       "name": "Wantage",
       "menus": 17,
-      "dishEntries": 910
+      "dishEntries": 911
     },
     {
       "name": "Dairy Bar",
@@ -101,7 +101,7 @@
     {
       "name": "Reading Hospitality & Events",
       "menus": 21,
-      "dishEntries": 1924
+      "dishEntries": 2081
     }
   ],
   "extractionErrors": [],
