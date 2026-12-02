@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-02T14:41:01.408634+00:00",
-  "lastCheckedUTC": "2026-12-02T15:50:00.326055+00:00",
+  "lastCheckedUTC": "2026-12-02T18:31:53.038844+00:00",
   "totalDishEntries": 13365,
-  "withRecentLabels": 12151,
-  "withIngredientsField": 11390,
-  "labelCoveragePercent": 90.92,
+  "withRecentLabels": 12501,
+  "withIngredientsField": 11740,
+  "labelCoveragePercent": 93.54,
   "byVenue": [
     {
       "venue": "Square",
@@ -64,7 +64,7 @@
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2680,
-      "withLabels": 2304
+      "withLabels": 2654
     },
     {
       "venue": "Library Cafe",
