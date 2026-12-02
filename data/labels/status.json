@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-02T14:41:01.408634+00:00",
-  "lastCheckedUTC": "2026-12-02T18:31:53.038844+00:00",
+  "menuCapturedAtUTC": "2026-12-02T20:23:44.343785+00:00",
+  "lastCheckedUTC": "2026-12-02T20:41:34.595809+00:00",
   "totalDishEntries": 13365,
-  "withRecentLabels": 12501,
-  "withIngredientsField": 11740,
-  "labelCoveragePercent": 93.54,
+  "withRecentLabels": 12851,
+  "withIngredientsField": 12058,
+  "labelCoveragePercent": 96.15,
   "byVenue": [
     {
       "venue": "Square",
@@ -64,37 +64,37 @@
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2680,
-      "withLabels": 2654
+      "withLabels": 2680
     },
     {
       "venue": "Library Cafe",
       "venueId": "5",
       "total": 570,
-      "withLabels": 456
+      "withLabels": 570
     },
     {
       "venue": "Dol.che Vita",
       "venueId": "6",
       "total": 465,
-      "withLabels": 372
+      "withLabels": 465
     },
     {
       "venue": "HBS Cafe (Whiteknights)",
       "venueId": "7",
       "total": 380,
-      "withLabels": 304
+      "withLabels": 380
     },
     {
       "venue": "Wilderness Kitchen",
       "venueId": "8",
       "total": 130,
-      "withLabels": 104
+      "withLabels": 130
     },
     {
       "venue": "Enterprise",
       "venueId": "9",
       "total": 225,
-      "withLabels": 180
+      "withLabels": 195
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
