@@ -1,42 +1,42 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-02T20:23:44.343785+00:00",
+  "capturedAtUTC": "2026-12-03T09:01:03.284331+00:00",
   "status": "success",
   "venuesFound": 17,
-  "menus": 203,
-  "dishEntries": 13365,
-  "uniqueDishes": 1410,
+  "menus": 204,
+  "dishEntries": 13383,
+  "uniqueDishes": 1412,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Wednesday, December 2, 2026",
     "Thursday, December 3, 2026",
     "Friday, December 4, 2026",
     "Saturday, December 5, 2026",
     "Sunday, December 6, 2026",
     "Monday, December 7, 2026",
-    "Tuesday, December 8, 2026"
+    "Tuesday, December 8, 2026",
+    "Wednesday, December 9, 2026"
   ],
   "locations": [
     {
       "name": "Square",
       "menus": 5,
-      "dishEntries": 420
+      "dishEntries": 397
     },
     {
       "name": "Park Eat Food",
       "menus": 29,
-      "dishEntries": 1905
+      "dishEntries": 1908
     },
     {
       "name": "St Patrick's",
       "menus": 21,
-      "dishEntries": 1556
+      "dishEntries": 1557
     },
     {
       "name": "Wantage",
       "menus": 17,
-      "dishEntries": 911
+      "dishEntries": 912
     },
     {
       "name": "Dairy Bar",
@@ -50,8 +50,8 @@
     },
     {
       "name": "Street Food Markets",
-      "menus": 0,
-      "dishEntries": 0
+      "menus": 1,
+      "dishEntries": 10
     },
     {
       "name": "Greenlands Bar",
@@ -60,8 +60,8 @@
     },
     {
       "name": "Greenlands Heyworth",
-      "menus": 23,
-      "dishEntries": 895
+      "menus": 22,
+      "dishEntries": 896
     },
     {
       "name": "Greenlands Hospitality and Events",
@@ -100,8 +100,8 @@
     },
     {
       "name": "Reading Hospitality & Events",
-      "menus": 21,
-      "dishEntries": 2081
+      "menus": 22,
+      "dishEntries": 2106
     }
   ],
   "extractionErrors": [],

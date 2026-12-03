@@ -1,26 +1,26 @@
 # University of Reading: NetNutrition menu overview
 
-**Actual data-derived snapshot.** Captured at 2026-12-02T20:23:44.343785+00:00
+**Actual data-derived snapshot.** Captured at 2026-12-03T09:01:03.284331+00:00
 This is a small companion to the full menu JSON for retrieval-limited readers.
 
 - Locations: **17**
-- Published menus: **203**
-- Menu dish entries: **13365**
-- Unique dishes (distinct displayed names): **1410**
+- Published menus: **204**
+- Menu dish entries: **13383**
+- Unique dishes (distinct displayed names): **1412**
 - Extraction status: **success** (0 errors)
-- Published menu dates: Wednesday, December 2, 2026 to Tuesday, December 8, 2026
+- Published menu dates: Thursday, December 3, 2026 to Wednesday, December 9, 2026
 
 | Location | Menus | Dish entries |
 | --- | ---: | ---: |
-| Square | 5 | 420 |
-| Park Eat Food | 29 | 1905 |
-| St Patrick's | 21 | 1556 |
-| Wantage | 17 | 911 |
+| Square | 5 | 397 |
+| Park Eat Food | 29 | 1908 |
+| St Patrick's | 21 | 1557 |
+| Wantage | 17 | 912 |
 | Dairy Bar | 17 | 371 |
 | Park House | 14 | 296 |
-| Street Food Markets | 0 | 0 |
+| Street Food Markets | 1 | 10 |
 | Greenlands Bar | 7 | 245 |
-| Greenlands Heyworth | 23 | 895 |
+| Greenlands Heyworth | 22 | 896 |
 | Greenlands Hospitality and Events | 14 | 2680 |
 | Library Cafe | 5 | 570 |
 | Dol.che Vita | 5 | 465 |
@@ -28,7 +28,7 @@ This is a small companion to the full menu JSON for retrieval-limited readers.
 | Wilderness Kitchen | 10 | 130 |
 | Enterprise | 5 | 225 |
 | Cafe No.1 at Thames Valley Science Park | 5 | 235 |
-| Reading Hospitality & Events | 21 | 2081 |
+| Reading Hospitality & Events | 22 | 2106 |
 
 **Important:** Counts refer to menu appearances, not distinct recipes.
 This is not a full-dish analysis. Do not claim to have inspected
