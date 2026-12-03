@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-03T20:21:48.174788+00:00",
-  "lastCheckedUTC": "2026-12-03T21:34:12.186515+00:00",
+  "lastCheckedUTC": "2026-12-03T23:18:35.154370+00:00",
   "totalDishEntries": 13383,
-  "withRecentLabels": 12982,
-  "withIngredientsField": 12191,
-  "labelCoveragePercent": 97.0,
+  "withRecentLabels": 13332,
+  "withIngredientsField": 12521,
+  "labelCoveragePercent": 99.62,
   "byVenue": [
     {
       "venue": "Square",
@@ -94,19 +94,19 @@
       "venue": "Enterprise",
       "venueId": "9",
       "total": 225,
-      "withLabels": 180
+      "withLabels": 225
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
       "total": 235,
-      "withLabels": 188
+      "withLabels": 235
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2106,
-      "withLabels": 1807
+      "withLabels": 2065
     }
   ],
   "lastBatch": {
