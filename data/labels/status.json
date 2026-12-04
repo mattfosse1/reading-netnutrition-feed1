@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-03T20:21:48.174788+00:00",
-  "lastCheckedUTC": "2026-12-03T23:18:35.154370+00:00",
+  "lastCheckedUTC": "2026-12-04T01:39:57.715781+00:00",
   "totalDishEntries": 13383,
-  "withRecentLabels": 13332,
-  "withIngredientsField": 12521,
-  "labelCoveragePercent": 99.62,
+  "withRecentLabels": 13373,
+  "withIngredientsField": 12562,
+  "labelCoveragePercent": 99.93,
   "byVenue": [
     {
       "venue": "Square",
@@ -106,13 +106,24 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2106,
-      "withLabels": 2065
+      "withLabels": 2106
     }
   ],
   "lastBatch": {
-    "attempted": 350,
-    "newLabels": 350,
-    "errors": []
+    "attempted": 51,
+    "newLabels": 41,
+    "errors": [
+      "Street Food Markets / 4936504: RuntimeError: Empty or unrecognised nutrition label",
+      "Street Food Markets / 4936509: RuntimeError: Empty or unrecognised nutrition label",
+      "Street Food Markets / 4936493: RuntimeError: Empty or unrecognised nutrition label",
+      "Street Food Markets / 4936501: RuntimeError: Empty or unrecognised nutrition label",
+      "Street Food Markets / 4936511: RuntimeError: Empty or unrecognised nutrition label",
+      "Street Food Markets / 4936512: RuntimeError: Empty or unrecognised nutrition label",
+      "Street Food Markets / 4936513: RuntimeError: Empty or unrecognised nutrition label",
+      "Street Food Markets / 4936514: RuntimeError: Empty or unrecognised nutrition label",
+      "Street Food Markets / 4936515: RuntimeError: Empty or unrecognised nutrition label",
+      "Street Food Markets / 4936516: RuntimeError: Empty or unrecognised nutrition label"
+    ]
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
 }
