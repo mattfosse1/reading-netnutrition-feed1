@@ -1,129 +1,118 @@
 {
-  "menuCapturedAtUTC": "2026-12-03T20:21:48.174788+00:00",
-  "lastCheckedUTC": "2026-12-04T01:39:57.715781+00:00",
-  "totalDishEntries": 13383,
-  "withRecentLabels": 13373,
-  "withIngredientsField": 12562,
-  "labelCoveragePercent": 99.93,
+  "menuCapturedAtUTC": "2026-12-04T07:49:50.274638+00:00",
+  "lastCheckedUTC": "2026-12-04T08:02:56.153101+00:00",
+  "totalDishEntries": 13375,
+  "withRecentLabels": 11510,
+  "withIngredientsField": 10808,
+  "labelCoveragePercent": 86.06,
   "byVenue": [
     {
       "venue": "Square",
       "venueId": "11",
-      "total": 397,
-      "withLabels": 397
+      "total": 378,
+      "withLabels": 378
     },
     {
       "venue": "Park Eat Food",
       "venueId": "1",
-      "total": 1908,
-      "withLabels": 1908
+      "total": 1907,
+      "withLabels": 1787
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
-      "total": 1557,
-      "withLabels": 1557
+      "total": 1555,
+      "withLabels": 1334
     },
     {
       "venue": "Wantage",
       "venueId": "15",
-      "total": 912,
-      "withLabels": 912
+      "total": 911,
+      "withLabels": 742
     },
     {
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 371,
-      "withLabels": 371
+      "withLabels": 308
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 296,
-      "withLabels": 296
+      "withLabels": 252
     },
     {
       "venue": "Street Food Markets",
       "venueId": "13",
-      "total": 10,
-      "withLabels": 0
+      "total": 20,
+      "withLabels": 10
     },
     {
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 245
+      "withLabels": 210
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
-      "total": 896,
-      "withLabels": 896
+      "total": 894,
+      "withLabels": 768
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2680,
-      "withLabels": 2680
+      "withLabels": 2297
     },
     {
       "venue": "Library Cafe",
       "venueId": "5",
       "total": 570,
-      "withLabels": 570
+      "withLabels": 456
     },
     {
       "venue": "Dol.che Vita",
       "venueId": "6",
       "total": 465,
-      "withLabels": 465
+      "withLabels": 372
     },
     {
       "venue": "HBS Cafe (Whiteknights)",
       "venueId": "7",
       "total": 380,
-      "withLabels": 380
+      "withLabels": 304
     },
     {
       "venue": "Wilderness Kitchen",
       "venueId": "8",
       "total": 130,
-      "withLabels": 130
+      "withLabels": 104
     },
     {
       "venue": "Enterprise",
       "venueId": "9",
       "total": 225,
-      "withLabels": 225
+      "withLabels": 180
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
       "total": 235,
-      "withLabels": 235
+      "withLabels": 188
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
-      "total": 2106,
-      "withLabels": 2106
+      "total": 2113,
+      "withLabels": 1820
     }
   ],
   "lastBatch": {
-    "attempted": 51,
-    "newLabels": 41,
-    "errors": [
-      "Street Food Markets / 4936504: RuntimeError: Empty or unrecognised nutrition label",
-      "Street Food Markets / 4936509: RuntimeError: Empty or unrecognised nutrition label",
-      "Street Food Markets / 4936493: RuntimeError: Empty or unrecognised nutrition label",
-      "Street Food Markets / 4936501: RuntimeError: Empty or unrecognised nutrition label",
-      "Street Food Markets / 4936511: RuntimeError: Empty or unrecognised nutrition label",
-      "Street Food Markets / 4936512: RuntimeError: Empty or unrecognised nutrition label",
-      "Street Food Markets / 4936513: RuntimeError: Empty or unrecognised nutrition label",
-      "Street Food Markets / 4936514: RuntimeError: Empty or unrecognised nutrition label",
-      "Street Food Markets / 4936515: RuntimeError: Empty or unrecognised nutrition label",
-      "Street Food Markets / 4936516: RuntimeError: Empty or unrecognised nutrition label"
-    ]
+    "attempted": 350,
+    "newLabels": 350,
+    "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
 }
