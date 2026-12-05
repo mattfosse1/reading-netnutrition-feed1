@@ -1,37 +1,37 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-04T19:30:40.423530+00:00",
+  "capturedAtUTC": "2026-12-05T07:39:02.761879+00:00",
   "status": "success",
   "venuesFound": 17,
-  "menus": 205,
-  "dishEntries": 13375,
-  "uniqueDishes": 1411,
+  "menus": 207,
+  "dishEntries": 13367,
+  "uniqueDishes": 1413,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Friday, December 4, 2026",
     "Saturday, December 5, 2026",
     "Sunday, December 6, 2026",
     "Monday, December 7, 2026",
     "Tuesday, December 8, 2026",
     "Wednesday, December 9, 2026",
-    "Thursday, December 10, 2026"
+    "Thursday, December 10, 2026",
+    "Friday, December 11, 2026"
   ],
   "locations": [
     {
       "name": "Square",
       "menus": 5,
-      "dishEntries": 378
+      "dishEntries": 357
     },
     {
       "name": "Park Eat Food",
       "menus": 29,
-      "dishEntries": 1907
+      "dishEntries": 1903
     },
     {
       "name": "St Patrick's",
       "menus": 21,
-      "dishEntries": 1555
+      "dishEntries": 1553
     },
     {
       "name": "Wantage",
@@ -50,8 +50,8 @@
     },
     {
       "name": "Street Food Markets",
-      "menus": 2,
-      "dishEntries": 20
+      "menus": 3,
+      "dishEntries": 30
     },
     {
       "name": "Greenlands Bar",
@@ -66,7 +66,7 @@
     {
       "name": "Greenlands Hospitality and Events",
       "menus": 14,
-      "dishEntries": 2680
+      "dishEntries": 2681
     },
     {
       "name": "Library Cafe",
@@ -100,8 +100,8 @@
     },
     {
       "name": "Reading Hospitality & Events",
-      "menus": 23,
-      "dishEntries": 2113
+      "menus": 24,
+      "dishEntries": 2121
     }
   ],
   "extractionErrors": [],
