@@ -1,26 +1,26 @@
 # University of Reading: NetNutrition menu overview
 
-**Actual data-derived snapshot.** Captured at 2026-12-05T19:17:52.239986+00:00
+**Actual data-derived snapshot.** Captured at 2026-12-06T07:37:35.768891+00:00
 This is a small companion to the full menu JSON for retrieval-limited readers.
 
 - Locations: **17**
-- Published menus: **207**
-- Menu dish entries: **13367**
-- Unique dishes (distinct displayed names): **1413**
+- Published menus: **206**
+- Menu dish entries: **13334**
+- Unique dishes (distinct displayed names): **1420**
 - Extraction status: **success** (0 errors)
-- Published menu dates: Saturday, December 5, 2026 to Friday, December 11, 2026
+- Published menu dates: Sunday, December 6, 2026 to Saturday, December 12, 2026
 
 | Location | Menus | Dish entries |
 | --- | ---: | ---: |
 | Square | 5 | 357 |
-| Park Eat Food | 29 | 1903 |
-| St Patrick's | 21 | 1553 |
-| Wantage | 17 | 911 |
+| Park Eat Food | 29 | 1899 |
+| St Patrick's | 21 | 1554 |
+| Wantage | 16 | 880 |
 | Dairy Bar | 17 | 371 |
 | Park House | 14 | 296 |
 | Street Food Markets | 3 | 30 |
 | Greenlands Bar | 7 | 245 |
-| Greenlands Heyworth | 21 | 894 |
+| Greenlands Heyworth | 21 | 895 |
 | Greenlands Hospitality and Events | 14 | 2681 |
 | Library Cafe | 5 | 570 |
 | Dol.che Vita | 5 | 465 |
