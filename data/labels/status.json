@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-05T19:17:52.239986+00:00",
-  "lastCheckedUTC": "2026-12-06T06:26:17.293343+00:00",
-  "totalDishEntries": 13367,
-  "withRecentLabels": 13367,
-  "withIngredientsField": 12557,
-  "labelCoveragePercent": 100.0,
+  "menuCapturedAtUTC": "2026-12-06T07:37:35.768891+00:00",
+  "lastCheckedUTC": "2026-12-06T07:54:17.046475+00:00",
+  "totalDishEntries": 13334,
+  "withRecentLabels": 12261,
+  "withIngredientsField": 11500,
+  "labelCoveragePercent": 91.95,
   "byVenue": [
     {
       "venue": "Square",
@@ -15,32 +15,32 @@
     {
       "venue": "Park Eat Food",
       "venueId": "1",
-      "total": 1903,
-      "withLabels": 1903
+      "total": 1899,
+      "withLabels": 1899
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
-      "total": 1553,
-      "withLabels": 1553
+      "total": 1554,
+      "withLabels": 1372
     },
     {
       "venue": "Wantage",
       "venueId": "15",
-      "total": 911,
-      "withLabels": 911
+      "total": 880,
+      "withLabels": 880
     },
     {
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 371,
-      "withLabels": 371
+      "withLabels": 343
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 296,
-      "withLabels": 296
+      "withLabels": 252
     },
     {
       "venue": "Street Food Markets",
@@ -52,19 +52,19 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 245
+      "withLabels": 210
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
-      "total": 894,
-      "withLabels": 894
+      "total": 895,
+      "withLabels": 768
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2681,
-      "withLabels": 2681
+      "withLabels": 2298
     },
     {
       "venue": "Library Cafe",
@@ -106,12 +106,12 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2121,
-      "withLabels": 2121
+      "withLabels": 1847
     }
   ],
   "lastBatch": {
-    "attempted": 0,
-    "newLabels": 0,
+    "attempted": 350,
+    "newLabels": 350,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
