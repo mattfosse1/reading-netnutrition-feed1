@@ -3903,5 +3903,181 @@
     "labelText": "American Melt Burger GA Nutrition Typical values per 100g per Portion Energy kJ 901 3423 Energy kcal 215.18 817.67 Protein 11.58g 44.00g Fat 11.67g 44.34g of which saturates 5.85g 22.24g Carbohydrate 15.52g 58.99g of which sugars 4.40g 16.71g Salt 0.75g 2.87g of which sodium 0.30g 1.15g Vitamins and Minerals Ingredients: Minced Beef : 85% : UK (W), Milk : Semi Skimmed (Semi Skimmed **Milk**), Bread : Burger : Bun : GF (Sourdough 25% (Rice Flour, Water), Water, Rice Starch, Maize Starch, Millet Flour, Vegetable Fibre (Psyllium), Sugar, Thickener: Hydroxypropyl Methyl Cellulose, **Lupin** Protein, Sunflower Oil, Yeast, Salt, Emulsifier: Mono- and Diglycerides of Fatty Acids, Flavour), Mushrooms : Chestnut (W) (Mushrooms : Chestnut), Onions : Red (W) (Onions : Red), Cheese : Smoked : Applewood (Cheddar Cheese (**Milk**), Smoke Flavouring, Paprika.), Onions : Large (W) (Onions : Large), Tomato : Ketchup (W) (Fruit (242g per 100g: tomatoes, surplus pears/apples), sugar, spirit vinegar, salt, preservative (potassium sorbate), spices.), Mustard : American, Gherkin : Large (W) (Gherkins, water, spirit vinegar, glucose-fructose-syrup, salt, sugar, natural flavouring), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Flour : Plain : White : GF : Organic (flour blend (rice**, potato**, maize**, buckwheat**) **organic produce**), Mustard : American (Spirit Vinegar, Water, **Mustard** Seed, Salt, Turmeric, Paprika, Spice, Flavouring, Garlic Powder), Garlic : Peeled (W) (Garlic : Peeled), Pepper : Black : Cracked (Cracked Black Pepper), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
     "ingredients": "Minced Beef : 85% : UK (W), Milk : Semi Skimmed (Semi Skimmed **Milk**), Bread : Burger : Bun : GF (Sourdough 25% (Rice Flour, Water), Water, Rice Starch, Maize Starch, Millet Flour, Vegetable Fibre (Psyllium), Sugar, Thickener: Hydroxypropyl Methyl Cellulose, **Lupin** Protein, Sunflower Oil, Yeast, Salt, Emulsifier: Mono- and Diglycerides of Fatty Acids, Flavour), Mushrooms : Chestnut (W) (Mushrooms : Chestnut), Onions : Red (W) (Onions : Red), Cheese : Smoked : Applewood (Cheddar Cheese (**Milk**), Smoke Flavouring, Paprika.), Onions : Large (W) (Onions : Large), Tomato : Ketchup (W) (Fruit (242g per 100g: tomatoes, surplus pears/apples), sugar, spirit vinegar, salt, preservative (potassium sorbate), spices.), Mustard : American, Gherkin : Large (W) (Gherkins, water, spirit vinegar, glucose-fructose-syrup, salt, sugar, natural flavouring), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Flour : Plain : White : GF : Organic (flour blend (rice**, potato**, maize**, buckwheat**) **organic produce**), Mustard : American (Spirit Vinegar, Water, **Mustard** Seed, Salt, Turmeric, Paprika, Spice, Flavouring, Garlic Powder), Garlic : Peeled (W) (Garlic : Peeled), Pepper : Black : Cracked (Cracked Black Pepper), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
     "contains": ""
+  },
+  "4200520": {
+    "id": "4200520",
+    "venueId": "17",
+    "dish": "The Naked Burger",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:48.188426+00:00",
+    "labelText": "The Naked Burger Nutrition Typical values per 100g per Portion Energy kJ 366 1384 Energy kcal 87.50 330.55 Protein 7.72g 29.18g Fat 5.80g 21.91g of which saturates 2.48g 9.38g Carbohydrate 1.36g 5.14g of which sugars 0.63g 2.37g Salt 0.15g 0.57g of which sodium 0.06g 0.23g Vitamins and Minerals Ingredients: Bun : Potato, Minced Beef : 85% : UK (W), Mushrooms : Chestnut (W) (Mushrooms : Chestnut), Onions : Large (W) (Onions : Large), Garlic : Peeled (W) (Garlic : Peeled), Pepper : Black : Cracked (Cracked Black Pepper), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "ingredients": "Bun : Potato, Minced Beef : 85% : UK (W), Mushrooms : Chestnut (W) (Mushrooms : Chestnut), Onions : Large (W) (Onions : Large), Garlic : Peeled (W) (Garlic : Peeled), Pepper : Black : Cracked (Cracked Black Pepper), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "contains": ""
+  },
+  "4200521": {
+    "id": "4200521",
+    "venueId": "17",
+    "dish": "The Naked Burger GA",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:48.869084+00:00",
+    "labelText": "The Naked Burger GA Nutrition Typical values per 100g per Portion Energy kJ 1197 2094 Energy kcal 285.79 500.13 Protein 18.04g 31.58g Fat 13.63g 23.86g of which saturates 5.49g 9.61g Carbohydrate 21.93g 38.37g of which sugars 3.37g 5.89g Salt 0.72g 1.25g of which sodium 0.29g 0.50g Vitamins and Minerals Ingredients: Minced Beef : 85% : UK (W), Bread : Burger : Bun : GF (Sourdough 25% (Rice Flour, Water), Water, Rice Starch, Maize Starch, Millet Flour, Vegetable Fibre (Psyllium), Sugar, Thickener: Hydroxypropyl Methyl Cellulose, **Lupin** Protein, Sunflower Oil, Yeast, Salt, Emulsifier: Mono- and Diglycerides of Fatty Acids, Flavour), Mushrooms : Chestnut (W) (Mushrooms : Chestnut), Onions : Large (W) (Onions : Large), Garlic : Peeled (W) (Garlic : Peeled), Pepper : Black : Cracked (Cracked Black Pepper), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "ingredients": "Minced Beef : 85% : UK (W), Bread : Burger : Bun : GF (Sourdough 25% (Rice Flour, Water), Water, Rice Starch, Maize Starch, Millet Flour, Vegetable Fibre (Psyllium), Sugar, Thickener: Hydroxypropyl Methyl Cellulose, **Lupin** Protein, Sunflower Oil, Yeast, Salt, Emulsifier: Mono- and Diglycerides of Fatty Acids, Flavour), Mushrooms : Chestnut (W) (Mushrooms : Chestnut), Onions : Large (W) (Onions : Large), Garlic : Peeled (W) (Garlic : Peeled), Pepper : Black : Cracked (Cracked Black Pepper), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "contains": ""
+  },
+  "4200522": {
+    "id": "4200522",
+    "venueId": "17",
+    "dish": "Add a Pattie",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:49.545970+00:00",
+    "labelText": "Add a Pattie Nutrition Typical values per 100g per Portion Energy kJ 1384 692 Energy kcal 330.55 165.28 Protein 29.18g 14.59g Fat 21.91g 10.95g of which saturates 9.38g 4.69g Carbohydrate 5.14g 2.57g of which sugars 2.37g 1.18g Salt 0.57g 0.28g of which sodium 0.23g 0.11g Vitamins and Minerals Ingredients: Minced Beef : 85% : UK (W), Mushrooms : Chestnut (W) (Mushrooms : Chestnut), Onions : Large (W) (Onions : Large), Garlic : Peeled (W) (Garlic : Peeled), Pepper : Black : Cracked (Cracked Black Pepper), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "ingredients": "Minced Beef : 85% : UK (W), Mushrooms : Chestnut (W) (Mushrooms : Chestnut), Onions : Large (W) (Onions : Large), Garlic : Peeled (W) (Garlic : Peeled), Pepper : Black : Cracked (Cracked Black Pepper), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "contains": ""
+  },
+  "4200527": {
+    "id": "4200527",
+    "venueId": "17",
+    "dish": "Streaky Bacon",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:50.217355+00:00",
+    "labelText": "Streaky Bacon Nutrition Typical values per 100g per Portion Energy kJ 1411 1129 Energy kcal 337.00 269.60 Protein 23.80g 19.04g Fat 26.90g 21.52g of which saturates 9.80g 7.84g Carbohydrate 0g 0.00g of which sugars 0g 0.00g Salt 4.20g 3.36g of which sodium 1.68g 1.34g Vitamins and Minerals Ingredients: Bacon : Streaky : UK : Unsmoked",
+    "ingredients": "Bacon : Streaky : UK : Unsmoked",
+    "contains": ""
+  },
+  "4200525": {
+    "id": "4200525",
+    "venueId": "17",
+    "dish": "Emmental Cheese",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:50.886200+00:00",
+    "labelText": "Emmental Cheese Nutrition Typical values per 100g per Portion Energy kJ 1550 853 Energy kcal 370.22 203.62 Protein 28.00g 15.40g Fat 29.00g 15.95g of which saturates 19.00g 10.45g Carbohydrate 0g 0.00g of which sugars 0g 0.00g Salt 1.20g 0.66g of which sodium 0.48g 0.26g Vitamins and Minerals Ingredients: Brakes Emmental Cheese Slices (Emmental Cheese (**Milk**).)",
+    "ingredients": "Brakes Emmental Cheese Slices (Emmental Cheese (**Milk**).)",
+    "contains": ""
+  },
+  "4200523": {
+    "id": "4200523",
+    "venueId": "17",
+    "dish": "Aioli",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:51.555387+00:00",
+    "labelText": "Aioli Nutrition Typical values per 100g per Portion Energy kJ 2458 1391 Energy kcal 587.17 332.34 Protein 0.20g 0.11g Fat 64.53g 36.52g of which saturates 4.59g 2.60g Carbohydrate 3.10g 1.76g of which sugars 1.70g 0.96g Salt 0.88g 0.50g of which sodium 0.35g 0.20g Vitamins and Minerals Ingredients: Mayonnaise : Vegan : 10LT, Lemon (W) (Lemon : .), Garlic : Peeled (W) (Garlic : Peeled)",
+    "ingredients": "Mayonnaise : Vegan : 10LT, Lemon (W) (Lemon : .), Garlic : Peeled (W) (Garlic : Peeled)",
+    "contains": ""
+  },
+  "4200524": {
+    "id": "4200524",
+    "venueId": "17",
+    "dish": "Buffalo Sauce",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:52.228828+00:00",
+    "labelText": "Buffalo Sauce Nutrition Typical values per 100g per recipe Energy kJ 1610 1208 Energy kcal 384.56 288.42 Protein 0.95g 0.71g Fat 33.06g 24.80g of which saturates 20.81g 15.61g Carbohydrate 21.15g 15.86g of which sugars 18.94g 14.20g Salt 1.67g 1.26g of which sodium 0.67g 0.50g Vitamins and Minerals Ingredients: BBQ : Sauce (Tomato puree, sugar, spirit vinegar, molasses, modified starch, salt, ground **MUSTARD ** seed, onion powder, smoked maltodextrin, smoke flavouring, spices, garlic.), Butter : Unsalted (Butter (**Milk**) (**Milk**)(Minimum Fat Content 82%)), Tabasco : Sauce (Distilled Vinegar, Red Pepper (19%) and Salt.)",
+    "ingredients": "BBQ : Sauce (Tomato puree, sugar, spirit vinegar, molasses, modified starch, salt, ground **MUSTARD ** seed, onion powder, smoked maltodextrin, smoke flavouring, spices, garlic.), Butter : Unsalted (Butter (**Milk**) (**Milk**)(Minimum Fat Content 82%)), Tabasco : Sauce (Distilled Vinegar, Red Pepper (19%) and Salt.)",
+    "contains": ""
+  },
+  "4200526": {
+    "id": "4200526",
+    "venueId": "17",
+    "dish": "Ranch Dressing",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:52.915726+00:00",
+    "labelText": "Ranch Dressing Nutrition Typical values per 100g per recipe Energy kJ 1655 935 Energy kcal 395.24 223.31 Protein 1.95g 1.10g Fat 42.04g 23.76g of which saturates 4.78g 2.70g Carbohydrate 3.35g 1.89g of which sugars 2.55g 1.44g Salt 0.55g 0.31g of which sodium 0.22g 0.12g Vitamins and Minerals Ingredients: Mayonnaise : Vegan : 10LT, Buttermilk (Skimmed **Milk**, Skimmed **Milk** Powder, **Milk** Proteins, Starter Culture.), Sour Cream (Skimmed **Milk**, Cream (**Milk**), Bacterial Starter Culture), Chives (W) (Chives), Lemon : Juice (Lemon Juice from Concentrate, Lemon Oil, Preservative (Potassium **Metabisulphite** ).), Parsley : Flat Leaf (Parsley : Flat Leaf), Garlic : Peeled (W) (Garlic : Peeled), Dill (W) (Dill)",
+    "ingredients": "Mayonnaise : Vegan : 10LT, Buttermilk (Skimmed **Milk**, Skimmed **Milk** Powder, **Milk** Proteins, Starter Culture.), Sour Cream (Skimmed **Milk**, Cream (**Milk**), Bacterial Starter Culture), Chives (W) (Chives), Lemon : Juice (Lemon Juice from Concentrate, Lemon Oil, Preservative (Potassium **Metabisulphite** ).), Parsley : Flat Leaf (Parsley : Flat Leaf), Garlic : Peeled (W) (Garlic : Peeled), Dill (W) (Dill)",
+    "contains": ""
+  },
+  "4200532": {
+    "id": "4200532",
+    "venueId": "17",
+    "dish": "Bean Chilli & Cheese Loaded Fries",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:53.661080+00:00",
+    "labelText": "Bean Chilli & Cheese Loaded Fries Nutrition Typical values per 100g per Meal Energy kJ 706 1588 Energy kcal 168.56 379.27 Protein 4.20g 9.44g Fat 8.81g 19.81g of which saturates 2.33g 5.23g Carbohydrate 16.72g 37.61g of which sugars 3.88g 8.74g Salt 1.08g 2.42g of which sodium 0.43g 0.97g Vitamins and Minerals Ingredients: Potato : Jelly, Chopped Tomatoes (W) (Tomatoes, tomato juice, acidity regulator (citric acid).), Potatoes : Sweet (W) (Sweet Potatoes), Red Kidney Beans : in water (W) (Red Kidney Beans, Water, Firming Agent (Calcium Chloride).), Tap Water, Onions : Large (W) (Onions : Large), Peppers : Red (W) (Peppers : Red), Cheese : Grated : Vegan : Cheddar (Water, Coconut Oil (20%), Modified Potato Starch, Maize Starch, **Gluten** Free Oat Fibre, Tricalcium Citrate, Modified Maize Starch, Thickeners (Carrageenan, Guar Gum), Fructose, Sea Salt, Natural Flavourings, Yeast Extract, Acidity Regulators (Lactic Acid, Sodium Lactate, Citric Acid), Colour (Carotenes).), Jalapenos : sliced (Jalape?o Chilli, Water, Salt, Acidity Regulator (Acetic Acid), Preservative (Potassium Sorbate), Firming Agent (Calcium Chloride).), Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Butter Beans (W) (Butter Beans, Water, Antioxidant(Ascorbic Acid).), Beans : Black Eye (Black Eyed Beans (60%)(Origin:Non-EUNon UK), Water, Antioxidant(Ascorbic Acid).), Borlotti : Beans (Borlotti Beans (60%) (Origin: Non-EUNon UK) , Water, Antioxidant(Ascorbic Acid).), Cannellini : Beans, Tomato : Puree (Tomatoes.), Coriander (W) (Coriander), Garlic : Peeled (W) (Garlic : Peeled), Bouillon : Vegetable (Concentrated vegetable bouillon (71%) [water, carrot, leek, onion], salt, yeast extract, sugar, mushroom juice concentrate, gelling agents (xanthan gum, locust bean gum), flavourings, ground bay leaves.), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).), Paprika : Smoked : Sweet (Smoked Paprika.), Chilli Powder : Mild (W) (Paprika, Chilli Powder (20%).), Cumin : Seeds (Whole Cumin Seeds), Coriander : Seeds (Whole Coriander Seeds.), Oregano (W) (Oregano.), Cinnamon : ground (W) (Ground Cinnamon (Cassia))",
+    "ingredients": "Potato : Jelly, Chopped Tomatoes (W) (Tomatoes, tomato juice, acidity regulator (citric acid).), Potatoes : Sweet (W) (Sweet Potatoes), Red Kidney Beans : in water (W) (Red Kidney Beans, Water, Firming Agent (Calcium Chloride).), Tap Water, Onions : Large (W) (Onions : Large), Peppers : Red (W) (Peppers : Red), Cheese : Grated : Vegan : Cheddar (Water, Coconut Oil (20%), Modified Potato Starch, Maize Starch, **Gluten** Free Oat Fibre, Tricalcium Citrate, Modified Maize Starch, Thickeners (Carrageenan, Guar Gum), Fructose, Sea Salt, Natural Flavourings, Yeast Extract, Acidity Regulators (Lactic Acid, Sodium Lactate, Citric Acid), Colour (Carotenes).), Jalapenos : sliced (Jalape?o Chilli, Water, Salt, Acidity Regulator (Acetic Acid), Preservative (Potassium Sorbate), Firming Agent (Calcium Chloride).), Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Butter Beans (W) (Butter Beans, Water, Antioxidant(Ascorbic Acid).), Beans : Black Eye (Black Eyed Beans (60%)(Origin:Non-EUNon UK), Water, Antioxidant(Ascorbic Acid).), Borlotti : Beans (Borlotti Beans (60%) (Origin: Non-EUNon UK) , Water, Antioxidant(Ascorbic Acid).), Cannellini : Beans, Tomato : Puree (Tomatoes.), Coriander (W) (Coriander), Garlic : Peeled (W) (Garlic : Peeled), Bouillon : Vegetable (Concentrated vegetable bouillon (71%) [water, carrot, leek, onion], salt, yeast extract, sugar, mushroom juice concentrate, gelling agents (xanthan gum, locust bean gum), flavourings, ground bay leaves.), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).), Paprika : Smoked : Sweet (Smoked Paprika.), Chilli Powder : Mild (W) (Paprika, Chilli Powder (20%).), Cumin : Seeds (Whole Cumin Seeds), Coriander : Seeds (Whole Coriander Seeds.), Oregano (W) (Oregano.), Cinnamon : ground (W) (Ground Cinnamon (Cassia))",
+    "contains": ""
+  },
+  "4200528": {
+    "id": "4200528",
+    "venueId": "17",
+    "dish": "Bacon, Ranch & Blue Loaded Fries",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:54.352114+00:00",
+    "labelText": "Bacon, Ranch & Blue Loaded Fries Nutrition Typical values per 100g per Meal Energy kJ 908 2723 Energy kcal 216.82 650.46 Protein 6.71g 20.12g Fat 20.94g 62.83g of which saturates 5.76g 17.29g Carbohydrate 0.88g 2.65g of which sugars 0.55g 1.64g Salt 1.46g 4.38g of which sodium 0.58g 1.75g Vitamins and Minerals Ingredients: Potato : Jelly, Bacon : Streaky : UK : Unsmoked, Cheese : Blue : Barkham : Village Maid, Mayonnaise : Vegan : 10LT, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Buttermilk (Skimmed **Milk**, Skimmed **Milk** Powder, **Milk** Proteins, Starter Culture.), Sour Cream (Skimmed **Milk**, Cream (**Milk**), Bacterial Starter Culture), Chives (W) (Chives), Lemon : Juice (Lemon Juice from Concentrate, Lemon Oil, Preservative (Potassium **Metabisulphite** ).), Parsley : Flat Leaf (Parsley : Flat Leaf), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).), Garlic : Peeled (W) (Garlic : Peeled), Dill (W) (Dill)",
+    "ingredients": "Potato : Jelly, Bacon : Streaky : UK : Unsmoked, Cheese : Blue : Barkham : Village Maid, Mayonnaise : Vegan : 10LT, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Buttermilk (Skimmed **Milk**, Skimmed **Milk** Powder, **Milk** Proteins, Starter Culture.), Sour Cream (Skimmed **Milk**, Cream (**Milk**), Bacterial Starter Culture), Chives (W) (Chives), Lemon : Juice (Lemon Juice from Concentrate, Lemon Oil, Preservative (Potassium **Metabisulphite** ).), Parsley : Flat Leaf (Parsley : Flat Leaf), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).), Garlic : Peeled (W) (Garlic : Peeled), Dill (W) (Dill)",
+    "contains": ""
+  },
+  "4200533": {
+    "id": "4200533",
+    "venueId": "17",
+    "dish": "Masala Pulled Chicken Loaded Fries",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:55.097900+00:00",
+    "labelText": "Masala Pulled Chicken Loaded Fries Nutrition Typical values per 100g per Meal Energy kJ 1116 2903 Energy kcal 266.64 693.27 Protein 19.88g 51.70g Fat 18.19g 47.29g of which saturates 5.45g 14.16g Carbohydrate 6.10g 15.85g of which sugars 2.58g 6.71g Salt 0.77g 2.01g of which sodium 0.31g 0.81g Vitamins and Minerals Ingredients: Potato : Jelly, Chickens : Whole : 1.6kg : UK, Yoghurt : Coconut (Coconut **Milk** (63%) Coconut Water (21%), Water, Corn Starch, Vegetable Fibre, Potato Starch, Stabiliser (Fruit Pectin), Cultures.), Chopped Tomatoes (W) (Tomatoes, tomato juice, acidity regulator (citric acid).), Onions : Red (W), Yoghurt : Natural : Plain (Organic Whole **Milk** Natural Yogurt.), Onions : Large (W) (Onions : Large), Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Tap Water, Tomato : Puree (Tomatoes.), Cucumber, Cream : Double (Ingredients List: Double Cream (**Milk**).), Lemon (W) (Lemon : .), Garlic : Peeled (W) (Garlic : Peeled), Ginger (W) (Ginger), Coriander (W) (Coriander), Chillies : Green (W) (Chillies : Green), Garam Masala (W) (Coriander (38%), Cumin (34%), Dill (7%), Black Pepper, Cinnamon (Cassia), Ginger (6%), Clove.), Turmeric (Ground Turmeric.), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).), Coriander : Seeds (Whole Coriander Seeds.), Mint (W) (Mint), Cumin : Seeds (Whole Cumin Seeds), Pepper : Black : Ground (Ground Black Pepper.), Mango Powder : Amchoor (W) (Mango Powder), Cayenne Pepper (Cayenne Pepper.), Maldon Sea Salt (W, B) (Salt)",
+    "ingredients": "Potato : Jelly, Chickens : Whole : 1.6kg : UK, Yoghurt : Coconut (Coconut **Milk** (63%) Coconut Water (21%), Water, Corn Starch, Vegetable Fibre, Potato Starch, Stabiliser (Fruit Pectin), Cultures.), Chopped Tomatoes (W) (Tomatoes, tomato juice, acidity regulator (citric acid).), Onions : Red (W), Yoghurt : Natural : Plain (Organic Whole **Milk** Natural Yogurt.), Onions : Large (W) (Onions : Large), Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Tap Water, Tomato : Puree (Tomatoes.), Cucumber, Cream : Double (Ingredients List: Double Cream (**Milk**).), Lemon (W) (Lemon : .), Garlic : Peeled (W) (Garlic : Peeled), Ginger (W) (Ginger), Coriander (W) (Coriander), Chillies : Green (W) (Chillies : Green), Garam Masala (W) (Coriander (38%), Cumin (34%), Dill (7%), Black Pepper, Cinnamon (Cassia), Ginger (6%), Clove.), Turmeric (Ground Turmeric.), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).), Coriander : Seeds (Whole Coriander Seeds.), Mint (W) (Mint), Cumin : Seeds (Whole Cumin Seeds), Pepper : Black : Ground (Ground Black Pepper.), Mango Powder : Amchoor (W) (Mango Powder), Cayenne Pepper (Cayenne Pepper.), Maldon Sea Salt (W, B) (Salt)",
+    "contains": ""
+  },
+  "4200534": {
+    "id": "4200534",
+    "venueId": "17",
+    "dish": "Shoestring Fries",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:55.760443+00:00",
+    "labelText": "Shoestring Fries Nutrition Typical values per 100g per Portion Energy kJ 209 444 Energy kcal 49.87 106.12 Protein 0g 0.00g Fat 5.64g 12.00g of which saturates 0.40g 0.84g Carbohydrate 0g 0.00g of which sugars 0.00g 0.00g Salt 0.37g 0.80g of which sodium 0.15g 0.32g Vitamins and Minerals Ingredients: Potato : Jelly, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "ingredients": "Potato : Jelly, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "contains": ""
+  },
+  "4200531": {
+    "id": "4200531",
+    "venueId": "17",
+    "dish": "Cheesy Fries",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:56.431249+00:00",
+    "labelText": "Cheesy Fries Nutrition Typical values per 100g per Portions Energy kJ 807 1130 Energy kcal 192.84 269.98 Protein 7.14g 10.00g Fat 18.29g 25.60g of which saturates 6.60g 9.24g Carbohydrate 0.51g 0.72g of which sugars 0.00g 0.00g Salt 1.11g 1.56g of which sodium 0.44g 0.62g Vitamins and Minerals Ingredients: Potato : Jelly, Cheese : Cheddar : Grated White (Cheddar Cheese (98%)(**Milk**, Salt, Calcium Chloride, Starter Culture, Coagulant), Anti-caking Agent (2.0%)(Potato Starch).), Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "ingredients": "Potato : Jelly, Cheese : Cheddar : Grated White (Cheddar Cheese (98%)(**Milk**, Salt, Calcium Chloride, Starter Culture, Coagulant), Anti-caking Agent (2.0%)(Potato Starch).), Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "contains": ""
+  },
+  "4200530": {
+    "id": "4200530",
+    "venueId": "17",
+    "dish": "Charred Corn on The Cob",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:57.099085+00:00",
+    "labelText": "Charred Corn on The Cob Nutrition Typical values per 100g per recipe Energy kJ 247 297 Energy kcal 59.03 70.84 Protein 2.00g 2.40g Fat 1.00g 1.20g of which saturates 0.10g 0.12g Carbohydrate 9.90g 11.88g of which sugars 1.20g 1.44g Salt 0.0g 0.00g of which sodium 0g 0.00g Vitamins and Minerals Ingredients: Corn : Cob : Half Cut (Sweetcorn (Maize))",
+    "ingredients": "Corn : Cob : Half Cut (Sweetcorn (Maize))",
+    "contains": ""
+  },
+  "4200529": {
+    "id": "4200529",
+    "venueId": "17",
+    "dish": "Caesar Salad Side",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:57.790635+00:00",
+    "labelText": "Caesar Salad Side Nutrition Typical values per 100g per Portion Energy kJ 9137 4569 Energy kcal 2182.43 1091.21 Protein 18.29g 9.14g Fat 231.88g 115.94g of which saturates 21.50g 10.75g Carbohydrate 25.93g 12.97g of which sugars 10.23g 5.11g Salt 5.27g 2.64g of which sodium 2.11g 1.05g Vitamins and Minerals Ingredients: Dressing : Caesar, Lettuce : Cos (Cos : Lettuce), Tomatoes : Cherry Red Vine (W) (Cherry Tomatoes on the Vine), Bread : Ciabatta : Loaf (White **Wheat** Flour ( **Wheat** Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Olive Oil (Refined Olive Oil, Extra Virgin Olive Oil), Yeast, Salt **), Cheese : Hard : Wedge (**MILK** , Salt, Microbial Rennet), Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).)",
+    "ingredients": "Dressing : Caesar, Lettuce : Cos (Cos : Lettuce), Tomatoes : Cherry Red Vine (W) (Cherry Tomatoes on the Vine), Bread : Ciabatta : Loaf (White **Wheat** Flour ( **Wheat** Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Olive Oil (Refined Olive Oil, Extra Virgin Olive Oil), Yeast, Salt **), Cheese : Hard : Wedge (**MILK** , Salt, Microbial Rennet), Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).)",
+    "contains": ""
+  },
+  "4200535": {
+    "id": "4200535",
+    "venueId": "17",
+    "dish": "Ice Cream Selection (VG, V, H)",
+    "dateText": "Sunday, December 13, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-07T12:33:58.523769+00:00",
+    "labelText": "Ice Cream Selection (VG, V, H) Nutrition Typical values per 100g per Portion Energy kJ 545 436 Energy kcal 130.08 104.06 Protein 0.58g 0.46g Fat 5.78g 4.62g of which saturates 4.92g 3.94g Carbohydrate 18.25g 14.60g of which sugars 13.25g 10.60g Salt 0.15g 0.12g of which sodium 0.06g 0.05g Vitamins and Minerals Ingredients: Ice Cream : Chocolate : Vegan (water, sugar, coconut **Milk** [coconut (55%), water], glucose syrup, cocoa mass (5%) (contains cocoa solids 47% minimum), dextrose, cocoa powder, emulsifier: mono and di glycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. vanilla extract.), Ice Cream : Strawberry : Vegan (water, glucose syrup, sugar, strawberries in syrup (8%) [strawberries (56%), sugar, water, gelling agent: pectin], coconut oil, strawberry puree (4%), soluble corn fibre, lime juice, **Soya** protein isolate, dextrose, emulsifier: mono and di glycerides of fatty acids, stabilisers: locust bean gum, guar gum and carrageenan, natural flavourings, sea salt, natural colours; red beet extract, spirulina extract.), Ice Cream : Vanilla : Vegan (water, glucose syrup, sugar, coconut oil, soluble corn fibre, **Soya** protein isolate, dextrose, emulsifier: mono and di glycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. vanilla extract, salt, natural flavouring, spent vanilla bean, natural colour: carotenes.), Ice Cream : Salted Caramel : Vegan (water, glucose syrup, sugar, coconut oil, caramel (1.2%) (sugar, water, starch), **Soya** protein isolate, dextrose, emulsifier: mono and diglycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. burnt sugar syrup, English sea salt, natural flavourings.)",
+    "ingredients": "Ice Cream : Chocolate : Vegan (water, sugar, coconut **Milk** [coconut (55%), water], glucose syrup, cocoa mass (5%) (contains cocoa solids 47% minimum), dextrose, cocoa powder, emulsifier: mono and di glycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. vanilla extract.), Ice Cream : Strawberry : Vegan (water, glucose syrup, sugar, strawberries in syrup (8%) [strawberries (56%), sugar, water, gelling agent: pectin], coconut oil, strawberry puree (4%), soluble corn fibre, lime juice, **Soya** protein isolate, dextrose, emulsifier: mono and di glycerides of fatty acids, stabilisers: locust bean gum, guar gum and carrageenan, natural flavourings, sea salt, natural colours; red beet extract, spirulina extract.), Ice Cream : Vanilla : Vegan (water, glucose syrup, sugar, coconut oil, soluble corn fibre, **Soya** protein isolate, dextrose, emulsifier: mono and di glycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. vanilla extract, salt, natural flavouring, spent vanilla bean, natural colour: carotenes.), Ice Cream : Salted Caramel : Vegan (water, glucose syrup, sugar, coconut oil, caramel (1.2%) (sugar, water, starch), **Soya** protein isolate, dextrose, emulsifier: mono and diglycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. burnt sugar syrup, English sea salt, natural flavourings.)",
+    "contains": ""
   }
 }
