@@ -1,6 +1,6 @@
 # University of Reading: NetNutrition menu overview
 
-**Actual data-derived snapshot.** Captured at 2026-12-08T13:41:54.108287+00:00
+**Actual data-derived snapshot.** Captured at 2026-12-08T19:26:14.952972+00:00
 This is a small companion to the full menu JSON for retrieval-limited readers.
 
 - Locations: **17**
