@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-09T08:19:16.804876+00:00",
-  "lastCheckedUTC": "2026-12-09T10:27:29.515272+00:00",
+  "lastCheckedUTC": "2026-12-09T12:12:46.053769+00:00",
   "totalDishEntries": 13341,
-  "withRecentLabels": 11763,
-  "withIngredientsField": 11116,
-  "labelCoveragePercent": 88.17,
+  "withRecentLabels": 12113,
+  "withIngredientsField": 11451,
+  "labelCoveragePercent": 90.8,
   "byVenue": [
     {
       "venue": "Square",
@@ -22,25 +22,25 @@
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 1562,
-      "withLabels": 1481
+      "withLabels": 1562
     },
     {
       "venue": "Wantage",
       "venueId": "15",
       "total": 845,
-      "withLabels": 677
+      "withLabels": 845
     },
     {
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 370,
-      "withLabels": 307
+      "withLabels": 370
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 296,
-      "withLabels": 252
+      "withLabels": 290
     },
     {
       "venue": "Street Food Markets",
