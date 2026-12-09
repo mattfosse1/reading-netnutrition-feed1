@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-09T14:08:59.727595+00:00",
-  "lastCheckedUTC": "2026-12-09T18:02:46.779075+00:00",
+  "menuCapturedAtUTC": "2026-12-09T19:30:21.370768+00:00",
+  "lastCheckedUTC": "2026-12-09T19:45:06.888863+00:00",
   "totalDishEntries": 13341,
-  "withRecentLabels": 13163,
-  "withIngredientsField": 12468,
-  "labelCoveragePercent": 98.67,
+  "withRecentLabels": 13341,
+  "withIngredientsField": 12644,
+  "labelCoveragePercent": 100.0,
   "byVenue": [
     {
       "venue": "Square",
@@ -106,12 +106,12 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2142,
-      "withLabels": 1964
+      "withLabels": 2142
     }
   ],
   "lastBatch": {
-    "attempted": 350,
-    "newLabels": 350,
+    "attempted": 178,
+    "newLabels": 178,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
