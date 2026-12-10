@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-10T08:31:41.053542+00:00",
-  "lastCheckedUTC": "2026-12-10T09:45:13.985760+00:00",
+  "lastCheckedUTC": "2026-12-10T12:12:31.169358+00:00",
   "totalDishEntries": 13329,
-  "withRecentLabels": 11541,
-  "withIngredientsField": 10953,
-  "labelCoveragePercent": 86.59,
+  "withRecentLabels": 11891,
+  "withIngredientsField": 11270,
+  "labelCoveragePercent": 89.21,
   "byVenue": [
     {
       "venue": "Square",
@@ -16,19 +16,19 @@
       "venue": "Park Eat Food",
       "venueId": "1",
       "total": 1896,
-      "withLabels": 1834
+      "withLabels": 1896
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 1562,
-      "withLabels": 1340
+      "withLabels": 1562
     },
     {
       "venue": "Wantage",
       "venueId": "15",
       "total": 841,
-      "withLabels": 678
+      "withLabels": 744
     },
     {
       "venue": "Dairy Bar",
