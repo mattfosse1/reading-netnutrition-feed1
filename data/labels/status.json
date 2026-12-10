@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-10T14:15:34.796415+00:00",
-  "lastCheckedUTC": "2026-12-10T18:06:45.144069+00:00",
+  "menuCapturedAtUTC": "2026-12-10T19:53:11.623160+00:00",
+  "lastCheckedUTC": "2026-12-10T20:04:37.880467+00:00",
   "totalDishEntries": 13329,
-  "withRecentLabels": 12941,
-  "withIngredientsField": 12293,
-  "labelCoveragePercent": 97.09,
+  "withRecentLabels": 13291,
+  "withIngredientsField": 12630,
+  "labelCoveragePercent": 99.71,
   "byVenue": [
     {
       "venue": "Square",
@@ -88,25 +88,25 @@
       "venue": "Wilderness Kitchen",
       "venueId": "8",
       "total": 130,
-      "withLabels": 119
+      "withLabels": 130
     },
     {
       "venue": "Enterprise",
       "venueId": "9",
       "total": 225,
-      "withLabels": 180
+      "withLabels": 225
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
       "total": 235,
-      "withLabels": 188
+      "withLabels": 235
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2128,
-      "withLabels": 1843
+      "withLabels": 2090
     }
   ],
   "lastBatch": {
