@@ -1,32 +1,32 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-09T19:30:21.370768+00:00",
+  "capturedAtUTC": "2026-12-10T08:31:41.053542+00:00",
   "status": "success",
   "venuesFound": 17,
-  "menus": 206,
-  "dishEntries": 13341,
-  "uniqueDishes": 1423,
+  "menus": 204,
+  "dishEntries": 13329,
+  "uniqueDishes": 1397,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Wednesday, December 9, 2026",
     "Thursday, December 10, 2026",
     "Friday, December 11, 2026",
     "Saturday, December 12, 2026",
     "Sunday, December 13, 2026",
     "Monday, December 14, 2026",
-    "Tuesday, December 15, 2026"
+    "Tuesday, December 15, 2026",
+    "Wednesday, December 16, 2026"
   ],
   "locations": [
     {
       "name": "Square",
       "menus": 5,
-      "dishEntries": 359
+      "dishEntries": 376
     },
     {
       "name": "Park Eat Food",
       "menus": 29,
-      "dishEntries": 1899
+      "dishEntries": 1896
     },
     {
       "name": "St Patrick's",
@@ -36,12 +36,12 @@
     {
       "name": "Wantage",
       "menus": 15,
-      "dishEntries": 845
+      "dishEntries": 841
     },
     {
       "name": "Dairy Bar",
       "menus": 17,
-      "dishEntries": 370
+      "dishEntries": 369
     },
     {
       "name": "Park House",
@@ -50,8 +50,8 @@
     },
     {
       "name": "Street Food Markets",
-      "menus": 3,
-      "dishEntries": 30
+      "menus": 2,
+      "dishEntries": 20
     },
     {
       "name": "Greenlands Bar",
@@ -61,7 +61,7 @@
     {
       "name": "Greenlands Heyworth",
       "menus": 22,
-      "dishEntries": 906
+      "dishEntries": 909
     },
     {
       "name": "Greenlands Hospitality and Events",
@@ -100,8 +100,8 @@
     },
     {
       "name": "Reading Hospitality & Events",
-      "menus": 24,
-      "dishEntries": 2142
+      "menus": 23,
+      "dishEntries": 2128
     }
   ],
   "extractionErrors": [],
