@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-10T14:15:34.796415+00:00",
-  "lastCheckedUTC": "2026-12-10T16:15:30.001042+00:00",
+  "lastCheckedUTC": "2026-12-10T18:06:45.144069+00:00",
   "totalDishEntries": 13329,
-  "withRecentLabels": 12591,
-  "withIngredientsField": 11959,
-  "labelCoveragePercent": 94.46,
+  "withRecentLabels": 12941,
+  "withIngredientsField": 12293,
+  "labelCoveragePercent": 97.09,
   "byVenue": [
     {
       "venue": "Square",
@@ -64,31 +64,31 @@
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2682,
-      "withLabels": 2630
+      "withLabels": 2682
     },
     {
       "venue": "Library Cafe",
       "venueId": "5",
       "total": 570,
-      "withLabels": 456
+      "withLabels": 570
     },
     {
       "venue": "Dol.che Vita",
       "venueId": "6",
       "total": 465,
-      "withLabels": 372
+      "withLabels": 465
     },
     {
       "venue": "HBS Cafe (Whiteknights)",
       "venueId": "7",
       "total": 380,
-      "withLabels": 304
+      "withLabels": 380
     },
     {
       "venue": "Wilderness Kitchen",
       "venueId": "8",
       "total": 130,
-      "withLabels": 104
+      "withLabels": 119
     },
     {
       "venue": "Enterprise",
