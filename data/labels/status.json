@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-11T14:02:54.600607+00:00",
-  "lastCheckedUTC": "2026-12-11T16:06:01.251839+00:00",
+  "lastCheckedUTC": "2026-12-11T18:03:57.443253+00:00",
   "totalDishEntries": 13337,
-  "withRecentLabels": 12935,
-  "withIngredientsField": 12324,
-  "labelCoveragePercent": 96.99,
+  "withRecentLabels": 13285,
+  "withIngredientsField": 12660,
+  "labelCoveragePercent": 99.61,
   "byVenue": [
     {
       "venue": "Square",
@@ -82,31 +82,31 @@
       "venue": "HBS Cafe (Whiteknights)",
       "venueId": "7",
       "total": 380,
-      "withLabels": 372
+      "withLabels": 380
     },
     {
       "venue": "Wilderness Kitchen",
       "venueId": "8",
       "total": 130,
-      "withLabels": 104
+      "withLabels": 130
     },
     {
       "venue": "Enterprise",
       "venueId": "9",
       "total": 225,
-      "withLabels": 180
+      "withLabels": 225
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
       "total": 235,
-      "withLabels": 188
+      "withLabels": 235
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2111,
-      "withLabels": 1835
+      "withLabels": 2059
     }
   ],
   "lastBatch": {
