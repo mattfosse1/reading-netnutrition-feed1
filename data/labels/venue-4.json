@@ -29467,5 +29467,27 @@
     "labelText": "Marmite Popcorn Nutrition Typical values per 100g per Portion Energy kJ 1535 576 Energy kcal 366.68 137.51 Protein 16.37g 6.14g Fat 8.16g 3.06g of which saturates 3.01g 1.13g Carbohydrate 48.30g 18.11g of which sugars 0.95g 0.36g Salt 2.89g 1.08g of which sodium 1.16g 0.43g Vitamins and Minerals Ingredients: Popcorn : Kernals (Popcorn Kernels), Marmite (Yeast extract (contains **Barley**, **Wheat**, **Oats**, **Rye**), salt, vegetable juice concentrate, vitamins (thiamin, riboflavin, niacin, vitamin B12 and folic acid), natural flavouring (contains **Celery**).), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).) Contains: Barley (gluten containing grain), Celery, Cereals containing gluten, Oat (gluten containing grain), Rye, Wheat",
     "ingredients": "Popcorn : Kernals (Popcorn Kernels), Marmite (Yeast extract (contains **Barley**, **Wheat**, **Oats**, **Rye**), salt, vegetable juice concentrate, vitamins (thiamin, riboflavin, niacin, vitamin B12 and folic acid), natural flavouring (contains **Celery**).), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).)",
     "contains": "Barley (gluten containing grain), Celery, Cereals containing gluten, Oat (gluten containing grain), Rye, Wheat"
+  },
+  "3934214": {
+    "id": "3934214",
+    "venueId": "4",
+    "dish": "Soy & Sesame Popcorn",
+    "dateText": "Friday, December 18, 2026",
+    "meal": "Breakouts",
+    "fetchedAtUTC": "2026-12-12T15:38:05.279704+00:00",
+    "labelText": "Soy & Sesame Popcorn Nutrition Typical values per 100g per Portion Energy kJ 1372 530 Energy kcal 327.67 126.48 Protein 9.72g 3.75g Fat 6.00g 2.32g of which saturates 0.82g 0.32g Carbohydrate 49.09g 18.95g of which sugars 8.65g 3.34g Salt 2.14g 0.83g of which sodium 0.86g 0.33g Vitamins and Minerals Ingredients: Popcorn : Kernals (Popcorn Kernels), Soy : Sauce : Gluten Free (Water, SOYbeans, Salt, Spirit vinegar), Maple Syrup (Maple Syrup.), Sesame : Seeds, Chinese Five Spice (Fennel (38%), Cassia (30%), Aniseed (16%), Black Pepper (8%), Clove (8%).), Oil : Sesame (Toasted **Sesame** Oil) Contains: Sesame seeds, Soy",
+    "ingredients": "Popcorn : Kernals (Popcorn Kernels), Soy : Sauce : Gluten Free (Water, SOYbeans, Salt, Spirit vinegar), Maple Syrup (Maple Syrup.), Sesame : Seeds, Chinese Five Spice (Fennel (38%), Cassia (30%), Aniseed (16%), Black Pepper (8%), Clove (8%).), Oil : Sesame (Toasted **Sesame** Oil)",
+    "contains": "Sesame seeds, Soy"
+  },
+  "3934211": {
+    "id": "3934211",
+    "venueId": "4",
+    "dish": "Pineapple Pieces",
+    "dateText": "Friday, December 18, 2026",
+    "meal": "Breakouts",
+    "fetchedAtUTC": "2026-12-12T15:38:05.916058+00:00",
+    "labelText": "Pineapple Pieces Nutrition Typical values per 100g per Portion Energy kJ 209 726 Energy kcal 49.95 173.33 Protein 0.54g 1.87g Fat 0.12g 0.42g of which saturates 0g 0.00g Carbohydrate 13.12g 45.53g of which sugars 9.85g 34.18g Salt 0.0g 0.00g of which sodium 0g 0.00g Vitamins and Minerals Ingredients: Pineapple : Large (W) (Pineapple : Large)",
+    "ingredients": "Pineapple : Large (W) (Pineapple : Large)",
+    "contains": ""
   }
 }
