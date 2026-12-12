@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-12T08:00:17.497649+00:00",
-  "lastCheckedUTC": "2026-12-12T09:58:45.022251+00:00",
+  "lastCheckedUTC": "2026-12-12T11:44:28.723068+00:00",
   "totalDishEntries": 13333,
-  "withRecentLabels": 11954,
-  "withIngredientsField": 11417,
-  "labelCoveragePercent": 89.66,
+  "withRecentLabels": 12304,
+  "withIngredientsField": 11761,
+  "labelCoveragePercent": 92.28,
   "byVenue": [
     {
       "venue": "Square",
@@ -28,19 +28,19 @@
       "venue": "Wantage",
       "venueId": "15",
       "total": 845,
-      "withLabels": 795
+      "withLabels": 845
     },
     {
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 367,
-      "withLabels": 305
+      "withLabels": 367
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 296,
-      "withLabels": 252
+      "withLabels": 296
     },
     {
       "venue": "Street Food Markets",
@@ -52,19 +52,19 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 210
+      "withLabels": 245
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 910,
-      "withLabels": 782
+      "withLabels": 910
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2681,
-      "withLabels": 2298
+      "withLabels": 2329
     },
     {
       "venue": "Library Cafe",
