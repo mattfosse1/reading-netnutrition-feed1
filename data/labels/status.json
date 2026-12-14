@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-12T19:38:03.199100+00:00",
-  "lastCheckedUTC": "2026-12-14T06:36:24.525047+00:00",
-  "totalDishEntries": 13333,
-  "withRecentLabels": 11948,
-  "withIngredientsField": 11437,
-  "labelCoveragePercent": 89.61,
+  "menuCapturedAtUTC": "2026-12-14T08:55:30.583104+00:00",
+  "lastCheckedUTC": "2026-12-14T09:13:01.753625+00:00",
+  "totalDishEntries": 13318,
+  "withRecentLabels": 10743,
+  "withIngredientsField": 10264,
+  "labelCoveragePercent": 80.67,
   "byVenue": [
     {
       "venue": "Square",
@@ -15,32 +15,32 @@
     {
       "venue": "Park Eat Food",
       "venueId": "1",
-      "total": 1897,
-      "withLabels": 1629
+      "total": 1889,
+      "withLabels": 1635
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
-      "total": 1565,
-      "withLabels": 1339
+      "total": 1505,
+      "withLabels": 1184
     },
     {
       "venue": "Wantage",
       "venueId": "15",
-      "total": 845,
+      "total": 907,
       "withLabels": 845
     },
     {
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 367,
-      "withLabels": 339
+      "withLabels": 311
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 296,
-      "withLabels": 252
+      "withLabels": 220
     },
     {
       "venue": "Street Food Markets",
@@ -52,19 +52,19 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 210
+      "withLabels": 175
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
-      "total": 910,
-      "withLabels": 783
+      "total": 903,
+      "withLabels": 642
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
-      "total": 2681,
-      "withLabels": 2298
+      "total": 2680,
+      "withLabels": 1915
     },
     {
       "venue": "Library Cafe",
@@ -105,27 +105,14 @@
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
-      "total": 2093,
-      "withLabels": 1819
+      "total": 2092,
+      "withLabels": 1382
     }
   ],
   "lastBatch": {
-    "attempted": 0,
-    "newLabels": 0,
-    "errors": [
-      "Park Eat Food / 5107476: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107477: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107478: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107479: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107480: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107481: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107482: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107483: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107484: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107485: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107486: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 5107489: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' "
-    ]
+    "attempted": 350,
+    "newLabels": 350,
+    "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
 }
