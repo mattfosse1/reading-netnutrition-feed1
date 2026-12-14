@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-12T19:38:03.199100+00:00",
-  "lastCheckedUTC": "2026-12-12T23:29:59.558446+00:00",
+  "lastCheckedUTC": "2026-12-14T00:37:24.586407+00:00",
   "totalDishEntries": 13333,
-  "withRecentLabels": 13333,
-  "withIngredientsField": 12767,
-  "labelCoveragePercent": 100.0,
+  "withRecentLabels": 11948,
+  "withIngredientsField": 11437,
+  "labelCoveragePercent": 89.61,
   "byVenue": [
     {
       "venue": "Square",
@@ -16,13 +16,13 @@
       "venue": "Park Eat Food",
       "venueId": "1",
       "total": 1897,
-      "withLabels": 1897
+      "withLabels": 1629
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 1565,
-      "withLabels": 1565
+      "withLabels": 1339
     },
     {
       "venue": "Wantage",
@@ -34,13 +34,13 @@
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 367,
-      "withLabels": 367
+      "withLabels": 339
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 296,
-      "withLabels": 296
+      "withLabels": 252
     },
     {
       "venue": "Street Food Markets",
@@ -52,19 +52,19 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 245
+      "withLabels": 210
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 910,
-      "withLabels": 910
+      "withLabels": 783
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2681,
-      "withLabels": 2681
+      "withLabels": 2298
     },
     {
       "venue": "Library Cafe",
@@ -106,13 +106,26 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2093,
-      "withLabels": 2093
+      "withLabels": 1819
     }
   ],
   "lastBatch": {
     "attempted": 0,
     "newLabels": 0,
-    "errors": []
+    "errors": [
+      "Park Eat Food / 5107476: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107477: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107478: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107479: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107480: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107481: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107482: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107483: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107484: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107485: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107486: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 5107489: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' "
+    ]
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
 }
