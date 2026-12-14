@@ -4,7 +4,7 @@ Menus: 201
 Dish entries: 13318
 Unique dishes: 1396
 Unique dishes definition: distinct displayed dish names, case-insensitive, whitespace normalised; not confirmed unique recipes.
-Captured UTC: 2026-12-14T14:17:58.970016+00:00
+Captured UTC: 2026-12-14T19:46:57.017252+00:00
 Status: success
 Errors: 0
 Menu dates: Monday, December 14, 2026 to Sunday, December 20, 2026
