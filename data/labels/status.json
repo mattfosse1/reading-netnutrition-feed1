@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-14T19:46:57.017252+00:00",
-  "lastCheckedUTC": "2026-12-14T20:57:06.874147+00:00",
+  "lastCheckedUTC": "2026-12-14T22:52:39.571688+00:00",
   "totalDishEntries": 13318,
-  "withRecentLabels": 12843,
-  "withIngredientsField": 12300,
-  "labelCoveragePercent": 96.43,
+  "withRecentLabels": 13193,
+  "withIngredientsField": 12646,
+  "labelCoveragePercent": 99.06,
   "byVenue": [
     {
       "venue": "Square",
@@ -64,7 +64,7 @@
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2680,
-      "withLabels": 2642
+      "withLabels": 2680
     },
     {
       "venue": "Library Cafe",
@@ -106,7 +106,7 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2092,
-      "withLabels": 1655
+      "withLabels": 1967
     }
   ],
   "lastBatch": {
