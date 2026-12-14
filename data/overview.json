@@ -1,21 +1,21 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-12T19:38:03.199100+00:00",
+  "capturedAtUTC": "2026-12-14T08:55:30.583104+00:00",
   "status": "success",
   "venuesFound": 17,
   "menus": 201,
-  "dishEntries": 13333,
-  "uniqueDishes": 1392,
+  "dishEntries": 13318,
+  "uniqueDishes": 1396,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Saturday, December 12, 2026",
-    "Sunday, December 13, 2026",
     "Monday, December 14, 2026",
     "Tuesday, December 15, 2026",
     "Wednesday, December 16, 2026",
     "Thursday, December 17, 2026",
-    "Friday, December 18, 2026"
+    "Friday, December 18, 2026",
+    "Saturday, December 19, 2026",
+    "Sunday, December 20, 2026"
   ],
   "locations": [
     {
@@ -25,18 +25,18 @@
     },
     {
       "name": "Park Eat Food",
-      "menus": 29,
-      "dishEntries": 1897
+      "menus": 28,
+      "dishEntries": 1889
     },
     {
       "name": "St Patrick's",
       "menus": 21,
-      "dishEntries": 1565
+      "dishEntries": 1505
     },
     {
       "name": "Wantage",
-      "menus": 15,
-      "dishEntries": 845
+      "menus": 17,
+      "dishEntries": 907
     },
     {
       "name": "Dairy Bar",
@@ -60,13 +60,13 @@
     },
     {
       "name": "Greenlands Heyworth",
-      "menus": 22,
-      "dishEntries": 910
+      "menus": 21,
+      "dishEntries": 903
     },
     {
       "name": "Greenlands Hospitality and Events",
       "menus": 14,
-      "dishEntries": 2681
+      "dishEntries": 2680
     },
     {
       "name": "Library Cafe",
@@ -101,7 +101,7 @@
     {
       "name": "Reading Hospitality & Events",
       "menus": 21,
-      "dishEntries": 2093
+      "dishEntries": 2092
     }
   ],
   "extractionErrors": [],
