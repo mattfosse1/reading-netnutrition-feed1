@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-14T08:55:30.583104+00:00",
-  "lastCheckedUTC": "2026-12-14T09:13:01.753625+00:00",
+  "lastCheckedUTC": "2026-12-14T11:36:28.473251+00:00",
   "totalDishEntries": 13318,
-  "withRecentLabels": 10743,
-  "withIngredientsField": 10264,
-  "labelCoveragePercent": 80.67,
+  "withRecentLabels": 11093,
+  "withIngredientsField": 10596,
+  "labelCoveragePercent": 83.29,
   "byVenue": [
     {
       "venue": "Square",
@@ -22,25 +22,25 @@
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 1505,
-      "withLabels": 1184
+      "withLabels": 1308
     },
     {
       "venue": "Wantage",
       "venueId": "15",
       "total": 907,
-      "withLabels": 845
+      "withLabels": 876
     },
     {
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 367,
-      "withLabels": 311
+      "withLabels": 339
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 296,
-      "withLabels": 220
+      "withLabels": 264
     },
     {
       "venue": "Street Food Markets",
@@ -52,13 +52,13 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 175
+      "withLabels": 210
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 903,
-      "withLabels": 642
+      "withLabels": 730
     },
     {
       "venue": "Greenlands Hospitality and Events",
