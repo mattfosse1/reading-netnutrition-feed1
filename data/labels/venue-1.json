@@ -17983,5 +17983,49 @@
     "labelText": "Venison Stew Meal (W) Nutrition Typical values per 100g per Meal Energy kJ 192 767 Energy kcal 45.77 183.09 Protein 1.45g 5.78g Fat 1.92g 7.67g of which saturates 0.20g 0.79g Carbohydrate 6.33g 25.30g of which sugars 2.49g 9.95g Salt 0.32g 1.28g of which sodium 0.13g 0.51g Vitamins and Minerals Ingredients: Venison : Diced : Shoulder (W), Broccoli : Loose (W) (Broccoli : Loose), Extra Fine : Fine Beans (W) (Extra Fine : Fine Beans), Potato : Venezia, Tap Water, Carrots : Main Crop (W) (Carrots : Main Crop), Swede (W) (Swede), Onions : Large (W) (Onions : Large), Oil : Rapeseed : Extended Life, Cranberry : Sauce (Sugar, Cranberries (35%), Water, Gelling Agent (Pectin), Acidity Regulator (Trisodium Citrate), Preservative (Potassium Sorbate).), Mint (W) (Mint), Bouillon: Beef (Concentrated beef bouillon (62%) [water, beef extract], salt, flavourings, yeast extract, onion juice concentrate, gelling agents (xanthan gum, locust bean gum).), Oil : Olive : Extra Virgin (extra Virgin olive oil), Garlic : Peeled (W) (Garlic : Peeled), Thyme (W) (Thyme), Bay Leaves (W) (Bay Leaf : .), Maldon Sea Salt (W, B) (Salt), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
     "ingredients": "Venison : Diced : Shoulder (W), Broccoli : Loose (W) (Broccoli : Loose), Extra Fine : Fine Beans (W) (Extra Fine : Fine Beans), Potato : Venezia, Tap Water, Carrots : Main Crop (W) (Carrots : Main Crop), Swede (W) (Swede), Onions : Large (W) (Onions : Large), Oil : Rapeseed : Extended Life, Cranberry : Sauce (Sugar, Cranberries (35%), Water, Gelling Agent (Pectin), Acidity Regulator (Trisodium Citrate), Preservative (Potassium Sorbate).), Mint (W) (Mint), Bouillon: Beef (Concentrated beef bouillon (62%) [water, beef extract], salt, flavourings, yeast extract, onion juice concentrate, gelling agents (xanthan gum, locust bean gum).), Oil : Olive : Extra Virgin (extra Virgin olive oil), Garlic : Peeled (W) (Garlic : Peeled), Thyme (W) (Thyme), Bay Leaves (W) (Bay Leaf : .), Maldon Sea Salt (W, B) (Salt), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
     "contains": ""
+  },
+  "-253": {
+    "id": "-253",
+    "venueId": "1",
+    "dish": "Baked Beans",
+    "dateText": "Sunday, December 20, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-14T15:35:55.134008+00:00",
+    "labelText": "Baked Beans Nutrition Typical values per 100g per Portion Energy kJ 387 387 Energy kcal 92.50 92.50 Protein 5.10g 5.10g Fat 0.00g 0.00g of which saturates 0.10g 0.10g Carbohydrate 15.00g 15.00g of which sugars 6.40g 6.40g Salt 0.70g 0.70g of which sodium 0.28g 0.28g Vitamins and Minerals Ingredients: Baked Beans (W) (Haricot Beans (53%), Tomatoes (31%), Water, Sugar, Glucose-Fructose Syrup, Modified Maize Starch, Salt, Onion Powder, Paprika, Flavouring.)",
+    "ingredients": "Baked Beans (W) (Haricot Beans (53%), Tomatoes (31%), Water, Sugar, Glucose-Fructose Syrup, Modified Maize Starch, Salt, Onion Powder, Paprika, Flavouring.)",
+    "contains": ""
+  },
+  "-266": {
+    "id": "-266",
+    "venueId": "1",
+    "dish": "Crispy Fried Egg",
+    "dateText": "Sunday, December 20, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-14T15:35:55.792667+00:00",
+    "labelText": "Crispy Fried Egg Nutrition Typical values per 100g per Ea. Energy kJ 544 370 Energy kcal 130.05 88.43 Protein 0g 0.00g Fat 14.71g 10.00g of which saturates 1.03g 0.70g Carbohydrate 0g 0.00g of which sugars 0g 0.00g Salt 0.0g 0.00g of which sodium 0g 0.00g Vitamins and Minerals Ingredients: Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).) Contains: Eggs",
+    "ingredients": "Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).)",
+    "contains": "Eggs"
+  },
+  "-290": {
+    "id": "-290",
+    "venueId": "1",
+    "dish": "Pancakes",
+    "dateText": "Sunday, December 20, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-14T15:35:56.485853+00:00",
+    "labelText": "Pancakes Nutrition Typical values per 100g per Portion Energy kJ 886 6 Energy kcal 211.52 1.41 Protein 4.10g 0.03g Fat 2.40g 0.02g of which saturates 0.30g 0.00g Carbohydrate 42.00g 0.28g of which sugars 14.70g 0.10g Salt 0.29g 0.00g of which sodium 0.12g 0.00g Vitamins and Minerals Ingredients: Pancake : American (Water, Fortified **WHEAT ** Flour (with Calcium Carbonate, Iron, Niacin, Thiamin), Sugar, Vegetable Oil (Rapeseed), Cornflour, Raising Agents (E450i, E500), **WHEAT ** Starch, Sea Salt, Flavouring.) Contains: Cereals containing gluten, Wheat",
+    "ingredients": "Pancake : American (Water, Fortified **WHEAT ** Flour (with Calcium Carbonate, Iron, Niacin, Thiamin), Sugar, Vegetable Oil (Rapeseed), Cornflour, Raising Agents (E450i, E500), **WHEAT ** Starch, Sea Salt, Flavouring.)",
+    "contains": "Cereals containing gluten, Wheat"
+  },
+  "-277": {
+    "id": "-277",
+    "venueId": "1",
+    "dish": "Plant Sausage",
+    "dateText": "Sunday, December 20, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-14T15:35:57.141907+00:00",
+    "labelText": "Plant Sausage Nutrition Typical values per 100g per Portion Energy kJ 896 3095 Energy kcal 213.91 739.27 Protein 13.30g 45.96g Fat 12.20g 42.16g of which saturates 0.87g 3.01g Carbohydrate 10.60g 36.63g of which sugars 1.30g 4.49g Salt 1.68g 5.81g of which sodium 0.67g 2.32g Vitamins and Minerals Ingredients: Sausage : Plant (Water, textured **Soya** protein 11%, Rapeseed Oil, textured Pea Protein 9%, Pea Protein, Pea Flour, Seasoning Salt, Maltodextrin, White Pepper, Mace, Nutmeg, Coriander, Beetroot Powder, Onion Powder, Yeast, Extract, Paprika, Ginger, Allspice, Thyme, Natural Flavouring, Antioxidant Citric Acid, Spice Extract, Garlic Oil, Potato Starch, Maize Flour, Stabiliser Methyl Cellulose, Maltodextrin, Dextrose, Konjac, Sage, Black Pepper, Casing sodium alginate, konjac gum, guar gum) Contains: Soy",
+    "ingredients": "Sausage : Plant (Water, textured **Soya** protein 11%, Rapeseed Oil, textured Pea Protein 9%, Pea Protein, Pea Flour, Seasoning Salt, Maltodextrin, White Pepper, Mace, Nutmeg, Coriander, Beetroot Powder, Onion Powder, Yeast, Extract, Paprika, Ginger, Allspice, Thyme, Natural Flavouring, Antioxidant Citric Acid, Spice Extract, Garlic Oil, Potato Starch, Maize Flour, Stabiliser Methyl Cellulose, Maltodextrin, Dextrose, Konjac, Sage, Black Pepper, Casing sodium alginate, konjac gum, guar gum)",
+    "contains": "Soy"
   }
 }

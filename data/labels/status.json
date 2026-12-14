@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-14T08:55:30.583104+00:00",
-  "lastCheckedUTC": "2026-12-14T13:19:19.846490+00:00",
+  "menuCapturedAtUTC": "2026-12-14T14:17:58.970016+00:00",
+  "lastCheckedUTC": "2026-12-14T15:35:57.328441+00:00",
   "totalDishEntries": 13318,
-  "withRecentLabels": 11443,
-  "withIngredientsField": 10945,
-  "labelCoveragePercent": 85.92,
+  "withRecentLabels": 11793,
+  "withIngredientsField": 11291,
+  "labelCoveragePercent": 88.55,
   "byVenue": [
     {
       "venue": "Square",
@@ -16,7 +16,7 @@
       "venue": "Park Eat Food",
       "venueId": "1",
       "total": 1889,
-      "withLabels": 1635
+      "withLabels": 1639
     },
     {
       "venue": "St Patrick's",
@@ -64,7 +64,7 @@
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2680,
-      "withLabels": 2225
+      "withLabels": 2298
     },
     {
       "venue": "Library Cafe",
@@ -106,7 +106,7 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2092,
-      "withLabels": 1382
+      "withLabels": 1655
     }
   ],
   "lastBatch": {
