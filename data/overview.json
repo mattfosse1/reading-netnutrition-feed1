@@ -1,47 +1,47 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-14T19:46:57.017252+00:00",
+  "capturedAtUTC": "2026-12-15T08:23:45.844759+00:00",
   "status": "success",
   "venuesFound": 17,
-  "menus": 201,
-  "dishEntries": 13318,
-  "uniqueDishes": 1396,
+  "menus": 190,
+  "dishEntries": 12627,
+  "uniqueDishes": 1363,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Monday, December 14, 2026",
     "Tuesday, December 15, 2026",
     "Wednesday, December 16, 2026",
     "Thursday, December 17, 2026",
     "Friday, December 18, 2026",
     "Saturday, December 19, 2026",
-    "Sunday, December 20, 2026"
+    "Sunday, December 20, 2026",
+    "Monday, December 21, 2026"
   ],
   "locations": [
     {
       "name": "Square",
-      "menus": 5,
-      "dishEntries": 419
+      "menus": 4,
+      "dishEntries": 333
     },
     {
       "name": "Park Eat Food",
-      "menus": 28,
-      "dishEntries": 1889
+      "menus": 25,
+      "dishEntries": 1634
     },
     {
       "name": "St Patrick's",
-      "menus": 21,
-      "dishEntries": 1505
+      "menus": 20,
+      "dishEntries": 1427
     },
     {
       "name": "Wantage",
-      "menus": 17,
-      "dishEntries": 907
+      "menus": 14,
+      "dishEntries": 736
     },
     {
       "name": "Dairy Bar",
       "menus": 17,
-      "dishEntries": 367
+      "dishEntries": 365
     },
     {
       "name": "Park House",
@@ -61,7 +61,7 @@
     {
       "name": "Greenlands Heyworth",
       "menus": 21,
-      "dishEntries": 903
+      "dishEntries": 917
     },
     {
       "name": "Greenlands Hospitality and Events",
@@ -71,7 +71,7 @@
     {
       "name": "Library Cafe",
       "menus": 5,
-      "dishEntries": 570
+      "dishEntries": 559
     },
     {
       "name": "Dol.che Vita",
@@ -80,13 +80,13 @@
     },
     {
       "name": "HBS Cafe (Whiteknights)",
-      "menus": 5,
-      "dishEntries": 380
+      "menus": 4,
+      "dishEntries": 304
     },
     {
       "name": "Wilderness Kitchen",
-      "menus": 10,
-      "dishEntries": 130
+      "menus": 8,
+      "dishEntries": 104
     },
     {
       "name": "Enterprise",
@@ -96,12 +96,12 @@
     {
       "name": "Cafe No.1 at Thames Valley Science Park",
       "menus": 5,
-      "dishEntries": 235
+      "dishEntries": 233
     },
     {
       "name": "Reading Hospitality & Events",
       "menus": 21,
-      "dishEntries": 2092
+      "dishEntries": 2094
     }
   ],
   "extractionErrors": [],
