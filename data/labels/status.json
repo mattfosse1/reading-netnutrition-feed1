@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-15T08:23:45.844759+00:00",
-  "lastCheckedUTC": "2026-12-15T09:42:19.153533+00:00",
+  "lastCheckedUTC": "2026-12-15T11:16:36.485050+00:00",
   "totalDishEntries": 12627,
-  "withRecentLabels": 11580,
-  "withIngredientsField": 11114,
-  "labelCoveragePercent": 91.71,
+  "withRecentLabels": 11930,
+  "withIngredientsField": 11459,
+  "labelCoveragePercent": 94.48,
   "byVenue": [
     {
       "venue": "Square",
@@ -58,13 +58,13 @@
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 917,
-      "withLabels": 812
+      "withLabels": 917
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2680,
-      "withLabels": 2297
+      "withLabels": 2542
     },
     {
       "venue": "Library Cafe",
