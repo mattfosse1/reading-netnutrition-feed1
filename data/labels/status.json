@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-15T08:23:45.844759+00:00",
-  "lastCheckedUTC": "2026-12-15T11:16:36.485050+00:00",
+  "lastCheckedUTC": "2026-12-15T13:05:35.981058+00:00",
   "totalDishEntries": 12627,
-  "withRecentLabels": 11930,
-  "withIngredientsField": 11459,
-  "labelCoveragePercent": 94.48,
+  "withRecentLabels": 12280,
+  "withIngredientsField": 11798,
+  "labelCoveragePercent": 97.25,
   "byVenue": [
     {
       "venue": "Square",
@@ -64,19 +64,19 @@
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2680,
-      "withLabels": 2542
+      "withLabels": 2680
     },
     {
       "venue": "Library Cafe",
       "venueId": "5",
       "total": 559,
-      "withLabels": 456
+      "withLabels": 559
     },
     {
       "venue": "Dol.che Vita",
       "venueId": "6",
       "total": 465,
-      "withLabels": 372
+      "withLabels": 465
     },
     {
       "venue": "HBS Cafe (Whiteknights)",
@@ -94,7 +94,7 @@
       "venue": "Enterprise",
       "venueId": "9",
       "total": 225,
-      "withLabels": 180
+      "withLabels": 196
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
