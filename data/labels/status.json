@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-16T07:25:00.917630+00:00",
-  "lastCheckedUTC": "2026-12-16T09:30:44.820083+00:00",
+  "lastCheckedUTC": "2026-12-16T10:27:43.203708+00:00",
   "totalDishEntries": 11907,
-  "withRecentLabels": 11590,
-  "withIngredientsField": 11163,
-  "labelCoveragePercent": 97.34,
+  "withRecentLabels": 11907,
+  "withIngredientsField": 11473,
+  "labelCoveragePercent": 100.0,
   "byVenue": [
     {
       "venue": "Square",
@@ -94,24 +94,24 @@
       "venue": "Enterprise",
       "venueId": "9",
       "total": 225,
-      "withLabels": 222
+      "withLabels": 225
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
       "total": 231,
-      "withLabels": 186
+      "withLabels": 231
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2089,
-      "withLabels": 1820
+      "withLabels": 2089
     }
   ],
   "lastBatch": {
-    "attempted": 350,
-    "newLabels": 350,
+    "attempted": 317,
+    "newLabels": 317,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
