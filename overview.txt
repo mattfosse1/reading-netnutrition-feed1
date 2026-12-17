@@ -1,32 +1,32 @@
 University of Reading - Public NetNutrition menu overview
 Locations: 17
-Menus: 179
-Dish entries: 11907
-Unique dishes: 1328
+Menus: 168
+Dish entries: 11192
+Unique dishes: 1308
 Unique dishes definition: distinct displayed dish names, case-insensitive, whitespace normalised; not confirmed unique recipes.
-Captured UTC: 2026-12-16T19:03:36.415741+00:00
+Captured UTC: 2026-12-17T07:23:58.357644+00:00
 Status: success
 Errors: 0
-Menu dates: Wednesday, December 16, 2026 to Tuesday, December 22, 2026
+Menu dates: Thursday, December 17, 2026 to Wednesday, December 23, 2026
 
 Location | Menus | Dish entries
-Square | 3 | 247
-Park Eat Food | 22 | 1375
-St Patrick's | 19 | 1347
-Wantage | 11 | 568
-Dairy Bar | 17 | 362
+Square | 2 | 167
+Park Eat Food | 19 | 1122
+St Patrick's | 18 | 1268
+Wantage | 8 | 405
+Dairy Bar | 17 | 360
 Park House | 14 | 296
 Street Food Markets | 1 | 10
 Greenlands Bar | 7 | 245
-Greenlands Heyworth | 21 | 913
+Greenlands Heyworth | 21 | 906
 Greenlands Hospitality and Events | 14 | 2680
-Library Cafe | 5 | 548
+Library Cafe | 5 | 537
 Dol.che Vita | 5 | 465
-HBS Cafe (Whiteknights) | 3 | 228
-Wilderness Kitchen | 6 | 78
+HBS Cafe (Whiteknights) | 2 | 152
+Wilderness Kitchen | 4 | 52
 Enterprise | 5 | 225
-Cafe No.1 at Thames Valley Science Park | 5 | 231
-Reading Hospitality & Events | 21 | 2089
+Cafe No.1 at Thames Valley Science Park | 5 | 229
+Reading Hospitality & Events | 21 | 2073
 
 Counts refer to published menu entries, not all recipes in the CBORD database.
 This is not an approved food-safety or allergen information source.
