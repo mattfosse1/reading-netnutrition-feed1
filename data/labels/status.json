@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-18T07:27:45.013214+00:00",
-  "lastCheckedUTC": "2026-12-18T11:18:14.896175+00:00",
+  "lastCheckedUTC": "2026-12-18T12:14:05.786514+00:00",
   "totalDishEntries": 10308,
-  "withRecentLabels": 9950,
-  "withIngredientsField": 9681,
-  "labelCoveragePercent": 96.53,
+  "withRecentLabels": 10300,
+  "withIngredientsField": 10028,
+  "labelCoveragePercent": 99.92,
   "byVenue": [
     {
       "venue": "Square",
@@ -106,7 +106,7 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2234,
-      "withLabels": 1876
+      "withLabels": 2226
     }
   ],
   "lastBatch": {
