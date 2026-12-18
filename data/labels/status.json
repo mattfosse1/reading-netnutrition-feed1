@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-18T07:27:45.013214+00:00",
-  "lastCheckedUTC": "2026-12-18T09:24:18.966189+00:00",
+  "lastCheckedUTC": "2026-12-18T10:21:40.547985+00:00",
   "totalDishEntries": 10308,
-  "withRecentLabels": 9250,
-  "withIngredientsField": 8988,
-  "labelCoveragePercent": 89.74,
+  "withRecentLabels": 9600,
+  "withIngredientsField": 9333,
+  "labelCoveragePercent": 93.13,
   "byVenue": [
     {
       "venue": "Square",
@@ -22,7 +22,7 @@
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 1187,
-      "withLabels": 1177
+      "withLabels": 1187
     },
     {
       "venue": "Wantage",
@@ -34,13 +34,13 @@
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 358,
-      "withLabels": 298
+      "withLabels": 358
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 257,
-      "withLabels": 252
+      "withLabels": 257
     },
     {
       "venue": "Street Food Markets",
@@ -52,19 +52,19 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 210
+      "withLabels": 245
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 906,
-      "withLabels": 778
+      "withLabels": 906
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 2680,
-      "withLabels": 2297
+      "withLabels": 2409
     },
     {
       "venue": "Library Cafe",
