@@ -1,34 +1,34 @@
 # University of Reading: NetNutrition menu overview
 
-**Actual data-derived snapshot.** Captured at 2026-12-17T19:05:54.205029+00:00
+**Actual data-derived snapshot.** Captured at 2026-12-18T07:27:45.013214+00:00
 This is a small companion to the full menu JSON for retrieval-limited readers.
 
 - Locations: **17**
-- Published menus: **168**
-- Menu dish entries: **11192**
-- Unique dishes (distinct displayed names): **1308**
+- Published menus: **151**
+- Menu dish entries: **10308**
+- Unique dishes (distinct displayed names): **1276**
 - Extraction status: **success** (0 errors)
-- Published menu dates: Thursday, December 17, 2026 to Wednesday, December 23, 2026
+- Published menu dates: Friday, December 18, 2026 to Thursday, December 24, 2026
 
 | Location | Menus | Dish entries |
 | --- | ---: | ---: |
-| Square | 2 | 167 |
-| Park Eat Food | 19 | 1122 |
-| St Patrick's | 18 | 1268 |
-| Wantage | 8 | 405 |
-| Dairy Bar | 17 | 360 |
-| Park House | 14 | 296 |
-| Street Food Markets | 1 | 10 |
+| Square | 1 | 85 |
+| Park Eat Food | 16 | 861 |
+| St Patrick's | 17 | 1187 |
+| Wantage | 5 | 236 |
+| Dairy Bar | 17 | 358 |
+| Park House | 13 | 257 |
+| Street Food Markets | 0 | 0 |
 | Greenlands Bar | 7 | 245 |
 | Greenlands Heyworth | 21 | 906 |
 | Greenlands Hospitality and Events | 14 | 2680 |
-| Library Cafe | 5 | 537 |
-| Dol.che Vita | 5 | 465 |
-| HBS Cafe (Whiteknights) | 2 | 152 |
-| Wilderness Kitchen | 4 | 52 |
-| Enterprise | 5 | 225 |
-| Cafe No.1 at Thames Valley Science Park | 5 | 229 |
-| Reading Hospitality & Events | 21 | 2073 |
+| Library Cafe | 4 | 423 |
+| Dol.che Vita | 4 | 372 |
+| HBS Cafe (Whiteknights) | 1 | 76 |
+| Wilderness Kitchen | 2 | 26 |
+| Enterprise | 4 | 180 |
+| Cafe No.1 at Thames Valley Science Park | 4 | 182 |
+| Reading Hospitality & Events | 21 | 2234 |
 
 **Important:** Counts refer to menu appearances, not distinct recipes.
 This is not a full-dish analysis. Do not claim to have inspected
