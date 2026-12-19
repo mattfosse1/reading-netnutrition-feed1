@@ -1,46 +1,46 @@
 {
-  "menuCapturedAtUTC": "2026-12-18T19:09:11.926338+00:00",
-  "lastCheckedUTC": "2026-12-19T06:04:47.366251+00:00",
-  "totalDishEntries": 10308,
-  "withRecentLabels": 10308,
-  "withIngredientsField": 10036,
-  "labelCoveragePercent": 100.0,
+  "menuCapturedAtUTC": "2026-12-19T07:14:03.385602+00:00",
+  "lastCheckedUTC": "2026-12-19T07:30:45.525754+00:00",
+  "totalDishEntries": 9413,
+  "withRecentLabels": 8026,
+  "withIngredientsField": 7839,
+  "labelCoveragePercent": 85.27,
   "byVenue": [
     {
       "venue": "Square",
       "venueId": "11",
-      "total": 85,
-      "withLabels": 85
+      "total": 0,
+      "withLabels": 0
     },
     {
       "venue": "Park Eat Food",
       "venueId": "1",
-      "total": 861,
-      "withLabels": 861
+      "total": 604,
+      "withLabels": 452
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
-      "total": 1187,
-      "withLabels": 1187
+      "total": 1089,
+      "withLabels": 934
     },
     {
       "venue": "Wantage",
       "venueId": "15",
-      "total": 236,
-      "withLabels": 236
+      "total": 62,
+      "withLabels": 31
     },
     {
       "venue": "Dairy Bar",
       "venueId": "17",
-      "total": 358,
-      "withLabels": 358
+      "total": 356,
+      "withLabels": 296
     },
     {
       "venue": "Park House",
       "venueId": "12",
-      "total": 257,
-      "withLabels": 257
+      "total": 218,
+      "withLabels": 213
     },
     {
       "venue": "Street Food Markets",
@@ -52,66 +52,66 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 245
+      "withLabels": 210
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
-      "total": 906,
-      "withLabels": 906
+      "total": 905,
+      "withLabels": 777
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
-      "total": 2680,
-      "withLabels": 2680
+      "total": 2681,
+      "withLabels": 2297
     },
     {
       "venue": "Library Cafe",
       "venueId": "5",
-      "total": 423,
-      "withLabels": 423
+      "total": 309,
+      "withLabels": 309
     },
     {
       "venue": "Dol.che Vita",
       "venueId": "6",
-      "total": 372,
-      "withLabels": 372
+      "total": 279,
+      "withLabels": 279
     },
     {
       "venue": "HBS Cafe (Whiteknights)",
       "venueId": "7",
-      "total": 76,
-      "withLabels": 76
+      "total": 0,
+      "withLabels": 0
     },
     {
       "venue": "Wilderness Kitchen",
       "venueId": "8",
-      "total": 26,
-      "withLabels": 26
+      "total": 0,
+      "withLabels": 0
     },
     {
       "venue": "Enterprise",
       "venueId": "9",
-      "total": 180,
-      "withLabels": 180
+      "total": 135,
+      "withLabels": 135
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
-      "total": 182,
-      "withLabels": 182
+      "total": 135,
+      "withLabels": 135
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
-      "total": 2234,
-      "withLabels": 2234
+      "total": 2395,
+      "withLabels": 1958
     }
   ],
   "lastBatch": {
-    "attempted": 0,
-    "newLabels": 0,
+    "attempted": 350,
+    "newLabels": 350,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
