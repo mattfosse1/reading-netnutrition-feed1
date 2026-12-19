@@ -3254,5 +3254,137 @@
     "labelText": "Ice Cream Selection (VG, V, H) Nutrition Typical values per 100g per Portion Energy kJ 545 436 Energy kcal 130.08 104.06 Protein 0.58g 0.46g Fat 5.78g 4.62g of which saturates 4.92g 3.94g Carbohydrate 18.25g 14.60g of which sugars 13.25g 10.60g Salt 0.15g 0.12g of which sodium 0.06g 0.05g Vitamins and Minerals Ingredients: Ice Cream : Chocolate : Vegan (water, sugar, coconut **Milk** [coconut (55%), water], glucose syrup, cocoa mass (5%) (contains cocoa solids 47% minimum), dextrose, cocoa powder, emulsifier: mono and di glycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. vanilla extract.), Ice Cream : Strawberry : Vegan (water, glucose syrup, sugar, strawberries in syrup (8%) [strawberries (56%), sugar, water, gelling agent: pectin], coconut oil, strawberry puree (4%), soluble corn fibre, lime juice, **Soya** protein isolate, dextrose, emulsifier: mono and di glycerides of fatty acids, stabilisers: locust bean gum, guar gum and carrageenan, natural flavourings, sea salt, natural colours; red beet extract, spirulina extract.), Ice Cream : Vanilla : Vegan (water, glucose syrup, sugar, coconut oil, soluble corn fibre, **Soya** protein isolate, dextrose, emulsifier: mono and di glycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. vanilla extract, salt, natural flavouring, spent vanilla bean, natural colour: carotenes.), Ice Cream : Salted Caramel : Vegan (water, glucose syrup, sugar, coconut oil, caramel (1.2%) (sugar, water, starch), **Soya** protein isolate, dextrose, emulsifier: mono and diglycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. burnt sugar syrup, English sea salt, natural flavourings.) Contains: Soy",
     "ingredients": "Ice Cream : Chocolate : Vegan (water, sugar, coconut **Milk** [coconut (55%), water], glucose syrup, cocoa mass (5%) (contains cocoa solids 47% minimum), dextrose, cocoa powder, emulsifier: mono and di glycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. vanilla extract.), Ice Cream : Strawberry : Vegan (water, glucose syrup, sugar, strawberries in syrup (8%) [strawberries (56%), sugar, water, gelling agent: pectin], coconut oil, strawberry puree (4%), soluble corn fibre, lime juice, **Soya** protein isolate, dextrose, emulsifier: mono and di glycerides of fatty acids, stabilisers: locust bean gum, guar gum and carrageenan, natural flavourings, sea salt, natural colours; red beet extract, spirulina extract.), Ice Cream : Vanilla : Vegan (water, glucose syrup, sugar, coconut oil, soluble corn fibre, **Soya** protein isolate, dextrose, emulsifier: mono and di glycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. vanilla extract, salt, natural flavouring, spent vanilla bean, natural colour: carotenes.), Ice Cream : Salted Caramel : Vegan (water, glucose syrup, sugar, coconut oil, caramel (1.2%) (sugar, water, starch), **Soya** protein isolate, dextrose, emulsifier: mono and diglycerides of fatty acids. stabilisers: locust bean gum, guar gum and carrageenan. burnt sugar syrup, English sea salt, natural flavourings.)",
     "contains": "Soy"
+  },
+  "4201942": {
+    "id": "4201942",
+    "venueId": "17",
+    "dish": "Avocado Toast Slow Roasted Vine Tomatoes",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:24.221979+00:00",
+    "labelText": "Avocado Toast Slow Roasted Vine Tomatoes Nutrition Typical values per 100g per ptns Energy kJ 587 1708 Energy kcal 140.29 407.96 Protein 2.87g 8.34g Fat 7.18g 20.89g of which saturates 1.09g 3.17g Carbohydrate 17.11g 49.77g of which sugars 0.81g 2.36g Salt 0.72g 2.09g of which sodium 0.29g 0.84g Vitamins and Minerals Ingredients: Bread : Sourdough - White : Sliced : Hob (White **Wheat ** Flour ( **Wheat ** Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Salt, Organic Dark **Rye ** Flour), Chunky Avocado Smash (Hass avocado (98.2%), Lime Juice, Salt, Ground black pepper.), Tomatoes : Cherry Red Vine (W) (Cherry Tomatoes on the Vine), Avocado : Halves (Avocado, Ascorbic Acid, Salt, Citric Acid), Oil : Olive : Extra Virgin (Extra Virgin Olive Oil), Lemon (W) (Lemon : .), Chives (W) (Chives), Tabasco : Sauce (Distilled Vinegar, Red Pepper (19%) and Salt.), Maldon Sea Salt (W, B) (Salt), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).) Contains: Cereals containing gluten, Rye, Wheat",
+    "ingredients": "Bread : Sourdough - White : Sliced : Hob (White **Wheat ** Flour ( **Wheat ** Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Salt, Organic Dark **Rye ** Flour), Chunky Avocado Smash (Hass avocado (98.2%), Lime Juice, Salt, Ground black pepper.), Tomatoes : Cherry Red Vine (W) (Cherry Tomatoes on the Vine), Avocado : Halves (Avocado, Ascorbic Acid, Salt, Citric Acid), Oil : Olive : Extra Virgin (Extra Virgin Olive Oil), Lemon (W) (Lemon : .), Chives (W) (Chives), Tabasco : Sauce (Distilled Vinegar, Red Pepper (19%) and Salt.), Maldon Sea Salt (W, B) (Salt), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
+    "contains": "Cereals containing gluten, Rye, Wheat"
+  },
+  "4201943": {
+    "id": "4201943",
+    "venueId": "17",
+    "dish": "Bacon & Egg Ciabatta",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:24.854246+00:00",
+    "labelText": "Bacon & Egg Ciabatta Nutrition Typical values per 100g per Ea. Energy kJ 865 2897 Energy kcal 206.56 691.98 Protein 8.62g 28.88g Fat 12.03g 40.31g of which saturates 2.92g 9.77g Carbohydrate 17.33g 58.06g of which sugars 0.32g 1.08g Salt 1.64g 5.51g of which sodium 0.66g 2.20g Vitamins and Minerals Ingredients: Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Bacon : Streaky : UK : Unsmoked, Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).) Contains: Cereals containing gluten, Eggs, Wheat",
+    "ingredients": "Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Bacon : Streaky : UK : Unsmoked, Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).)",
+    "contains": "Cereals containing gluten, Eggs, Wheat"
+  },
+  "4201944": {
+    "id": "4201944",
+    "venueId": "17",
+    "dish": "Bacon & Egg Ciabatta GA",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:25.491145+00:00",
+    "labelText": "Bacon & Egg Ciabatta GA Nutrition Typical values per 100g per Ea. Energy kJ 972 3887 Energy kcal 232.07 928.30 Protein 8.16g 32.64g Fat 12.58g 50.32g of which saturates 2.64g 10.54g Carbohydrate 19.00g 76.00g of which sugars 2.30g 9.20g Salt 1.30g 5.20g of which sodium 0.52g 2.08g Vitamins and Minerals Ingredients: Ciabatta : Brown : Gluten Alternative (maize starch, sourdough 14% (rice flour, water) water, rice flour, sunflower seeds (7%), buckwheat flour (5.5%), flaxseeds (5%), yeast, vegetable fibre (psyllium, bamboo) apple extract, rice starch, thickener: hydroxypropyl methyl cellulose. sunflower oil, rice syrup, whole rice flour, **Soya** PROTEIN, millet flour, extra virgin olive oil, sea salt, acids: citric acid, tartaric acid.), Bacon : Streaky : UK : Unsmoked, Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).) Contains: Eggs, Soy",
+    "ingredients": "Ciabatta : Brown : Gluten Alternative (maize starch, sourdough 14% (rice flour, water) water, rice flour, sunflower seeds (7%), buckwheat flour (5.5%), flaxseeds (5%), yeast, vegetable fibre (psyllium, bamboo) apple extract, rice starch, thickener: hydroxypropyl methyl cellulose. sunflower oil, rice syrup, whole rice flour, **Soya** PROTEIN, millet flour, extra virgin olive oil, sea salt, acids: citric acid, tartaric acid.), Bacon : Streaky : UK : Unsmoked, Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).)",
+    "contains": "Eggs, Soy"
+  },
+  "4201945": {
+    "id": "4201945",
+    "venueId": "17",
+    "dish": "Bacon Ciabatta",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:26.135781+00:00",
+    "labelText": "Bacon Ciabatta Nutrition Typical values per 100g per Ea. Energy kJ 1075 2527 Energy kcal 256.83 603.55 Protein 12.29g 28.88g Fat 12.90g 30.31g of which saturates 3.86g 9.07g Carbohydrate 24.71g 58.06g of which sugars 0.46g 1.08g Salt 2.34g 5.51g of which sodium 0.94g 2.20g Vitamins and Minerals Ingredients: Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Bacon : Streaky : UK : Unsmoked Contains: Cereals containing gluten, Wheat",
+    "ingredients": "Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Bacon : Streaky : UK : Unsmoked",
+    "contains": "Cereals containing gluten, Wheat"
+  },
+  "4201946": {
+    "id": "4201946",
+    "venueId": "17",
+    "dish": "Bacon Ciabatta GA",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:26.764510+00:00",
+    "labelText": "Bacon Ciabatta GA Nutrition Typical values per 100g per Ea. Energy kJ 1161 2323 Energy kcal 277.37 554.73 Protein 12.92g 25.84g Fat 15.46g 30.92g of which saturates 4.42g 8.84g Carbohydrate 19.00g 38.00g of which sugars 2.30g 4.60g Salt 2.14g 4.28g of which sodium 0.86g 1.71g Vitamins and Minerals Ingredients: Ciabatta : Brown : Gluten Alternative (maize starch, sourdough 14% (rice flour, water) water, rice flour, sunflower seeds (7%), buckwheat flour (5.5%), flaxseeds (5%), yeast, vegetable fibre (psyllium, bamboo) apple extract, rice starch, thickener: hydroxypropyl methyl cellulose. sunflower oil, rice syrup, whole rice flour, **Soya** PROTEIN, millet flour, extra virgin olive oil, sea salt, acids: citric acid, tartaric acid.), Bacon : Streaky : UK : Unsmoked Contains: Soy",
+    "ingredients": "Ciabatta : Brown : Gluten Alternative (maize starch, sourdough 14% (rice flour, water) water, rice flour, sunflower seeds (7%), buckwheat flour (5.5%), flaxseeds (5%), yeast, vegetable fibre (psyllium, bamboo) apple extract, rice starch, thickener: hydroxypropyl methyl cellulose. sunflower oil, rice syrup, whole rice flour, **Soya** PROTEIN, millet flour, extra virgin olive oil, sea salt, acids: citric acid, tartaric acid.), Bacon : Streaky : UK : Unsmoked",
+    "contains": "Soy"
+  },
+  "4201947": {
+    "id": "4201947",
+    "venueId": "17",
+    "dish": "Egg Ciabatta",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:27.404558+00:00",
+    "labelText": "Egg Ciabatta Nutrition Typical values per 100g per Ea. Energy kJ 753 1768 Energy kcal 179.74 422.38 Protein 4.19g 9.84g Fat 8.00g 18.79g of which saturates 0.82g 1.93g Carbohydrate 24.71g 58.06g of which sugars 0.46g 1.08g Salt 0.91g 2.15g of which sodium 0.37g 0.86g Vitamins and Minerals Ingredients: Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).) Contains: Cereals containing gluten, Eggs, Wheat",
+    "ingredients": "Ciabatta Roll (White Flour (**Wheat** Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Olive Oil, Yeast, Salt), Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).)",
+    "contains": "Cereals containing gluten, Eggs, Wheat"
+  },
+  "4201948": {
+    "id": "4201948",
+    "venueId": "17",
+    "dish": "Egg Ciabatta GA",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:28.036844+00:00",
+    "labelText": "Egg Ciabatta GA Nutrition Typical values per 100g per Ea. Energy kJ 782 1564 Energy kcal 186.78 373.57 Protein 3.40g 6.80g Fat 9.70g 19.40g of which saturates 0.85g 1.70g Carbohydrate 19.00g 38.00g of which sugars 2.30g 4.60g Salt 0.46g 0.92g of which sodium 0.18g 0.37g Vitamins and Minerals Ingredients: Ciabatta : Brown : Gluten Alternative (maize starch, sourdough 14% (rice flour, water) water, rice flour, sunflower seeds (7%), buckwheat flour (5.5%), flaxseeds (5%), yeast, vegetable fibre (psyllium, bamboo) apple extract, rice starch, thickener: hydroxypropyl methyl cellulose. sunflower oil, rice syrup, whole rice flour, **Soya** PROTEIN, millet flour, extra virgin olive oil, sea salt, acids: citric acid, tartaric acid.), Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).) Contains: Eggs, Soy",
+    "ingredients": "Ciabatta : Brown : Gluten Alternative (maize starch, sourdough 14% (rice flour, water) water, rice flour, sunflower seeds (7%), buckwheat flour (5.5%), flaxseeds (5%), yeast, vegetable fibre (psyllium, bamboo) apple extract, rice starch, thickener: hydroxypropyl methyl cellulose. sunflower oil, rice syrup, whole rice flour, **Soya** PROTEIN, millet flour, extra virgin olive oil, sea salt, acids: citric acid, tartaric acid.), Eggs : Free Range : Medium, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).)",
+    "contains": "Eggs, Soy"
+  },
+  "4201949": {
+    "id": "4201949",
+    "venueId": "17",
+    "dish": "Warrings - Croissants",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:28.668266+00:00",
+    "labelText": "Warrings - Croissants Nutrition Typical values per 100g per ea. Energy kJ 1775 1118 Energy kcal 424.00 267.12 Protein 8.00g 5.04g Fat 23.00g 14.49g of which saturates 15.00g 9.45g Carbohydrate 45.00g 28.35g of which sugars 6.70g 4.22g Salt 1.20g 0.76g of which sodium 0.48g 0.30g Vitamins and Minerals Ingredients: **Wheat flour, **Butter** 23%, Water, Yeast, Sugar, **Eggs**, Salt, **Wheat** (**Gluten**)**, Flour Treatment Agents (Alphaamylases, Hemicellulases, Ascorbic Acid)) Contains: Cereals containing gluten, Eggs, Milk, Wheat",
+    "ingredients": "**Wheat flour, **Butter** 23%, Water, Yeast, Sugar, **Eggs**, Salt, **Wheat** (**Gluten**)**, Flour Treatment Agents (Alphaamylases, Hemicellulases, Ascorbic Acid))",
+    "contains": "Cereals containing gluten, Eggs, Milk, Wheat"
+  },
+  "4201952": {
+    "id": "4201952",
+    "venueId": "17",
+    "dish": "Warings Pain Au Chocolate",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:29.328579+00:00",
+    "labelText": "Warings Pain Au Chocolate Nutrition Typical values per 100g per ea. Energy kJ 1549 1038 Energy kcal 369.98 247.89 Protein 7.50g 5.03g Fat 20.30g 13.60g of which saturates 12.80g 8.58g Carbohydrate 39.40g 26.40g of which sugars 10.00g 6.70g Salt 0.91g 0.61g of which sodium 0.36g 0.24g Vitamins and Minerals Ingredients: **Wheat** flour, fine butter (**Milk**) 21%, water, chocolate 9% (sugar, cocoa mass, cocoa butter, emulsifier (**Soya** lecithin), natural vanilla flavouring), yeast, sugar, **Eggs**, salt, **Wheat** **Gluten**, flour treatment agents (alpha-amylases,hemicellulases, ascorbic acid)) Contains: Cereals containing gluten, Eggs, Milk, Soy, Wheat",
+    "ingredients": "**Wheat** flour, fine butter (**Milk**) 21%, water, chocolate 9% (sugar, cocoa mass, cocoa butter, emulsifier (**Soya** lecithin), natural vanilla flavouring), yeast, sugar, **Eggs**, salt, **Wheat** **Gluten**, flour treatment agents (alpha-amylases,hemicellulases, ascorbic acid))",
+    "contains": "Cereals containing gluten, Eggs, Milk, Soy, Wheat"
+  },
+  "4201950": {
+    "id": "4201950",
+    "venueId": "17",
+    "dish": "Warrings - Double Knot Doughnut",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:29.957577+00:00",
+    "labelText": "Warrings - Double Knot Doughnut Nutrition Typical values per 100g per ea. Energy kJ 1030 1339 Energy kcal 245.94 319.72 Protein 8.03g 10.44g Fat 5.47g 7.11g of which saturates 1.98g 2.57g Carbohydrate 41.34g 53.74g of which sugars 6.56g 8.53g Salt 1.97g 2.56g of which sodium 0.79g 1.02g Vitamins and Minerals Ingredients: **Wheat**?Flour (**Gluten**) (Calcium Carbonate, Iron, Niacin, Thiamin)), Sugar, Palm & Rapeseed Oils, Emulsifiers: E471, E472e, E481, Whole Dried?**Egg**, Raising Agents: E450, E500, Salt,?Whey Powder?(**Milk**), Flavouring, Colour E16a (ii), ChickPea Flour, Flour Treatment Agent E300, E920., Water, Yeast, Fondant (Sugar, Glucose Syrup, Water), Sugar, Vegetable Oil (**Soya**, Rapeseed), Vanilla Flavouring (Natural Flavouring, Water, propylene glycol (1,2- propandiol (E1520)), Caramel Sugar Syrup, Xanthan Gum (E415), Citric Acid (E330), Potassium Sorbate (E202), Glycerol (E422)) Contains: Cereals containing gluten, Eggs, Milk, Wheat",
+    "ingredients": "**Wheat**?Flour (**Gluten**) (Calcium Carbonate, Iron, Niacin, Thiamin)), Sugar, Palm & Rapeseed Oils, Emulsifiers: E471, E472e, E481, Whole Dried?**Egg**, Raising Agents: E450, E500, Salt,?Whey Powder?(**Milk**), Flavouring, Colour E16a (ii), ChickPea Flour, Flour Treatment Agent E300, E920., Water, Yeast, Fondant (Sugar, Glucose Syrup, Water), Sugar, Vegetable Oil (**Soya**, Rapeseed), Vanilla Flavouring (Natural Flavouring, Water, propylene glycol (1,2- propandiol (E1520)), Caramel Sugar Syrup, Xanthan Gum (E415), Citric Acid (E330), Potassium Sorbate (E202), Glycerol (E422))",
+    "contains": "Cereals containing gluten, Eggs, Milk, Wheat"
+  },
+  "4201951": {
+    "id": "4201951",
+    "venueId": "17",
+    "dish": "Warings Belgian Buns",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:30.586225+00:00",
+    "labelText": "Warings Belgian Buns Nutrition Typical values per 100g per ea. Energy kJ 1279 1982 Energy kcal 305.45 473.45 Protein 5.55g 8.60g Fat 6.13g 9.50g of which saturates 2.36g 3.66g Carbohydrate 57.27g 88.77g of which sugars 30.46g 47.21g Salt 6.14g 9.52g of which sodium 2.46g 3.81g Vitamins and Minerals Ingredients: White Flour (**Wheat**?Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Lemon Curd (Granulated Sugar, Water, Glucose Syrup, Vegetable Shortening (Palm Oil, Rapeseed Oil), **Wheat** Starch, Dried Whole?**Egg**?Powder, Modified **Wheat** Starch, Gelling Agent, E440a, Acidity Regulator E330, Lemon Oil, Salt, Acetic Acid E260, Colour E100, Acidity Regulator E331c), Fondant (Sugar, Glucose Syrup, Water), Currants (Currants, Sunflower oil), Sultanas (Sultanas, Sunflower Oil), Sugar, Yeast, Shortening (Vegetable Oil (Palm Oil, Palm Stearin, Rapeseed oil)), High Ratio Shortening (Vegetable Oil (Palm Oil, Rapeseed oil, Palm Fractions), Emulsifier (E471)),?**Egg**, Whole Cherries (Cherries, Glucose-fructose Syrup, Sugar, Preservative (Potassium Sorbate E202 & **Sulphur dioxide** E220), Acidity Regulator (Citric Acid E330), Colour (Erythrosine E127), Skimmed?**Milk**?Powder, Salt, Bread Improver (Palm Stearin, Emulsifier (E472e Monoand Diacetyl Tartaric Acid Esters of Mono- and Diglycerides of Fatty Acids), Rapeseed Oil, Flour Treatment Agent (E300 Ascorbic Acid), Enzyme (**Wheat**)) Contains: Cereals containing gluten, Eggs, Milk, Wheat",
+    "ingredients": "White Flour (**Wheat**?Flour (**Gluten**) (Calcium, Niacin, Iron, Thiamin)), Water, Lemon Curd (Granulated Sugar, Water, Glucose Syrup, Vegetable Shortening (Palm Oil, Rapeseed Oil), **Wheat** Starch, Dried Whole?**Egg**?Powder, Modified **Wheat** Starch, Gelling Agent, E440a, Acidity Regulator E330, Lemon Oil, Salt, Acetic Acid E260, Colour E100, Acidity Regulator E331c), Fondant (Sugar, Glucose Syrup, Water), Currants (Currants, Sunflower oil), Sultanas (Sultanas, Sunflower Oil), Sugar, Yeast, Shortening (Vegetable Oil (Palm Oil, Palm Stearin, Rapeseed oil)), High Ratio Shortening (Vegetable Oil (Palm Oil, Rapeseed oil, Palm Fractions), Emulsifier (E471)),?**Egg**, Whole Cherries (Cherries, Glucose-fructose Syrup, Sugar, Preservative (Potassium Sorbate E202 & **Sulphur dioxide** E220), Acidity Regulator (Citric Acid E330), Colour (Erythrosine E127), Skimmed?**Milk**?Powder, Salt, Bread Improver (Palm Stearin, Emulsifier (E472e Monoand Diacetyl Tartaric Acid Esters of Mono- and Diglycerides of Fatty Acids), Rapeseed Oil, Flour Treatment Agent (E300 Ascorbic Acid), Enzyme (**Wheat**))",
+    "contains": "Cereals containing gluten, Eggs, Milk, Wheat"
+  },
+  "4201953": {
+    "id": "4201953",
+    "venueId": "17",
+    "dish": "Warrings Jam Doughnut",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Breakfast",
+    "fetchedAtUTC": "2026-12-19T08:16:31.224247+00:00",
+    "labelText": "Warrings Jam Doughnut Nutrition Typical values per 100g per ea. Energy kJ 1028 925 Energy kcal 245.46 220.91 Protein 8.03g 7.23g Fat 5.47g 4.92g of which saturates 1.98g 1.78g Carbohydrate 41.24g 37.12g of which sugars 6.58g 5.92g Salt 1.97g 1.77g of which sodium 0.79g 0.71g Vitamins and Minerals Ingredients: **Wheat**?Flour (**Gluten**) (Calcium Carbonate, Iron, Niacin, Thiamin), Sugar, Palm Acidity Regulator: Sodium Citrate), Caster Sugar Contains: Cereals containing gluten, Eggs, Milk, Wheat",
+    "ingredients": "**Wheat**?Flour (**Gluten**) (Calcium Carbonate, Iron, Niacin, Thiamin), Sugar, Palm Acidity Regulator: Sodium Citrate), Caster Sugar",
+    "contains": "Cereals containing gluten, Eggs, Milk, Wheat"
   }
 }
