@@ -1,12 +1,12 @@
 University of Reading NetNutrition - Public Menu Statistics
 This is static text, not JavaScript or client-side rendering.
 Locations: 17
-Menus: 135
-Dish entries: 9413
-Unique dishes: 1184
+Menus: 129
+Dish entries: 9196
+Unique dishes: 1150
 Unique dishes means distinct published dish names, ignoring case and repeated whitespace; not necessarily distinct recipes.
-Snapshot UTC: 2026-12-19T18:58:38.095433+00:00
-Published dates: Saturday, December 19, 2026 through Friday, December 25, 2026
+Snapshot UTC: 2026-12-20T07:17:48.691648+00:00
+Published dates: Sunday, December 20, 2026 through Saturday, December 26, 2026
 Extraction errors: 0
 Counts are from the published NetNutrition menu snapshot, not the entire CBORD database.
 Not an authorised food-safety or allergen information source.
