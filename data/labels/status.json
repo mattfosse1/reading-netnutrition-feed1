@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-20T07:17:48.691648+00:00",
-  "lastCheckedUTC": "2026-12-20T10:08:47.710511+00:00",
+  "lastCheckedUTC": "2026-12-20T11:00:55.031752+00:00",
   "totalDishEntries": 9196,
-  "withRecentLabels": 9143,
-  "withIngredientsField": 8949,
-  "labelCoveragePercent": 99.42,
+  "withRecentLabels": 9196,
+  "withIngredientsField": 9001,
+  "labelCoveragePercent": 100.0,
   "byVenue": [
     {
       "venue": "Square",
@@ -28,7 +28,7 @@
       "venue": "Wantage",
       "venueId": "15",
       "total": 31,
-      "withLabels": 0
+      "withLabels": 31
     },
     {
       "venue": "Dairy Bar",
@@ -106,12 +106,12 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2559,
-      "withLabels": 2537
+      "withLabels": 2559
     }
   ],
   "lastBatch": {
-    "attempted": 350,
-    "newLabels": 350,
+    "attempted": 53,
+    "newLabels": 53,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
