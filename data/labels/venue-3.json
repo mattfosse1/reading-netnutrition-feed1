@@ -9788,5 +9788,126 @@
     "labelText": "Lobster Risotto Creme Fraiche and Dill s Nutrition Typical values per 100g per portion Energy kJ 484 1593 Energy kcal 115.67 380.52 Protein 2.73g 9.00g Fat 2.95g 9.71g of which saturates 1.29g 4.26g Carbohydrate 18.97g 62.42g of which sugars 0.53g 1.73g Salt 0.54g 1.76g of which sodium 0.21g 0.70g Vitamins and Minerals Ingredients: Tap Water, Lobster Import Live 500-600g, Rice : Arborio (100% Arborio Risotto Rice), Wine : Cooking : White (De-Alcoholised Wine from Concentrate, Chardonnay (40%), Salt, Preservative (Potassium Metabisulphite)), Creme Fraiche (Cream (**Milk**), **Milk**, Preservative (Potassium Sorbate), Lactic Starter Culture.), Cheese : Hard : Grated (Unpasteurised **Milk**, salt, microbial rennet.), Dill (W) (Dill), Leeks : Loose (W) (Leeks : Loose), Onions : Large (W) (Onions : Large), Knorr Fish : Jelly : clear (Modified starch, palm fat, salt, cod powder (**Fish**) (9.6%), yeast extract, sugar, onion powder, pepper.), Oil : Olive : Extra Virgin (Extra Virgin Olive Oil), Maldon Sea Salt (W, B) (Salt), Pepper : White : Ground (White Pepper.), Tomato : Puree (Tomatoes.) Contains: Fish, Milk, Sulphur Dioxide and Sulphites",
     "ingredients": "Tap Water, Lobster Import Live 500-600g, Rice : Arborio (100% Arborio Risotto Rice), Wine : Cooking : White (De-Alcoholised Wine from Concentrate, Chardonnay (40%), Salt, Preservative (Potassium Metabisulphite)), Creme Fraiche (Cream (**Milk**), **Milk**, Preservative (Potassium Sorbate), Lactic Starter Culture.), Cheese : Hard : Grated (Unpasteurised **Milk**, salt, microbial rennet.), Dill (W) (Dill), Leeks : Loose (W) (Leeks : Loose), Onions : Large (W) (Onions : Large), Knorr Fish : Jelly : clear (Modified starch, palm fat, salt, cod powder (**Fish**) (9.6%), yeast extract, sugar, onion powder, pepper.), Oil : Olive : Extra Virgin (Extra Virgin Olive Oil), Maldon Sea Salt (W, B) (Salt), Pepper : White : Ground (White Pepper.), Tomato : Puree (Tomatoes.)",
     "contains": "Fish, Milk, Sulphur Dioxide and Sulphites"
+  },
+  "5056603": {
+    "id": "5056603",
+    "venueId": "3",
+    "dish": "Fennel Dauphinoise",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:15.641268+00:00",
+    "labelText": "Fennel Dauphinoise Nutrition Typical values per 100g per Portion Energy kJ 839 1288 Energy kcal 200.48 307.73 Protein 3.68g 5.66g Fat 20.24g 31.07g of which saturates 12.57g 19.30g Carbohydrate 2.47g 3.80g of which sugars 0.87g 1.33g Salt 0.41g 0.62g of which sodium 0.16g 0.25g Vitamins and Minerals Ingredients: Fennel (Fennel), Cream : Double (Ingredients List: Double Cream (**Milk**).), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Cheese : Hard : Grated (Unpasteurised **Milk**, salt, microbial rennet.), Potato : Jelly, Garlic : Peeled (W) (Garlic : Peeled), Thyme (W) (Thyme), Maldon Sea Salt (W, B) (Salt), Pepper : White : Ground (White Pepper.) Contains: Milk",
+    "ingredients": "Fennel (Fennel), Cream : Double (Ingredients List: Double Cream (**Milk**).), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Cheese : Hard : Grated (Unpasteurised **Milk**, salt, microbial rennet.), Potato : Jelly, Garlic : Peeled (W) (Garlic : Peeled), Thyme (W) (Thyme), Maldon Sea Salt (W, B) (Salt), Pepper : White : Ground (White Pepper.)",
+    "contains": "Milk"
+  },
+  "5056605": {
+    "id": "5056605",
+    "venueId": "3",
+    "dish": "Roasted Pumpkin with Kale Pesto",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:16.338347+00:00",
+    "labelText": "Roasted Pumpkin with Kale Pesto Nutrition Typical values per 100g per recipe Energy kJ 23 944 Energy kcal 5.46 225.57 Protein 0.11g 4.49g Fat 0.54g 22.44g of which saturates 0.08g 3.32g Carbohydrate 0.06g 2.34g of which sugars 0.01g 0.38g Salt 0.00g 0.11g of which sodium 0.00g 0.04g Vitamins and Minerals Ingredients: Pumpkin : 3-5kg : Medium (Pumpkin : Muscat), ZZZZ^ Missing Ingredient or Sub-Recipe, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Curly Kale (W) (Curly Kale), Cheese : Hard : Grated (Unpasteurised **Milk**, salt, microbial rennet.), Pine Kernels (W) (Pine nuts (100%).), Lemon : Juice (Lemon Juice from Concentrate, Lemon Oil, Preservative (Potassium **Metabisulphite** ).) Contains: Milk, Sulphur Dioxide and Sulphites",
+    "ingredients": "Pumpkin : 3-5kg : Medium (Pumpkin : Muscat), ZZZZ^ Missing Ingredient or Sub-Recipe, Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Curly Kale (W) (Curly Kale), Cheese : Hard : Grated (Unpasteurised **Milk**, salt, microbial rennet.), Pine Kernels (W) (Pine nuts (100%).), Lemon : Juice (Lemon Juice from Concentrate, Lemon Oil, Preservative (Potassium **Metabisulphite** ).)",
+    "contains": "Milk, Sulphur Dioxide and Sulphites"
+  },
+  "5056607": {
+    "id": "5056607",
+    "venueId": "3",
+    "dish": "Savoy Cabbage",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:17.011675+00:00",
+    "labelText": "Savoy Cabbage Nutrition Typical values per 100g per Portion Energy kJ 113 136 Energy kcal 26.96 32.41 Protein 2.00g 2.40g Fat 0.10g 0.12g of which saturates 0.01g 0.01g Carbohydrate 6.09g 7.32g of which sugars 2.27g 2.72g Salt 0.17g 0.20g of which sodium 0.07g 0.08g Vitamins and Minerals Ingredients: Cabbage : Savoy : (Aw 750g) (Cabbage : Savoy : (Aw 750g)), Maldon Sea Salt (W, B) (Salt)",
+    "ingredients": "Cabbage : Savoy : (Aw 750g) (Cabbage : Savoy : (Aw 750g)), Maldon Sea Salt (W, B) (Salt)",
+    "contains": ""
+  },
+  "5056602": {
+    "id": "5056602",
+    "venueId": "3",
+    "dish": "Breast of Duck",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:17.677621+00:00",
+    "labelText": "Breast of Duck Nutrition Typical values per 100g per Portion Energy kJ 1602 2727 Energy kcal 382.68 651.31 Protein 13.09g 22.27g Fat 37.26g 63.41g of which saturates 0.60g 1.02g Carbohydrate 0.00g 0.00g of which sugars 0.00g 0.00g Salt 0.21g 0.35g of which sodium 0.08g 0.14g Vitamins and Minerals Ingredients: Duck : Breast, Maldon Sea Salt (W, B) (Salt)",
+    "ingredients": "Duck : Breast, Maldon Sea Salt (W, B) (Salt)",
+    "contains": ""
+  },
+  "5056606": {
+    "id": "5056606",
+    "venueId": "3",
+    "dish": "Roasted Root Vegetable Tart",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:18.396435+00:00",
+    "labelText": "Roasted Root Vegetable Tart Nutrition Typical values per 100g per Portion Energy kJ 508 1504 Energy kcal 121.37 359.26 Protein 2.17g 6.43g Fat 5.76g 17.05g of which saturates 2.20g 6.50g Carbohydrate 16.51g 48.86g of which sugars 4.82g 14.26g Salt 0.24g 0.71g of which sodium 0.10g 0.28g Vitamins and Minerals Ingredients: Parsnips (W) (Parsnips), Puff Pastry : Square (**Wheat** Flour (with Calcium, Iron, Niacin, Thiamin), Margarine(Palm Oil, Water, Rapeseed Oil, Salt), Water, Preservative(Potassium Sorbate).), Beetroot : Candy (Beetroot : Candy : Loose), Carrots : Main Crop (W) (Carrots : Main Crop), Onions : Red (W), Spinach : Baby : pre-packed (Baby Spinach : pre-packed), Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Vinegar : Red Wine (Red Wine Vinegar, Preservative(Potassium Metabisulphite).(Acidity 6%).), Tap Water, Garlic : Peeled (W) (Garlic : Peeled), Sugar : Caster (Cane Sugar), Rosemary (W) (Rosemary), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).), Pepper : Black : Cracked (Cracked Black Pepper) Contains: Cereals containing gluten, Sulphur Dioxide and Sulphites, Wheat",
+    "ingredients": "Parsnips (W) (Parsnips), Puff Pastry : Square (**Wheat** Flour (with Calcium, Iron, Niacin, Thiamin), Margarine(Palm Oil, Water, Rapeseed Oil, Salt), Water, Preservative(Potassium Sorbate).), Beetroot : Candy (Beetroot : Candy : Loose), Carrots : Main Crop (W) (Carrots : Main Crop), Onions : Red (W), Spinach : Baby : pre-packed (Baby Spinach : pre-packed), Oil : Rapeseed : Extended Life (Rapeseed Oil, Anti-foaming Agent(Dimethylpolysiloxane).), Vinegar : Red Wine (Red Wine Vinegar, Preservative(Potassium Metabisulphite).(Acidity 6%).), Tap Water, Garlic : Peeled (W) (Garlic : Peeled), Sugar : Caster (Cane Sugar), Rosemary (W) (Rosemary), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).), Pepper : Black : Cracked (Cracked Black Pepper)",
+    "contains": "Cereals containing gluten, Sulphur Dioxide and Sulphites, Wheat"
+  },
+  "5110664": {
+    "id": "5110664",
+    "venueId": "3",
+    "dish": "Bread Pain de Campagne",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:19.054978+00:00",
+    "labelText": "Bread Pain de Campagne Nutrition Typical values per 100g per Portion Energy kJ 868 217 Energy kcal 207.22 51.80 Protein 6.66g 1.67g Fat 0.75g 0.19g of which saturates 0.18g 0.05g Carbohydrate 46.36g 11.59g of which sugars 0.36g 0.09g Salt 0.99g 0.25g of which sodium 0.40g 0.10g Vitamins and Minerals Ingredients: water white **Wheat** flour (with added calcium carbonate ,iron , niacin , thiamin) french **Wheat** flour (with added calcium carbonate , iron , niacin , thiamin) wholmeal weat flour organic **Rye** flour salt yeast ascorbic acid Contains: Cereals containing gluten, Rye, Wheat",
+    "ingredients": "water white **Wheat** flour (with added calcium carbonate ,iron , niacin , thiamin) french **Wheat** flour (with added calcium carbonate , iron , niacin , thiamin) wholmeal weat flour organic **Rye** flour salt yeast ascorbic acid",
+    "contains": "Cereals containing gluten, Rye, Wheat"
+  },
+  "5110668": {
+    "id": "5110668",
+    "venueId": "3",
+    "dish": "Flora Sunflower Spread",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:19.714583+00:00",
+    "labelText": "Flora Sunflower Spread Nutrition Typical values per 100g per Ea. Energy kJ 2183 218 Energy kcal 521.51 52.15 Protein 0.00g 0.00g Fat 59.00g 5.90g of which saturates 18.00g 1.80g Carbohydrate 0.00g 0.00g of which sugars 0.00g 0.00g Salt 1.30g 0.13g of which sodium 0.52g 0.05g Vitamins and Minerals Ingredients: Vegetable oils (rapeseed, sunflower, linseed), water, coconut fat, salt (1.3%), emulsifier (lecithin, mono and diglycerides of fatty acids), natural flavouring, vitamins (A,D).",
+    "ingredients": "Vegetable oils (rapeseed, sunflower, linseed), water, coconut fat, salt (1.3%), emulsifier (lecithin, mono and diglycerides of fatty acids), natural flavouring, vitamins (A,D).",
+    "contains": ""
+  },
+  "5110663": {
+    "id": "5110663",
+    "venueId": "3",
+    "dish": "Malted Six Seeded Loaf",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:20.372109+00:00",
+    "labelText": "Malted Six Seeded Loaf Nutrition Typical values per 100g per Portion Energy kJ 930 7437 Energy kcal 222.04 1776.29 Protein 7.40g 59.20g Fat 1.46g 11.68g of which saturates 0.35g 2.80g Carbohydrate 47.58g 380.64g of which sugars 0.83g 6.64g Salt 1.04g 8.32g of which sodium 0.42g 3.33g Vitamins and Minerals Ingredients: white **Wheat** flour(with added calcium carbonate , iron , niacin , thiamin) water malt (malted **Wheat** , **Wheat** **Gluten** , **Wheat** flour **Rye**, crystal **Barley**) Five seed mix (malted **Wheat** flakes , organic sunflower seeds,**Barley** flakes, organic millet seeds,jumbo **Oats**(contains **Gluten**) salt yeast poppy seeds (0,4%) organic dark **Rye** flour Contains: Barley (gluten containing grain), Cereals containing gluten, Oat (gluten containing grain), Rye, Wheat",
+    "ingredients": "white **Wheat** flour(with added calcium carbonate , iron , niacin , thiamin) water malt (malted **Wheat** , **Wheat** **Gluten** , **Wheat** flour **Rye**, crystal **Barley**) Five seed mix (malted **Wheat** flakes , organic sunflower seeds,**Barley** flakes, organic millet seeds,jumbo **Oats**(contains **Gluten**) salt yeast poppy seeds (0,4%) organic dark **Rye** flour",
+    "contains": "Barley (gluten containing grain), Cereals containing gluten, Oat (gluten containing grain), Rye, Wheat"
+  },
+  "5110665": {
+    "id": "5110665",
+    "venueId": "3",
+    "dish": "Sliced Seeded Bread GA",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:21.029943+00:00",
+    "labelText": "Sliced Seeded Bread GA Nutrition Typical values per 100g per Portion Energy kJ 1291 345 Energy kcal 308.32 82.47 Protein 4.10g 1.10g Fat 13.00g 3.48g of which saturates 1.40g 0.37g Carbohydrate 41.00g 10.97g of which sugars 1.30g 0.35g Salt 0.84g 0.22g of which sodium 0.34g 0.09g Vitamins and Minerals Ingredients: Water, Tapioca Starch, Rice Flour, Seeds (9%) (Sunflower, Linseed, Millet, Poppy), Rapeseed Oil, Potato Flakes, Psyllium Husk Powder, Humectant (Vegetable Glycerine), Stabiliser (Hydroxypropyl Methyl Cellulose), Sugar, Maize Flour, Baker’s Yeast, Vitamins and Minerals [Calcium Carbonate, Niacin (B3), Iron, Thiamin (B1)], Salt, Fermented Rice Flour.",
+    "ingredients": "Water, Tapioca Starch, Rice Flour, Seeds (9%) (Sunflower, Linseed, Millet, Poppy), Rapeseed Oil, Potato Flakes, Psyllium Husk Powder, Humectant (Vegetable Glycerine), Stabiliser (Hydroxypropyl Methyl Cellulose), Sugar, Maize Flour, Baker’s Yeast, Vitamins and Minerals [Calcium Carbonate, Niacin (B3), Iron, Thiamin (B1)], Salt, Fermented Rice Flour.",
+    "contains": ""
+  },
+  "5110666": {
+    "id": "5110666",
+    "venueId": "3",
+    "dish": "White Sliced Bread GA",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:21.686678+00:00",
+    "labelText": "White Sliced Bread GA Nutrition Typical values per 100g per Portion Energy kJ 1172 313 Energy kcal 279.88 74.87 Protein 1.30g 0.35g Fat 9.00g 2.41g of which saturates 0.90g 0.24g Carbohydrate 46.00g 12.31g of which sugars 1.40g 0.37g Salt 0.80g 0.21g of which sodium 0.32g 0.09g Vitamins and Minerals Ingredients: Water, Tapioca Starch, Rice flour, Rapeseed Oil, Potato Flakes, Psyllium Husk Powder, Humectant (Vegetable Glycerine), Sugar, Stabiliser (Hydroxypropyl Methyl Cellulose), Baker’s Yeast, Maize Flour, Vitamins and Minerals [Calcium Carbonate, Niacin (B3), Iron, Thiamine (B1)], Salt, Fermented Rice Flour.",
+    "ingredients": "Water, Tapioca Starch, Rice flour, Rapeseed Oil, Potato Flakes, Psyllium Husk Powder, Humectant (Vegetable Glycerine), Sugar, Stabiliser (Hydroxypropyl Methyl Cellulose), Baker’s Yeast, Maize Flour, Vitamins and Minerals [Calcium Carbonate, Niacin (B3), Iron, Thiamine (B1)], Salt, Fermented Rice Flour.",
+    "contains": ""
+  },
+  "5056608": {
+    "id": "5056608",
+    "venueId": "3",
+    "dish": "Sticky Toffee Pudding with Toffee Sauce",
+    "dateText": "Sunday, December 27, 2026",
+    "meal": "Dinner",
+    "fetchedAtUTC": "2026-12-21T09:33:22.357199+00:00",
+    "labelText": "Sticky Toffee Pudding with Toffee Sauce Nutrition Typical values per 100g per Portion Energy kJ 1526 5991 Energy kcal 364.58 1430.98 Protein 3.02g 11.84g Fat 15.19g 59.62g of which saturates 9.26g 36.33g Carbohydrate 53.08g 208.35g of which sugars 37.47g 147.06g Salt 0.23g 0.89g of which sodium 0.09g 0.36g Vitamins and Minerals Ingredients: Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Sugar : Dark Brown : Soft (Cane sugar, Cane molasses.), Cream : Double (Ingredients List: Double Cream (**Milk**).), Dates : Info: Chopped (Dates (95%), Rice Flour.), Eggs : Free Range : Medium, Sugar : Caster (Cane Sugar), Butter : Unsalted (Butter (**Milk**). (Minimum 80% **Milk** fat content).), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Doves Freee Bicarbonate of Soda (sodium bicarbonate) Contains: Cereals containing gluten, Eggs, Milk, Wheat",
+    "ingredients": "Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Sugar : Dark Brown : Soft (Cane sugar, Cane molasses.), Cream : Double (Ingredients List: Double Cream (**Milk**).), Dates : Info: Chopped (Dates (95%), Rice Flour.), Eggs : Free Range : Medium, Sugar : Caster (Cane Sugar), Butter : Unsalted (Butter (**Milk**). (Minimum 80% **Milk** fat content).), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Doves Freee Bicarbonate of Soda (sodium bicarbonate)",
+    "contains": "Cereals containing gluten, Eggs, Milk, Wheat"
   }
 }
