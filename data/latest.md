@@ -1,6 +1,6 @@
 # University of Reading: public NetNutrition snapshot
 
-Captured: 2026-12-21T07:45:54.407684+00:00
+Captured: 2026-12-21T13:27:20.445785+00:00
 Status: success
 Venues: 17; dishes: 8848
 **Not authoritative allergen information.**
