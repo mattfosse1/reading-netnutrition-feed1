@@ -1,21 +1,21 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-21T19:10:45.098478+00:00",
+  "capturedAtUTC": "2026-12-22T07:31:48.353484+00:00",
   "status": "success",
   "venuesFound": 17,
-  "menus": 123,
-  "dishEntries": 8848,
-  "uniqueDishes": 1098,
+  "menus": 111,
+  "dishEntries": 8212,
+  "uniqueDishes": 1096,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Monday, December 21, 2026",
     "Tuesday, December 22, 2026",
     "Wednesday, December 23, 2026",
     "Thursday, December 24, 2026",
     "Friday, December 25, 2026",
     "Saturday, December 26, 2026",
-    "Sunday, December 27, 2026"
+    "Sunday, December 27, 2026",
+    "Monday, December 28, 2026"
   ],
   "locations": [
     {
@@ -40,13 +40,13 @@
     },
     {
       "name": "Dairy Bar",
-      "menus": 17,
-      "dishEntries": 356
+      "menus": 14,
+      "dishEntries": 296
     },
     {
       "name": "Park House",
-      "menus": 10,
-      "dishEntries": 152
+      "menus": 8,
+      "dishEntries": 108
     },
     {
       "name": "Street Food Markets",
@@ -61,22 +61,22 @@
     {
       "name": "Greenlands Heyworth",
       "menus": 21,
-      "dishEntries": 901
+      "dishEntries": 895
     },
     {
       "name": "Greenlands Hospitality and Events",
-      "menus": 14,
-      "dishEntries": 2682
+      "menus": 12,
+      "dishEntries": 2299
     },
     {
       "name": "Library Cafe",
-      "menus": 3,
-      "dishEntries": 309
+      "menus": 2,
+      "dishEntries": 206
     },
     {
       "name": "Dol.che Vita",
-      "menus": 3,
-      "dishEntries": 279
+      "menus": 2,
+      "dishEntries": 186
     },
     {
       "name": "HBS Cafe (Whiteknights)",
@@ -90,18 +90,18 @@
     },
     {
       "name": "Enterprise",
-      "menus": 3,
-      "dishEntries": 135
+      "menus": 2,
+      "dishEntries": 90
     },
     {
       "name": "Cafe No.1 at Thames Valley Science Park",
-      "menus": 3,
-      "dishEntries": 135
+      "menus": 2,
+      "dishEntries": 90
     },
     {
       "name": "Reading Hospitality & Events",
-      "menus": 21,
-      "dishEntries": 2559
+      "menus": 20,
+      "dishEntries": 2702
     }
   ],
   "extractionErrors": [],
