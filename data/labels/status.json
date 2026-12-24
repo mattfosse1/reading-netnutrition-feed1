@@ -1,9 +1,9 @@
 {
-  "menuCapturedAtUTC": "2026-12-24T07:31:30.408149+00:00",
-  "lastCheckedUTC": "2026-12-24T16:48:37.187935+00:00",
-  "totalDishEntries": 6713,
-  "withRecentLabels": 6713,
-  "withIngredientsField": 6604,
+  "menuCapturedAtUTC": "2026-12-24T18:55:56.472432+00:00",
+  "lastCheckedUTC": "2026-12-24T22:09:58.275271+00:00",
+  "totalDishEntries": 6726,
+  "withRecentLabels": 6726,
+  "withIngredientsField": 6617,
   "labelCoveragePercent": 100.0,
   "byVenue": [
     {
@@ -23,6 +23,12 @@
       "venueId": "16",
       "total": 987,
       "withLabels": 987
+    },
+    {
+      "venue": "Oh Crumbs Bakery",
+      "venueId": "18",
+      "total": 13,
+      "withLabels": 13
     },
     {
       "venue": "Wantage",
@@ -110,8 +116,8 @@
     }
   ],
   "lastBatch": {
-    "attempted": 143,
-    "newLabels": 143,
+    "attempted": 13,
+    "newLabels": 13,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
