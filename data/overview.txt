@@ -1,10 +1,10 @@
 University of Reading - Public NetNutrition menu overview
-Locations: 17
-Menus: 87
-Dish entries: 6713
-Unique dishes: 942
+Locations: 18
+Menus: 89
+Dish entries: 6726
+Unique dishes: 946
 Unique dishes definition: distinct displayed dish names, case-insensitive, whitespace normalised; not confirmed unique recipes.
-Captured UTC: 2026-12-24T07:31:30.408149+00:00
+Captured UTC: 2026-12-24T18:55:56.472432+00:00
 Status: success
 Errors: 0
 Menu dates: Thursday, December 24, 2026 to Wednesday, December 30, 2026
@@ -13,6 +13,7 @@ Location | Menus | Dish entries
 Square | 0 | 0
 Park Eat Food | 7 | 105
 St Patrick's | 14 | 987
+Oh Crumbs Bakery | 2 | 13
 Wantage | 0 | 0
 Dairy Bar | 8 | 176
 Park House | 4 | 20

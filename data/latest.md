@@ -1,8 +1,8 @@
 # University of Reading: public NetNutrition snapshot
 
-Captured: 2026-12-24T07:31:30.408149+00:00
+Captured: 2026-12-24T18:55:56.472432+00:00
 Status: success
-Venues: 17; dishes: 6713
+Venues: 18; dishes: 6726
 **Not authoritative allergen information.**
 
 | Venue | Date | Meal | Category | Dish | Listed icons |
@@ -1099,6 +1099,19 @@ Venues: 17; dishes: 6713
 | St Patrick's | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Mince Pie | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | St Patrick's | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Mince Pie GA/VG | Almonds; Sulphur Dioxide and Sulphites; Tree Nuts; Halal; Vegan; Vegetarian |
 | St Patrick's | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Oat & Cranberry Cookie | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
+| Oh Crumbs Bakery | Friday, December 25, 2026 | Cafe Menu | Bakery | Chocolate Sponge Base | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Oh Crumbs Bakery | Friday, December 25, 2026 | Cafe Menu | Bakery | Marshmallow Chocolate Rice Krispie Cake | Barley (gluten containing grain); Milk; Halal; Vegetarian |
+| Oh Crumbs Bakery | Friday, December 25, 2026 | Cafe Menu | Bakery | Lemon & Poppy Seed Cake | Almonds; Eggs; Tree Nuts; Halal; Vegetarian |
+| Oh Crumbs Bakery | Friday, December 25, 2026 | Cafe Menu | Bakery | Fruits of Forest Crumble Traybake | Cereals containing gluten; Eggs; Oat (gluten containing grain); Wheat; Halal; Medium Carbon; Vegetarian |
+| Oh Crumbs Bakery | Friday, December 25, 2026 | Cafe Menu | Bakery | Apricot & Rhubarb Sponge Pudding | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Oh Crumbs Bakery | Friday, December 25, 2026 | Cafe Menu | Bakery | Lemon & orange Drizzle Loaf | Cereals containing gluten; Eggs; Sulphur Dioxide and Sulphites; Wheat |
+| Oh Crumbs Bakery | Friday, December 25, 2026 | Cafe Menu | Bakery | Apple & Blackberry Bakewell Tart | Almonds; Cereals containing gluten; Eggs; Milk; Tree Nuts; Wheat; Halal; Vegetarian |
+| Oh Crumbs Bakery | Friday, December 25, 2026 | Cafe Menu | Bakery | Strawberry Bakewell Tart | Almonds; Cereals containing gluten; Eggs; Milk; Tree Nuts; Wheat; Halal; Low Carbon Footprint; Vegetarian |
+| Oh Crumbs Bakery | Saturday, December 26, 2026 | Cafe Menu | Bakery | Fruits of Forest Crumble Traybake | Cereals containing gluten; Eggs; Oat (gluten containing grain); Wheat; Halal; Medium Carbon; Vegetarian |
+| Oh Crumbs Bakery | Saturday, December 26, 2026 | Cafe Menu | Bakery | Apricot & Rhubarb Sponge Pudding | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Oh Crumbs Bakery | Saturday, December 26, 2026 | Cafe Menu | Bakery | Lemon & orange Drizzle Loaf | Cereals containing gluten; Eggs; Sulphur Dioxide and Sulphites; Wheat |
+| Oh Crumbs Bakery | Saturday, December 26, 2026 | Cafe Menu | Bakery | Apple & Blackberry Bakewell Tart | Almonds; Cereals containing gluten; Eggs; Milk; Tree Nuts; Wheat; Halal; Vegetarian |
+| Oh Crumbs Bakery | Saturday, December 26, 2026 | Cafe Menu | Bakery | Strawberry Bakewell Tart | Almonds; Cereals containing gluten; Eggs; Milk; Tree Nuts; Wheat; Halal; Low Carbon Footprint; Vegetarian |
 | Dairy Bar | Thursday, December 24, 2026 | Breakfast | Hot Breakfast | Avocado Toast Slow Roasted Vine Tomatoes | Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
 | Dairy Bar | Thursday, December 24, 2026 | Breakfast | Hot Breakfast | Bacon & Egg Ciabatta | Cereals containing gluten; Eggs; Wheat |
 | Dairy Bar | Thursday, December 24, 2026 | Breakfast | Hot Breakfast | Bacon & Egg Ciabatta GA | Eggs; Soy |
@@ -1108,8 +1121,8 @@ Venues: 17; dishes: 6713
 | Dairy Bar | Thursday, December 24, 2026 | Breakfast | Hot Breakfast | Egg Ciabatta GA | Eggs; Soy; Halal; Vegetarian |
 | Dairy Bar | Thursday, December 24, 2026 | Breakfast | Bakery | Warrings - Croissants | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
 | Dairy Bar | Thursday, December 24, 2026 | Breakfast | Bakery | Warings Pain Au Chocolate | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
-| Dairy Bar | Thursday, December 24, 2026 | Breakfast | Bakery | Warrings - Double Knot Doughnut | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
-| Dairy Bar | Thursday, December 24, 2026 | Breakfast | Bakery | Warings Belgian Buns | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Dairy Bar | Thursday, December 24, 2026 | Breakfast | Bakery | Warrings - Double Knot Doughnut | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dairy Bar | Thursday, December 24, 2026 | Breakfast | Bakery | Warings Belgian Buns | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | Dairy Bar | Thursday, December 24, 2026 | Breakfast | Sweet Treats | Warrings Jam Doughnut | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
 | Dairy Bar | Thursday, December 24, 2026 | Breakfast | Sweet Treats | Cinnamon Ring Doughnut | Halal; Vegetarian |
 | Dairy Bar | Thursday, December 24, 2026 | Lunch | Soups | Soup of the Day served with Bread | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
@@ -1168,8 +1181,8 @@ Venues: 17; dishes: 6713
 | Dairy Bar | Friday, December 25, 2026 | Breakfast | Hot Breakfast | Egg Ciabatta GA | Eggs; Soy; Halal; Vegetarian |
 | Dairy Bar | Friday, December 25, 2026 | Breakfast | Bakery | Warrings - Croissants | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
 | Dairy Bar | Friday, December 25, 2026 | Breakfast | Bakery | Warings Pain Au Chocolate | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
-| Dairy Bar | Friday, December 25, 2026 | Breakfast | Bakery | Warrings - Double Knot Doughnut | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
-| Dairy Bar | Friday, December 25, 2026 | Breakfast | Bakery | Warings Belgian Buns | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Dairy Bar | Friday, December 25, 2026 | Breakfast | Bakery | Warrings - Double Knot Doughnut | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dairy Bar | Friday, December 25, 2026 | Breakfast | Bakery | Warings Belgian Buns | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | Dairy Bar | Friday, December 25, 2026 | Breakfast | Sweet Treats | Warrings Jam Doughnut | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
 | Dairy Bar | Friday, December 25, 2026 | Breakfast | Sweet Treats | Cinnamon Ring Doughnut | Halal; Vegetarian |
 | Dairy Bar | Friday, December 25, 2026 | Lunch | Soups | Soup of the Day served with Bread | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
@@ -4310,7 +4323,7 @@ Venues: 17; dishes: 6713
 | Reading Hospitality & Events | Thursday, December 24, 2026 | Hospitality Events | Sweet Treats | Chocolate Orange Tiffin Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Thursday, December 24, 2026 | Hospitality Events | Sweet Treats | Cream Tea | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Thursday, December 24, 2026 | Hospitality Events | Sweet Treats | Danish Pastry Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Thursday, December 24, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Reading Hospitality & Events | Thursday, December 24, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Thursday, December 24, 2026 | Hospitality Events | Sweet Treats | Fruit Cake Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Thursday, December 24, 2026 | Hospitality Events | Sweet Treats | Shortbread Biscuit GF | Milk; Halal; Vegetarian |
 | Reading Hospitality & Events | Thursday, December 24, 2026 | Hospitality Events | Sweet Treats | Gluten Alternative Brownie | Eggs; Milk; Soy; Halal; Vegetarian |
@@ -4747,7 +4760,7 @@ Venues: 17; dishes: 6713
 | Reading Hospitality & Events | Friday, December 25, 2026 | Hospitality Events | Sweet Treats | Chocolate Orange Tiffin Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Friday, December 25, 2026 | Hospitality Events | Sweet Treats | Cream Tea | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Friday, December 25, 2026 | Hospitality Events | Sweet Treats | Danish Pastry Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Friday, December 25, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Reading Hospitality & Events | Friday, December 25, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Friday, December 25, 2026 | Hospitality Events | Sweet Treats | Fruit Cake Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Friday, December 25, 2026 | Hospitality Events | Sweet Treats | Shortbread Biscuit GF | Milk; Halal; Vegetarian |
 | Reading Hospitality & Events | Friday, December 25, 2026 | Hospitality Events | Sweet Treats | Gluten Alternative Brownie | Eggs; Milk; Soy; Halal; Vegetarian |
@@ -5184,7 +5197,7 @@ Venues: 17; dishes: 6713
 | Reading Hospitality & Events | Saturday, December 26, 2026 | Hospitality Events | Sweet Treats | Chocolate Orange Tiffin Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Saturday, December 26, 2026 | Hospitality Events | Sweet Treats | Cream Tea | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Saturday, December 26, 2026 | Hospitality Events | Sweet Treats | Danish Pastry Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Saturday, December 26, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Reading Hospitality & Events | Saturday, December 26, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Saturday, December 26, 2026 | Hospitality Events | Sweet Treats | Fruit Cake Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Saturday, December 26, 2026 | Hospitality Events | Sweet Treats | Shortbread Biscuit GF | Milk; Halal; Vegetarian |
 | Reading Hospitality & Events | Saturday, December 26, 2026 | Hospitality Events | Sweet Treats | Gluten Alternative Brownie | Eggs; Milk; Soy; Halal; Vegetarian |
@@ -5621,7 +5634,7 @@ Venues: 17; dishes: 6713
 | Reading Hospitality & Events | Sunday, December 27, 2026 | Hospitality Events | Sweet Treats | Chocolate Orange Tiffin Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Sunday, December 27, 2026 | Hospitality Events | Sweet Treats | Cream Tea | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Sunday, December 27, 2026 | Hospitality Events | Sweet Treats | Danish Pastry Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Sunday, December 27, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Reading Hospitality & Events | Sunday, December 27, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Sunday, December 27, 2026 | Hospitality Events | Sweet Treats | Fruit Cake Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Sunday, December 27, 2026 | Hospitality Events | Sweet Treats | Shortbread Biscuit GF | Milk; Halal; Vegetarian |
 | Reading Hospitality & Events | Sunday, December 27, 2026 | Hospitality Events | Sweet Treats | Gluten Alternative Brownie | Eggs; Milk; Soy; Halal; Vegetarian |
@@ -6058,7 +6071,7 @@ Venues: 17; dishes: 6713
 | Reading Hospitality & Events | Monday, December 28, 2026 | Hospitality Events | Sweet Treats | Chocolate Orange Tiffin Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Monday, December 28, 2026 | Hospitality Events | Sweet Treats | Cream Tea | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Monday, December 28, 2026 | Hospitality Events | Sweet Treats | Danish Pastry Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Monday, December 28, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Reading Hospitality & Events | Monday, December 28, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Monday, December 28, 2026 | Hospitality Events | Sweet Treats | Fruit Cake Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Monday, December 28, 2026 | Hospitality Events | Sweet Treats | Shortbread Biscuit GF | Milk; Halal; Vegetarian |
 | Reading Hospitality & Events | Monday, December 28, 2026 | Hospitality Events | Sweet Treats | Gluten Alternative Brownie | Eggs; Milk; Soy; Halal; Vegetarian |
@@ -6474,7 +6487,7 @@ Venues: 17; dishes: 6713
 | Reading Hospitality & Events | Tuesday, December 29, 2026 | Hospitality Events | Sweet Treats | Chocolate Orange Tiffin Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Tuesday, December 29, 2026 | Hospitality Events | Sweet Treats | Cream Tea | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Tuesday, December 29, 2026 | Hospitality Events | Sweet Treats | Danish Pastry Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Tuesday, December 29, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Reading Hospitality & Events | Tuesday, December 29, 2026 | Hospitality Events | Sweet Treats | Doughnut Selection - Hospitality | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Tuesday, December 29, 2026 | Hospitality Events | Sweet Treats | Fruit Cake Slice | Soy; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Tuesday, December 29, 2026 | Hospitality Events | Sweet Treats | Shortbread Biscuit GF | Milk; Halal; Vegetarian |
 | Reading Hospitality & Events | Tuesday, December 29, 2026 | Hospitality Events | Sweet Treats | Gluten Alternative Brownie | Eggs; Milk; Soy; Halal; Vegetarian |

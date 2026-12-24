@@ -1,6 +1,6 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-24T07:31:30.408149+00:00",
+  "capturedAtUTC": "2026-12-24T18:55:56.472432+00:00",
   "transport": "http",
   "includesLabels": false,
   "note": "Not authoritative allergen guidance: confirm against Reading's official service",
@@ -12320,6 +12320,214 @@
       ]
     },
     {
+      "id": "18",
+      "name": "Oh Crumbs Bakery",
+      "menus": [
+        {
+          "id": "37692",
+          "name": "Cafe Menu",
+          "dateText": "Friday, December 25, 2026",
+          "categories": [
+            {
+              "categoryId": "45",
+              "name": "Bakery",
+              "items": [
+                {
+                  "id": "5202945",
+                  "name": "Chocolate Sponge Base",
+                  "serving": "Portion",
+                  "reportedIcons": [
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Milk",
+                    "Wheat",
+                    "Halal",
+                    "Vegetarian"
+                  ]
+                },
+                {
+                  "id": "5202957",
+                  "name": "Marshmallow Chocolate Rice Krispie Cake",
+                  "serving": "ptns",
+                  "reportedIcons": [
+                    "Barley (gluten containing grain)",
+                    "Milk",
+                    "Halal",
+                    "Vegetarian"
+                  ]
+                },
+                {
+                  "id": "5202956",
+                  "name": "Lemon & Poppy Seed Cake",
+                  "serving": "Portion",
+                  "reportedIcons": [
+                    "Almonds",
+                    "Eggs",
+                    "Tree Nuts",
+                    "Halal",
+                    "Vegetarian"
+                  ]
+                },
+                {
+                  "id": "5202949",
+                  "name": "Fruits of Forest Crumble Traybake",
+                  "serving": "Portion",
+                  "reportedIcons": [
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Oat (gluten containing grain)",
+                    "Wheat",
+                    "Halal",
+                    "Medium Carbon",
+                    "Vegetarian"
+                  ]
+                },
+                {
+                  "id": "5202942",
+                  "name": "Apricot & Rhubarb Sponge Pudding",
+                  "serving": "portion",
+                  "reportedIcons": [
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Milk",
+                    "Sulphur Dioxide and Sulphites",
+                    "Wheat",
+                    "Halal",
+                    "Vegetarian"
+                  ]
+                },
+                {
+                  "id": "5202955",
+                  "name": "Lemon & orange Drizzle Loaf",
+                  "serving": "ptns",
+                  "reportedIcons": [
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Sulphur Dioxide and Sulphites",
+                    "Wheat"
+                  ]
+                },
+                {
+                  "id": "5202941",
+                  "name": "Apple & Blackberry Bakewell Tart",
+                  "serving": "Portion",
+                  "reportedIcons": [
+                    "Almonds",
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Milk",
+                    "Tree Nuts",
+                    "Wheat",
+                    "Halal",
+                    "Vegetarian"
+                  ]
+                },
+                {
+                  "id": "5202962",
+                  "name": "Strawberry Bakewell Tart",
+                  "serving": "Portion",
+                  "reportedIcons": [
+                    "Almonds",
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Milk",
+                    "Tree Nuts",
+                    "Wheat",
+                    "Halal",
+                    "Low Carbon Footprint",
+                    "Vegetarian"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "37693",
+          "name": "Cafe Menu",
+          "dateText": "Saturday, December 26, 2026",
+          "categories": [
+            {
+              "categoryId": "45",
+              "name": "Bakery",
+              "items": [
+                {
+                  "id": "5202993",
+                  "name": "Fruits of Forest Crumble Traybake",
+                  "serving": "Portion",
+                  "reportedIcons": [
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Oat (gluten containing grain)",
+                    "Wheat",
+                    "Halal",
+                    "Medium Carbon",
+                    "Vegetarian"
+                  ]
+                },
+                {
+                  "id": "5202986",
+                  "name": "Apricot & Rhubarb Sponge Pudding",
+                  "serving": "portion",
+                  "reportedIcons": [
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Milk",
+                    "Sulphur Dioxide and Sulphites",
+                    "Wheat",
+                    "Halal",
+                    "Vegetarian"
+                  ]
+                },
+                {
+                  "id": "5202999",
+                  "name": "Lemon & orange Drizzle Loaf",
+                  "serving": "ptns",
+                  "reportedIcons": [
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Sulphur Dioxide and Sulphites",
+                    "Wheat"
+                  ]
+                },
+                {
+                  "id": "5202985",
+                  "name": "Apple & Blackberry Bakewell Tart",
+                  "serving": "Portion",
+                  "reportedIcons": [
+                    "Almonds",
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Milk",
+                    "Tree Nuts",
+                    "Wheat",
+                    "Halal",
+                    "Vegetarian"
+                  ]
+                },
+                {
+                  "id": "5203006",
+                  "name": "Strawberry Bakewell Tart",
+                  "serving": "Portion",
+                  "reportedIcons": [
+                    "Almonds",
+                    "Cereals containing gluten",
+                    "Eggs",
+                    "Milk",
+                    "Tree Nuts",
+                    "Wheat",
+                    "Halal",
+                    "Low Carbon Footprint",
+                    "Vegetarian"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "15",
       "name": "Wantage",
       "menus": []
@@ -12450,6 +12658,7 @@
                     "Cereals containing gluten",
                     "Eggs",
                     "Milk",
+                    "Soy",
                     "Wheat",
                     "Halal",
                     "Vegetarian"
@@ -12463,6 +12672,7 @@
                     "Cereals containing gluten",
                     "Eggs",
                     "Milk",
+                    "Sulphur Dioxide and Sulphites",
                     "Wheat",
                     "Halal",
                     "Vegetarian"
@@ -13201,6 +13411,7 @@
                     "Cereals containing gluten",
                     "Eggs",
                     "Milk",
+                    "Soy",
                     "Wheat",
                     "Halal",
                     "Vegetarian"
@@ -13214,6 +13425,7 @@
                     "Cereals containing gluten",
                     "Eggs",
                     "Milk",
+                    "Sulphur Dioxide and Sulphites",
                     "Wheat",
                     "Halal",
                     "Vegetarian"
@@ -50809,6 +51021,7 @@
                     "Cereals containing gluten",
                     "Eggs",
                     "Milk",
+                    "Soy",
                     "Sulphur Dioxide and Sulphites",
                     "Wheat",
                     "Halal",
@@ -56064,6 +56277,7 @@
                     "Cereals containing gluten",
                     "Eggs",
                     "Milk",
+                    "Soy",
                     "Sulphur Dioxide and Sulphites",
                     "Wheat",
                     "Halal",
@@ -61319,6 +61533,7 @@
                     "Cereals containing gluten",
                     "Eggs",
                     "Milk",
+                    "Soy",
                     "Sulphur Dioxide and Sulphites",
                     "Wheat",
                     "Halal",
@@ -66574,6 +66789,7 @@
                     "Cereals containing gluten",
                     "Eggs",
                     "Milk",
+                    "Soy",
                     "Sulphur Dioxide and Sulphites",
                     "Wheat",
                     "Halal",
@@ -71829,6 +72045,7 @@
                     "Cereals containing gluten",
                     "Eggs",
                     "Milk",
+                    "Soy",
                     "Sulphur Dioxide and Sulphites",
                     "Wheat",
                     "Halal",
@@ -76810,6 +77027,7 @@
                     "Cereals containing gluten",
                     "Eggs",
                     "Milk",
+                    "Soy",
                     "Sulphur Dioxide and Sulphites",
                     "Wheat",
                     "Halal",
@@ -79766,9 +79984,9 @@
   ],
   "errors": [],
   "stats": {
-    "venuesFound": 17,
-    "menus": 87,
-    "items": 6713,
+    "venuesFound": 18,
+    "menus": 89,
+    "items": 6726,
     "labels": 0,
     "labelAttempts": 0,
     "errors": 0

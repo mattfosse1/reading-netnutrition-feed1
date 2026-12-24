@@ -1,11 +1,11 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-24T07:31:30.408149+00:00",
+  "capturedAtUTC": "2026-12-24T18:55:56.472432+00:00",
   "status": "success",
-  "venuesFound": 17,
-  "menus": 87,
-  "dishEntries": 6713,
-  "uniqueDishes": 942,
+  "venuesFound": 18,
+  "menus": 89,
+  "dishEntries": 6726,
+  "uniqueDishes": 946,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
@@ -32,6 +32,11 @@
       "name": "St Patrick's",
       "menus": 14,
       "dishEntries": 987
+    },
+    {
+      "name": "Oh Crumbs Bakery",
+      "menus": 2,
+      "dishEntries": 13
     },
     {
       "name": "Wantage",
