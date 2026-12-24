@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-23T19:15:21.944584+00:00",
-  "lastCheckedUTC": "2026-12-24T01:46:55.139586+00:00",
-  "totalDishEntries": 7583,
-  "withRecentLabels": 7583,
-  "withIngredientsField": 7454,
-  "labelCoveragePercent": 100.0,
+  "menuCapturedAtUTC": "2026-12-24T07:31:30.408149+00:00",
+  "lastCheckedUTC": "2026-12-24T09:18:42.846402+00:00",
+  "totalDishEntries": 6713,
+  "withRecentLabels": 6570,
+  "withIngredientsField": 6461,
+  "labelCoveragePercent": 97.87,
   "byVenue": [
     {
       "venue": "Square",
@@ -33,14 +33,14 @@
     {
       "venue": "Dairy Bar",
       "venueId": "17",
-      "total": 236,
-      "withLabels": 236
+      "total": 176,
+      "withLabels": 176
     },
     {
       "venue": "Park House",
       "venueId": "12",
-      "total": 64,
-      "withLabels": 64
+      "total": 20,
+      "withLabels": 20
     },
     {
       "venue": "Street Food Markets",
@@ -57,26 +57,26 @@
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
-      "total": 895,
-      "withLabels": 895
+      "total": 896,
+      "withLabels": 896
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
-      "total": 1916,
-      "withLabels": 1916
+      "total": 1533,
+      "withLabels": 1533
     },
     {
       "venue": "Library Cafe",
       "venueId": "5",
-      "total": 103,
-      "withLabels": 103
+      "total": 0,
+      "withLabels": 0
     },
     {
       "venue": "Dol.che Vita",
       "venueId": "6",
-      "total": 93,
-      "withLabels": 93
+      "total": 0,
+      "withLabels": 0
     },
     {
       "venue": "HBS Cafe (Whiteknights)",
@@ -93,25 +93,25 @@
     {
       "venue": "Enterprise",
       "venueId": "9",
-      "total": 45,
-      "withLabels": 45
+      "total": 0,
+      "withLabels": 0
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
-      "total": 45,
-      "withLabels": 45
+      "total": 0,
+      "withLabels": 0
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
-      "total": 2849,
-      "withLabels": 2849
+      "total": 2751,
+      "withLabels": 2608
     }
   ],
   "lastBatch": {
-    "attempted": 0,
-    "newLabels": 0,
+    "attempted": 350,
+    "newLabels": 350,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
