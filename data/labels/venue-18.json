@@ -1,59 +1,4 @@
 {
-  "5202945": {
-    "id": "5202945",
-    "venueId": "18",
-    "dish": "Chocolate Sponge Base",
-    "dateText": "Friday, December 25, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:49.636307+00:00",
-    "labelText": "Chocolate Sponge Base Nutrition Typical values per 100g per Portion Energy kJ 1451 1827 Energy kcal 346.49 436.31 Protein 2.96g 3.72g Fat 20.10g 25.32g of which saturates 12.58g 15.84g Carbohydrate 37.35g 47.03g of which sugars 24.13g 30.38g Salt 0.26g 0.32g of which sodium 0.10g 0.13g Vitamins and Minerals Ingredients: Eggs : Free Range : Medium, Butter : Unsalted (Butter (**Milk**) (**Milk**)(Minimum Fat Content 82%)), Sugar : Caster (Cane Sugar), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Milk Semi Skimmed (Ingredients List: **Milk**.), Cocoa Powder (Cocoa Powder (100%).), Vanilla : Extract (WATER, MONOPROPYLENE GLYCOL, NATURAL VANILLA EXTRACT.), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).) Contains: Cereals containing gluten, Eggs, Milk, Wheat",
-    "ingredients": "Eggs : Free Range : Medium, Butter : Unsalted (Butter (**Milk**) (**Milk**)(Minimum Fat Content 82%)), Sugar : Caster (Cane Sugar), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Milk Semi Skimmed (Ingredients List: **Milk**.), Cocoa Powder (Cocoa Powder (100%).), Vanilla : Extract (WATER, MONOPROPYLENE GLYCOL, NATURAL VANILLA EXTRACT.), Salt : Table (W) (Salt(Salt, Anti-caking Agent(Sodium Ferrocyanide)).)",
-    "contains": "Cereals containing gluten, Eggs, Milk, Wheat"
-  },
-  "5202957": {
-    "id": "5202957",
-    "venueId": "18",
-    "dish": "Marshmallow Chocolate Rice Krispie Cake",
-    "dateText": "Friday, December 25, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:50.284740+00:00",
-    "labelText": "Marshmallow Chocolate Rice Krispie Cake Nutrition Typical values per 100g per ptns Energy kJ 1731 1194 Energy kcal 413.38 285.23 Protein 3.72g 2.57g Fat 15.83g 10.92g of which saturates 7.85g 5.42g Carbohydrate 62.77g 43.31g of which sugars 43.05g 29.70g Salt 0.77g 0.53g of which sodium 0.31g 0.21g Vitamins and Minerals Ingredients: Golden Syrup : Poly Contain (Partially Inverted Refiners Syrup.), Cereal : Rice Krispies (Rice, Sugar, Malted **Barley** Extract, Salt, Iron, Niacin, Pantothenic Acid,Riboflavin, Vitamin B6, Thiamin, Folic Acid, Vitamin D, Vitamin B12.), Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acidity Regulator(Citric Acid), Preservative(Potassium Sorbate), Vitamin A, Flavouring, Colour(Plant Beta-Carotene), Vitamin D.), Milfresh Milk Powder (Whey Permeate Powder (**Milk**), Skimmed **Milk** Powder (24%), Coconut Oil, Maltodextrin, Anti-caking Agent (E551), Stabilisers (E340ii, E452i), **Milk** Proteins, Emulsifiers (E471), Vitamins (C,A, D3).), Mini Marshmallows : white : Vegan, Cocoa Powder (Cocoa Powder (100%).) Contains: Barley (gluten containing grain), Milk",
-    "ingredients": "Golden Syrup : Poly Contain (Partially Inverted Refiners Syrup.), Cereal : Rice Krispies (Rice, Sugar, Malted **Barley** Extract, Salt, Iron, Niacin, Pantothenic Acid,Riboflavin, Vitamin B6, Thiamin, Folic Acid, Vitamin D, Vitamin B12.), Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acidity Regulator(Citric Acid), Preservative(Potassium Sorbate), Vitamin A, Flavouring, Colour(Plant Beta-Carotene), Vitamin D.), Milfresh Milk Powder (Whey Permeate Powder (**Milk**), Skimmed **Milk** Powder (24%), Coconut Oil, Maltodextrin, Anti-caking Agent (E551), Stabilisers (E340ii, E452i), **Milk** Proteins, Emulsifiers (E471), Vitamins (C,A, D3).), Mini Marshmallows : white : Vegan, Cocoa Powder (Cocoa Powder (100%).)",
-    "contains": "Barley (gluten containing grain), Milk"
-  },
-  "5202956": {
-    "id": "5202956",
-    "venueId": "18",
-    "dish": "Lemon & Poppy Seed Cake",
-    "dateText": "Friday, December 25, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:50.933298+00:00",
-    "labelText": "Lemon & Poppy Seed Cake Nutrition Typical values per 100g per Portion Energy kJ 1272 1654 Energy kcal 303.72 394.96 Protein 4.09g 5.31g Fat 23.31g 30.31g of which saturates 7.19g 9.35g Carbohydrate 20.08g 26.11g of which sugars 19.33g 25.14g Salt 0.01g 0.01g of which sodium 0.00g 0.01g Vitamins and Minerals Ingredients: Potato : Jelly, Eggs : Free Range : Medium, Almonds : Ground (Almond), Sugar : Caster (Cane Sugar), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Lemon : Zest (Crushed lemon peels 100%.), Poppy Seeds : Vegan (Poppy Seeds), Baking Powder : GF (raising agents (mono calcium phosphate, sodium bicarbonate), corn starch** **organic produce) Contains: Almonds, Eggs, Tree Nuts",
-    "ingredients": "Potato : Jelly, Eggs : Free Range : Medium, Almonds : Ground (Almond), Sugar : Caster (Cane Sugar), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Lemon : Zest (Crushed lemon peels 100%.), Poppy Seeds : Vegan (Poppy Seeds), Baking Powder : GF (raising agents (mono calcium phosphate, sodium bicarbonate), corn starch** **organic produce)",
-    "contains": "Almonds, Eggs, Tree Nuts"
-  },
-  "5202949": {
-    "id": "5202949",
-    "venueId": "18",
-    "dish": "Fruits of Forest Crumble Traybake",
-    "dateText": "Friday, December 25, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:51.585480+00:00",
-    "labelText": "Fruits of Forest Crumble Traybake Nutrition Typical values per 100g per Portion Energy kJ 1355 3432 Energy kcal 323.63 819.76 Protein 2.67g 6.76g Fat 15.80g 40.01g of which saturates 7.05g 17.85g Carbohydrate 41.50g 105.12g of which sugars 24.14g 61.14g Salt 0.26g 0.65g of which sodium 0.10g 0.26g Vitamins and Minerals Ingredients: Fruits of the Forest (Fruits in varying proportions. Blackcurrants, Blackberries, Strawberries, Redcurrants, Raspberries.), Sugar : Caster (Cane Sugar), Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acditiy Regulator(Citric Acid), Preservatives(Potassium Sorbate), Flavouring, Vitamin A, Colour(Beta-Carotene), Vitamin D.), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Eggs : Free Range : Medium, Flour : Plain (flour (**Wheat**, calcium carbonate, niacin, iron, folic acid, thiamine).), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Jumbo Oats : Vegan (Wholegrain rolled **Oats**), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.) Contains: Cereals containing gluten, Eggs, Oat (gluten containing grain), Wheat",
-    "ingredients": "Fruits of the Forest (Fruits in varying proportions. Blackcurrants, Blackberries, Strawberries, Redcurrants, Raspberries.), Sugar : Caster (Cane Sugar), Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acditiy Regulator(Citric Acid), Preservatives(Potassium Sorbate), Flavouring, Vitamin A, Colour(Beta-Carotene), Vitamin D.), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Eggs : Free Range : Medium, Flour : Plain (flour (**Wheat**, calcium carbonate, niacin, iron, folic acid, thiamine).), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Jumbo Oats : Vegan (Wholegrain rolled **Oats**), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.)",
-    "contains": "Cereals containing gluten, Eggs, Oat (gluten containing grain), Wheat"
-  },
-  "5202942": {
-    "id": "5202942",
-    "venueId": "18",
-    "dish": "Apricot & Rhubarb Sponge Pudding",
-    "dateText": "Friday, December 25, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:52.225783+00:00",
-    "labelText": "Apricot & Rhubarb Sponge Pudding Nutrition Typical values per 100g per portion Energy kJ 1139 1827 Energy kcal 271.96 436.48 Protein 2.07g 3.32g Fat 13.06g 20.97g of which saturates 8.10g 13.00g Carbohydrate 35.60g 57.13g of which sugars 24.63g 39.53g Salt 0.12g 0.19g of which sodium 0.05g 0.08g Vitamins and Minerals Ingredients: Eggs : Free Range : Medium, Apricots : Dried (Dried Apricot, Preservative(**Sulphur dioxide**).), Butter : Unsalted (Butter (**Milk**) (**Milk**)(Minimum Fat Content 82%)), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Rhubarb : English (Rhubarb : Forced), Sugar : Caster (Cane Sugar), Lemon (W) (Lemon : .), Vanilla : Essence (Water, Propylene Glycol (E1520), Flavouring Substances and Sugar, Colour; E150a Plain Caramel) Contains: Cereals containing gluten, Eggs, Milk, Sulphur Dioxide and Sulphites, Wheat",
-    "ingredients": "Eggs : Free Range : Medium, Apricots : Dried (Dried Apricot, Preservative(**Sulphur dioxide**).), Butter : Unsalted (Butter (**Milk**) (**Milk**)(Minimum Fat Content 82%)), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Rhubarb : English (Rhubarb : Forced), Sugar : Caster (Cane Sugar), Lemon (W) (Lemon : .), Vanilla : Essence (Water, Propylene Glycol (E1520), Flavouring Substances and Sugar, Colour; E150a Plain Caramel)",
-    "contains": "Cereals containing gluten, Eggs, Milk, Sulphur Dioxide and Sulphites, Wheat"
-  },
   "5202955": {
     "id": "5202955",
     "venueId": "18",
@@ -65,81 +10,48 @@
     "ingredients": "Sugar : Caster (Cane Sugar), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Eggs : Free Range : Medium, Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acidity Regulator(Citric Acid), Preservative(Potassium Sorbate), Vitamin A, Flavouring, Colour(Plant Beta-Carotene), Vitamin D.), Sugar : Icing (Sugar (97%), Maize Starch), Orange : Juice (Orange Juice From Concentrate (100%)), Lemon : Juice (Lemon), Lemon : Zest (Crushed lemon peels 100%.), Orange : Zest (Crushed orange peels 100%.)",
     "contains": "Cereals containing gluten, Eggs, Sulphur Dioxide and Sulphites, Wheat"
   },
-  "5202941": {
-    "id": "5202941",
+  "5202948": {
+    "id": "5202948",
     "venueId": "18",
-    "dish": "Apple & Blackberry Bakewell Tart",
+    "dish": "Croissant With Charentes Butter",
     "dateText": "Friday, December 25, 2026",
     "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:53.548885+00:00",
-    "labelText": "Apple & Blackberry Bakewell Tart Nutrition Typical values per 100g per Portion Energy kJ 1450 1864 Energy kcal 346.24 445.10 Protein 4.95g 6.37g Fat 24.13g 31.02g of which saturates 9.25g 11.89g Carbohydrate 28.93g 37.19g of which sugars 14.90g 19.15g Salt 0.37g 0.48g of which sodium 0.15g 0.19g Vitamins and Minerals Ingredients: Pastry : Shortcrust (**Wheat** flour, (contains calcium carbonate, niacin, iron, thiamin), vegetable oil (palm, rapeseed in varying proportions), water, margarine (vegetable oil (palm, rapeseed in varying proportions), water, salt, emulsifier: mono- and diglycerides of fatty acids), sugar, salt.), Sugar : Caster (Cane Sugar), Almonds : Ground (Almond), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Apples : Braeburn (W) (Apples : Braeburn), Blackberries (Blackberries), Eggs : Free Range : Medium, Almonds : Flaked (Flaked **Almonds**), Oranges : Medium (Oranges : Medium), Tap Water, Flora Sunflower : Soft Spread (W) (Plant oils (sunflower, rapeseed, palm1, linseed), water, salt, plant based emulsifier (sunflower lecithin), vinegar, natural flavourings, vitamin A.), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.), Cinnamon : Sticks (W) (Cinnamon Stick.), Mixed Spice : ground (W) (Cinnamon (Cassia), Coriander, Clove, Pimento, Ginger, Nutmeg.) Contains: Almonds, Cereals containing gluten, Eggs, Milk, Tree Nuts, Wheat",
-    "ingredients": "Pastry : Shortcrust (**Wheat** flour, (contains calcium carbonate, niacin, iron, thiamin), vegetable oil (palm, rapeseed in varying proportions), water, margarine (vegetable oil (palm, rapeseed in varying proportions), water, salt, emulsifier: mono- and diglycerides of fatty acids), sugar, salt.), Sugar : Caster (Cane Sugar), Almonds : Ground (Almond), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Apples : Braeburn (W) (Apples : Braeburn), Blackberries (Blackberries), Eggs : Free Range : Medium, Almonds : Flaked (Flaked **Almonds**), Oranges : Medium (Oranges : Medium), Tap Water, Flora Sunflower : Soft Spread (W) (Plant oils (sunflower, rapeseed, palm1, linseed), water, salt, plant based emulsifier (sunflower lecithin), vinegar, natural flavourings, vitamin A.), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.), Cinnamon : Sticks (W) (Cinnamon Stick.), Mixed Spice : ground (W) (Cinnamon (Cassia), Coriander, Clove, Pimento, Ginger, Nutmeg.)",
-    "contains": "Almonds, Cereals containing gluten, Eggs, Milk, Tree Nuts, Wheat"
+    "fetchedAtUTC": "2026-12-25T17:54:44.690324+00:00",
+    "labelText": "Croissant With Charentes Butter Nutrition Typical values per 100g per ea. Energy kJ 1553 1242 Energy kcal 370.94 296.75 Protein 7.70g 6.16g Fat 20.20g 16.16g of which saturates 14.00g 11.20g Carbohydrate 39.00g 31.20g of which sugars 7.70g 6.16g Salt 1.00g 0.80g of which sodium 0.40g 0.32g Vitamins and Minerals Ingredients: **Wheat** flour, BUTTER 23%, water, sugar, yeast, whole **Milk** powder, salt, **Wheat** **Gluten**, enzymes (amylases, hemicellulases), flour treatment agent (E300), **egg** wash (**Eggs**, water) Contains: Cereals containing gluten, Eggs, Milk, Wheat",
+    "ingredients": "**Wheat** flour, BUTTER 23%, water, sugar, yeast, whole **Milk** powder, salt, **Wheat** **Gluten**, enzymes (amylases, hemicellulases), flour treatment agent (E300), **egg** wash (**Eggs**, water)",
+    "contains": "Cereals containing gluten, Eggs, Milk, Wheat"
   },
-  "5202962": {
-    "id": "5202962",
+  "5202959": {
+    "id": "5202959",
     "venueId": "18",
-    "dish": "Strawberry Bakewell Tart",
+    "dish": "Pain au Chocolate",
     "dateText": "Friday, December 25, 2026",
     "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:54.189277+00:00",
-    "labelText": "Strawberry Bakewell Tart Nutrition Typical values per 100g per Portion Energy kJ 1644 2113 Energy kcal 392.57 504.65 Protein 4.94g 6.35g Fat 23.53g 30.24g of which saturates 9.11g 11.71g Carbohydrate 40.21g 51.69g of which sugars 27.08g 34.81g Salt 0.36g 0.47g of which sodium 0.15g 0.19g Vitamins and Minerals Ingredients: Pastry : Shortcrust (**Wheat** flour, (contains calcium carbonate, niacin, iron, thiamin), vegetable oil (palm, rapeseed in varying proportions), water, margarine (vegetable oil (palm, rapeseed in varying proportions), water, salt, emulsifier: mono- and diglycerides of fatty acids), sugar, salt.), Strawberries (Strawberries), Sugar : Granulated (Cane Sugar), Almonds : Ground (Almond), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Sugar : Caster (Cane Sugar), Eggs : Free Range : Medium, Almonds : Flaked (Flaked **Almonds**), Lemon (W) (Lemon : .), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.) Contains: Almonds, Cereals containing gluten, Eggs, Milk, Tree Nuts, Wheat",
-    "ingredients": "Pastry : Shortcrust (**Wheat** flour, (contains calcium carbonate, niacin, iron, thiamin), vegetable oil (palm, rapeseed in varying proportions), water, margarine (vegetable oil (palm, rapeseed in varying proportions), water, salt, emulsifier: mono- and diglycerides of fatty acids), sugar, salt.), Strawberries (Strawberries), Sugar : Granulated (Cane Sugar), Almonds : Ground (Almond), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Sugar : Caster (Cane Sugar), Eggs : Free Range : Medium, Almonds : Flaked (Flaked **Almonds**), Lemon (W) (Lemon : .), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.)",
-    "contains": "Almonds, Cereals containing gluten, Eggs, Milk, Tree Nuts, Wheat"
+    "fetchedAtUTC": "2026-12-25T17:54:45.300911+00:00",
+    "labelText": "Pain au Chocolate Nutrition Typical values per 100g per ea. Energy kJ 1700 354 Energy kcal 406.07 84.58 Protein 8.40g 1.75g Fat 21.00g 4.37g of which saturates 14.00g 2.92g Carbohydrate 44.00g 9.17g of which sugars 13.00g 2.71g Salt 0.65g 0.14g of which sodium 0.26g 0.05g Vitamins and Minerals Ingredients: Contains: Cereals containing gluten, Eggs, Milk, Wheat",
+    "ingredients": "",
+    "contains": "Cereals containing gluten, Eggs, Milk, Wheat"
   },
-  "5202993": {
-    "id": "5202993",
+  "5202961": {
+    "id": "5202961",
     "venueId": "18",
-    "dish": "Fruits of Forest Crumble Traybake",
+    "dish": "Shortbread Biscuit",
+    "dateText": "Friday, December 25, 2026",
+    "meal": "Cafe Menu",
+    "fetchedAtUTC": "2026-12-25T17:54:45.916770+00:00",
+    "labelText": "Shortbread Biscuit Nutrition Typical values per 100g per Portion Energy kJ 1968 768 Energy kcal 470.12 183.35 Protein 4.78g 1.86g Fat 25.99g 10.14g of which saturates 12.60g 4.91g Carbohydrate 52.72g 20.56g of which sugars 17.60g 6.86g Salt 0.00g 0.00g of which sodium 0.00g 0.00g Vitamins and Minerals Ingredients: Flour : Plain (flour (**Wheat**, calcium carbonate, niacin, iron, folic acid, thiamine).), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Sugar : Caster (Cane Sugar) Contains: Cereals containing gluten, Wheat",
+    "ingredients": "Flour : Plain (flour (**Wheat**, calcium carbonate, niacin, iron, folic acid, thiamine).), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Sugar : Caster (Cane Sugar)",
+    "contains": "Cereals containing gluten, Wheat"
+  },
+  "5203000": {
+    "id": "5203000",
+    "venueId": "18",
+    "dish": "Lemon & Poppy Seed Cake",
     "dateText": "Saturday, December 26, 2026",
     "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:55.466388+00:00",
-    "labelText": "Fruits of Forest Crumble Traybake Nutrition Typical values per 100g per Portion Energy kJ 1355 3432 Energy kcal 323.63 819.76 Protein 2.67g 6.76g Fat 15.80g 40.01g of which saturates 7.05g 17.85g Carbohydrate 41.50g 105.12g of which sugars 24.14g 61.14g Salt 0.26g 0.65g of which sodium 0.10g 0.26g Vitamins and Minerals Ingredients: Fruits of the Forest (Fruits in varying proportions. Blackcurrants, Blackberries, Strawberries, Redcurrants, Raspberries.), Sugar : Caster (Cane Sugar), Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acditiy Regulator(Citric Acid), Preservatives(Potassium Sorbate), Flavouring, Vitamin A, Colour(Beta-Carotene), Vitamin D.), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Eggs : Free Range : Medium, Flour : Plain (flour (**Wheat**, calcium carbonate, niacin, iron, folic acid, thiamine).), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Jumbo Oats : Vegan (Wholegrain rolled **Oats**), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.) Contains: Cereals containing gluten, Eggs, Oat (gluten containing grain), Wheat",
-    "ingredients": "Fruits of the Forest (Fruits in varying proportions. Blackcurrants, Blackberries, Strawberries, Redcurrants, Raspberries.), Sugar : Caster (Cane Sugar), Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acditiy Regulator(Citric Acid), Preservatives(Potassium Sorbate), Flavouring, Vitamin A, Colour(Beta-Carotene), Vitamin D.), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Eggs : Free Range : Medium, Flour : Plain (flour (**Wheat**, calcium carbonate, niacin, iron, folic acid, thiamine).), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Jumbo Oats : Vegan (Wholegrain rolled **Oats**), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.)",
-    "contains": "Cereals containing gluten, Eggs, Oat (gluten containing grain), Wheat"
-  },
-  "5202986": {
-    "id": "5202986",
-    "venueId": "18",
-    "dish": "Apricot & Rhubarb Sponge Pudding",
-    "dateText": "Saturday, December 26, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:56.103445+00:00",
-    "labelText": "Apricot & Rhubarb Sponge Pudding Nutrition Typical values per 100g per portion Energy kJ 1139 1827 Energy kcal 271.96 436.48 Protein 2.07g 3.32g Fat 13.06g 20.97g of which saturates 8.10g 13.00g Carbohydrate 35.60g 57.13g of which sugars 24.63g 39.53g Salt 0.12g 0.19g of which sodium 0.05g 0.08g Vitamins and Minerals Ingredients: Eggs : Free Range : Medium, Apricots : Dried (Dried Apricot, Preservative(**Sulphur dioxide**).), Butter : Unsalted (Butter (**Milk**) (**Milk**)(Minimum Fat Content 82%)), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Rhubarb : English (Rhubarb : Forced), Sugar : Caster (Cane Sugar), Lemon (W) (Lemon : .), Vanilla : Essence (Water, Propylene Glycol (E1520), Flavouring Substances and Sugar, Colour; E150a Plain Caramel) Contains: Cereals containing gluten, Eggs, Milk, Sulphur Dioxide and Sulphites, Wheat",
-    "ingredients": "Eggs : Free Range : Medium, Apricots : Dried (Dried Apricot, Preservative(**Sulphur dioxide**).), Butter : Unsalted (Butter (**Milk**) (**Milk**)(Minimum Fat Content 82%)), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Rhubarb : English (Rhubarb : Forced), Sugar : Caster (Cane Sugar), Lemon (W) (Lemon : .), Vanilla : Essence (Water, Propylene Glycol (E1520), Flavouring Substances and Sugar, Colour; E150a Plain Caramel)",
-    "contains": "Cereals containing gluten, Eggs, Milk, Sulphur Dioxide and Sulphites, Wheat"
-  },
-  "5202999": {
-    "id": "5202999",
-    "venueId": "18",
-    "dish": "Lemon & orange Drizzle Loaf",
-    "dateText": "Saturday, December 26, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:56.744590+00:00",
-    "labelText": "Lemon & orange Drizzle Loaf Nutrition Typical values per 100g per ptns Energy kJ 1423 1985 Energy kcal 339.81 474.04 Protein 2.03g 2.83g Fat 12.60g 17.57g of which saturates 5.50g 7.67g Carbohydrate 53.66g 74.85g of which sugars 39.08g 54.51g Salt 0.35g 0.49g of which sodium 0.14g 0.20g Vitamins and Minerals Ingredients: Sugar : Caster (Cane Sugar), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Eggs : Free Range : Medium, Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acidity Regulator(Citric Acid), Preservative(Potassium Sorbate), Vitamin A, Flavouring, Colour(Plant Beta-Carotene), Vitamin D.), Sugar : Icing (Sugar (97%), Maize Starch), Orange : Juice (Orange Juice From Concentrate (100%)), Lemon : Juice (Lemon), Lemon : Zest (Crushed lemon peels 100%.), Orange : Zest (Crushed orange peels 100%.) Contains: Cereals containing gluten, Eggs, Sulphur Dioxide and Sulphites, Wheat",
-    "ingredients": "Sugar : Caster (Cane Sugar), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Eggs : Free Range : Medium, Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acidity Regulator(Citric Acid), Preservative(Potassium Sorbate), Vitamin A, Flavouring, Colour(Plant Beta-Carotene), Vitamin D.), Sugar : Icing (Sugar (97%), Maize Starch), Orange : Juice (Orange Juice From Concentrate (100%)), Lemon : Juice (Lemon), Lemon : Zest (Crushed lemon peels 100%.), Orange : Zest (Crushed orange peels 100%.)",
-    "contains": "Cereals containing gluten, Eggs, Sulphur Dioxide and Sulphites, Wheat"
-  },
-  "5202985": {
-    "id": "5202985",
-    "venueId": "18",
-    "dish": "Apple & Blackberry Bakewell Tart",
-    "dateText": "Saturday, December 26, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:57.387030+00:00",
-    "labelText": "Apple & Blackberry Bakewell Tart Nutrition Typical values per 100g per Portion Energy kJ 1450 1864 Energy kcal 346.24 445.10 Protein 4.95g 6.37g Fat 24.13g 31.02g of which saturates 9.25g 11.89g Carbohydrate 28.93g 37.19g of which sugars 14.90g 19.15g Salt 0.37g 0.48g of which sodium 0.15g 0.19g Vitamins and Minerals Ingredients: Pastry : Shortcrust (**Wheat** flour, (contains calcium carbonate, niacin, iron, thiamin), vegetable oil (palm, rapeseed in varying proportions), water, margarine (vegetable oil (palm, rapeseed in varying proportions), water, salt, emulsifier: mono- and diglycerides of fatty acids), sugar, salt.), Sugar : Caster (Cane Sugar), Almonds : Ground (Almond), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Apples : Braeburn (W) (Apples : Braeburn), Blackberries (Blackberries), Eggs : Free Range : Medium, Almonds : Flaked (Flaked **Almonds**), Oranges : Medium (Oranges : Medium), Tap Water, Flora Sunflower : Soft Spread (W) (Plant oils (sunflower, rapeseed, palm1, linseed), water, salt, plant based emulsifier (sunflower lecithin), vinegar, natural flavourings, vitamin A.), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.), Cinnamon : Sticks (W) (Cinnamon Stick.), Mixed Spice : ground (W) (Cinnamon (Cassia), Coriander, Clove, Pimento, Ginger, Nutmeg.) Contains: Almonds, Cereals containing gluten, Eggs, Milk, Tree Nuts, Wheat",
-    "ingredients": "Pastry : Shortcrust (**Wheat** flour, (contains calcium carbonate, niacin, iron, thiamin), vegetable oil (palm, rapeseed in varying proportions), water, margarine (vegetable oil (palm, rapeseed in varying proportions), water, salt, emulsifier: mono- and diglycerides of fatty acids), sugar, salt.), Sugar : Caster (Cane Sugar), Almonds : Ground (Almond), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Apples : Braeburn (W) (Apples : Braeburn), Blackberries (Blackberries), Eggs : Free Range : Medium, Almonds : Flaked (Flaked **Almonds**), Oranges : Medium (Oranges : Medium), Tap Water, Flora Sunflower : Soft Spread (W) (Plant oils (sunflower, rapeseed, palm1, linseed), water, salt, plant based emulsifier (sunflower lecithin), vinegar, natural flavourings, vitamin A.), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.), Cinnamon : Sticks (W) (Cinnamon Stick.), Mixed Spice : ground (W) (Cinnamon (Cassia), Coriander, Clove, Pimento, Ginger, Nutmeg.)",
-    "contains": "Almonds, Cereals containing gluten, Eggs, Milk, Tree Nuts, Wheat"
-  },
-  "5203006": {
-    "id": "5203006",
-    "venueId": "18",
-    "dish": "Strawberry Bakewell Tart",
-    "dateText": "Saturday, December 26, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:58.123874+00:00",
-    "labelText": "Strawberry Bakewell Tart Nutrition Typical values per 100g per Portion Energy kJ 1644 2113 Energy kcal 392.57 504.65 Protein 4.94g 6.35g Fat 23.53g 30.24g of which saturates 9.11g 11.71g Carbohydrate 40.21g 51.69g of which sugars 27.08g 34.81g Salt 0.36g 0.47g of which sodium 0.15g 0.19g Vitamins and Minerals Ingredients: Pastry : Shortcrust (**Wheat** flour, (contains calcium carbonate, niacin, iron, thiamin), vegetable oil (palm, rapeseed in varying proportions), water, margarine (vegetable oil (palm, rapeseed in varying proportions), water, salt, emulsifier: mono- and diglycerides of fatty acids), sugar, salt.), Strawberries (Strawberries), Sugar : Granulated (Cane Sugar), Almonds : Ground (Almond), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Sugar : Caster (Cane Sugar), Eggs : Free Range : Medium, Almonds : Flaked (Flaked **Almonds**), Lemon (W) (Lemon : .), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.) Contains: Almonds, Cereals containing gluten, Eggs, Milk, Tree Nuts, Wheat",
-    "ingredients": "Pastry : Shortcrust (**Wheat** flour, (contains calcium carbonate, niacin, iron, thiamin), vegetable oil (palm, rapeseed in varying proportions), water, margarine (vegetable oil (palm, rapeseed in varying proportions), water, salt, emulsifier: mono- and diglycerides of fatty acids), sugar, salt.), Strawberries (Strawberries), Sugar : Granulated (Cane Sugar), Almonds : Ground (Almond), Butter : Salted (Butter (**Milk**) (**Milk**) (Minimum Fat Content 80%, Salt (Maximum 1.9%)), Sugar : Caster (Cane Sugar), Eggs : Free Range : Medium, Almonds : Flaked (Flaked **Almonds**), Lemon (W) (Lemon : .), Almond : Flavouring (Water, Monopropylene Glycol, Flavourings.)",
-    "contains": "Almonds, Cereals containing gluten, Eggs, Milk, Tree Nuts, Wheat"
+    "fetchedAtUTC": "2026-12-25T17:54:47.122560+00:00",
+    "labelText": "Lemon & Poppy Seed Cake Nutrition Typical values per 100g per Portion Energy kJ 1272 1654 Energy kcal 303.72 394.96 Protein 4.09g 5.31g Fat 23.31g 30.31g of which saturates 7.19g 9.35g Carbohydrate 20.08g 26.11g of which sugars 19.33g 25.14g Salt 0.01g 0.01g of which sodium 0.00g 0.01g Vitamins and Minerals Ingredients: Potato : Jelly, Eggs : Free Range : Medium, Almonds : Ground (Almond), Sugar : Caster (Cane Sugar), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Lemon : Zest (Crushed lemon peels 100%.), Poppy Seeds : Vegan (Poppy Seeds), Baking Powder : GF (raising agents (mono calcium phosphate, sodium bicarbonate), corn starch** **organic produce) Contains: Almonds, Eggs, Tree Nuts",
+    "ingredients": "Potato : Jelly, Eggs : Free Range : Medium, Almonds : Ground (Almond), Sugar : Caster (Cane Sugar), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Lemon : Zest (Crushed lemon peels 100%.), Poppy Seeds : Vegan (Poppy Seeds), Baking Powder : GF (raising agents (mono calcium phosphate, sodium bicarbonate), corn starch** **organic produce)",
+    "contains": "Almonds, Eggs, Tree Nuts"
   }
 }
