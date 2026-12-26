@@ -5,7 +5,7 @@ Menus: 74
 Dish entries: 5735
 Unique dishes: 913
 Unique dishes means distinct published dish names, ignoring case and repeated whitespace; not necessarily distinct recipes.
-Snapshot UTC: 2026-12-26T13:26:17.152798+00:00
+Snapshot UTC: 2026-12-26T22:01:50.621400+00:00
 Published dates: Saturday, December 26, 2026 through Friday, January 1, 2027
 Extraction errors: 0
 Counts are from the published NetNutrition menu snapshot, not the entire CBORD database.
