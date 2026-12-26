@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-25T23:03:20.524410+00:00",
-  "lastCheckedUTC": "2026-12-26T10:32:10.463501+00:00",
-  "totalDishEntries": 6075,
-  "withRecentLabels": 5267,
-  "withIngredientsField": 5179,
-  "labelCoveragePercent": 86.7,
+  "menuCapturedAtUTC": "2026-12-26T13:26:17.152798+00:00",
+  "lastCheckedUTC": "2026-12-26T16:41:09.836881+00:00",
+  "totalDishEntries": 5735,
+  "withRecentLabels": 5211,
+  "withIngredientsField": 5117,
+  "labelCoveragePercent": 90.86,
   "byVenue": [
     {
       "venue": "Square",
@@ -16,19 +16,19 @@
       "venue": "Park Eat Food",
       "venueId": "1",
       "total": 105,
-      "withLabels": 90
+      "withLabels": 105
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
-      "total": 815,
-      "withLabels": 734
+      "total": 949,
+      "withLabels": 949
     },
     {
       "venue": "Oh Crumbs Bakery",
       "venueId": "18",
-      "total": 5,
-      "withLabels": 5
+      "total": 1,
+      "withLabels": 1
     },
     {
       "venue": "Wantage",
@@ -39,13 +39,13 @@
     {
       "venue": "Dairy Bar",
       "venueId": "17",
-      "total": 116,
+      "total": 56,
       "withLabels": 56
     },
     {
       "venue": "Park House",
       "venueId": "12",
-      "total": 15,
+      "total": 10,
       "withLabels": 10
     },
     {
@@ -58,18 +58,18 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 210
+      "withLabels": 245
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 894,
-      "withLabels": 766
+      "withLabels": 786
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
-      "total": 1150,
+      "total": 766,
       "withLabels": 766
     },
     {
@@ -111,27 +111,14 @@
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
-      "total": 2730,
-      "withLabels": 2630
+      "total": 2709,
+      "withLabels": 2293
     }
   ],
   "lastBatch": {
-    "attempted": 0,
-    "newLabels": 0,
-    "errors": [
-      "Park Eat Food / 4274673: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274674: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274675: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274676: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274677: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274678: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274679: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274680: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274681: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274682: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274683: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
-      "Park Eat Food / 4274684: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' "
-    ]
+    "attempted": 350,
+    "newLabels": 350,
+    "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
 }

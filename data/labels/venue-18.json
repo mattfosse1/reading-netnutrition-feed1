@@ -1,57 +1,13 @@
 {
-  "5202955": {
-    "id": "5202955",
+  "5202999": {
+    "id": "5202999",
     "venueId": "18",
     "dish": "Lemon & orange Drizzle Loaf",
-    "dateText": "Friday, December 25, 2026",
+    "dateText": "Saturday, December 26, 2026",
     "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-24T22:09:52.901963+00:00",
+    "fetchedAtUTC": "2026-12-26T16:38:38.723547+00:00",
     "labelText": "Lemon & orange Drizzle Loaf Nutrition Typical values per 100g per ptns Energy kJ 1423 1985 Energy kcal 339.81 474.04 Protein 2.03g 2.83g Fat 12.60g 17.57g of which saturates 5.50g 7.67g Carbohydrate 53.66g 74.85g of which sugars 39.08g 54.51g Salt 0.35g 0.49g of which sodium 0.14g 0.20g Vitamins and Minerals Ingredients: Sugar : Caster (Cane Sugar), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Eggs : Free Range : Medium, Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acidity Regulator(Citric Acid), Preservative(Potassium Sorbate), Vitamin A, Flavouring, Colour(Plant Beta-Carotene), Vitamin D.), Sugar : Icing (Sugar (97%), Maize Starch), Orange : Juice (Orange Juice From Concentrate (100%)), Lemon : Juice (Lemon), Lemon : Zest (Crushed lemon peels 100%.), Orange : Zest (Crushed orange peels 100%.) Contains: Cereals containing gluten, Eggs, Sulphur Dioxide and Sulphites, Wheat",
     "ingredients": "Sugar : Caster (Cane Sugar), Flour : Self Raising (flour (**Wheat** 96%, calcium carbonate, niacin, iron, folic acid, thiamine), raising agents (mono-calcium phosphate, sodium bicarbonate).), Eggs : Free Range : Medium, Brakes Cooking and baking (Vegetable oils(Palm Oil, Rapeseed Oil, Sunflower Oil), Water, Salt, Emulsifier(Mono- and Di-Glycerides of Fatty Acids), Acidity Regulator(Citric Acid), Preservative(Potassium Sorbate), Vitamin A, Flavouring, Colour(Plant Beta-Carotene), Vitamin D.), Sugar : Icing (Sugar (97%), Maize Starch), Orange : Juice (Orange Juice From Concentrate (100%)), Lemon : Juice (Lemon), Lemon : Zest (Crushed lemon peels 100%.), Orange : Zest (Crushed orange peels 100%.)",
     "contains": "Cereals containing gluten, Eggs, Sulphur Dioxide and Sulphites, Wheat"
-  },
-  "5202948": {
-    "id": "5202948",
-    "venueId": "18",
-    "dish": "Croissant With Charentes Butter",
-    "dateText": "Friday, December 25, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-25T17:54:44.690324+00:00",
-    "labelText": "Croissant With Charentes Butter Nutrition Typical values per 100g per ea. Energy kJ 1553 1242 Energy kcal 370.94 296.75 Protein 7.70g 6.16g Fat 20.20g 16.16g of which saturates 14.00g 11.20g Carbohydrate 39.00g 31.20g of which sugars 7.70g 6.16g Salt 1.00g 0.80g of which sodium 0.40g 0.32g Vitamins and Minerals Ingredients: **Wheat** flour, BUTTER 23%, water, sugar, yeast, whole **Milk** powder, salt, **Wheat** **Gluten**, enzymes (amylases, hemicellulases), flour treatment agent (E300), **egg** wash (**Eggs**, water) Contains: Cereals containing gluten, Eggs, Milk, Wheat",
-    "ingredients": "**Wheat** flour, BUTTER 23%, water, sugar, yeast, whole **Milk** powder, salt, **Wheat** **Gluten**, enzymes (amylases, hemicellulases), flour treatment agent (E300), **egg** wash (**Eggs**, water)",
-    "contains": "Cereals containing gluten, Eggs, Milk, Wheat"
-  },
-  "5202959": {
-    "id": "5202959",
-    "venueId": "18",
-    "dish": "Pain au Chocolate",
-    "dateText": "Friday, December 25, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-25T17:54:45.300911+00:00",
-    "labelText": "Pain au Chocolate Nutrition Typical values per 100g per ea. Energy kJ 1700 354 Energy kcal 406.07 84.58 Protein 8.40g 1.75g Fat 21.00g 4.37g of which saturates 14.00g 2.92g Carbohydrate 44.00g 9.17g of which sugars 13.00g 2.71g Salt 0.65g 0.14g of which sodium 0.26g 0.05g Vitamins and Minerals Ingredients: Contains: Cereals containing gluten, Eggs, Milk, Wheat",
-    "ingredients": "",
-    "contains": "Cereals containing gluten, Eggs, Milk, Wheat"
-  },
-  "5202961": {
-    "id": "5202961",
-    "venueId": "18",
-    "dish": "Shortbread Biscuit",
-    "dateText": "Friday, December 25, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-25T17:54:45.916770+00:00",
-    "labelText": "Shortbread Biscuit Nutrition Typical values per 100g per Portion Energy kJ 1968 768 Energy kcal 470.12 183.35 Protein 4.78g 1.86g Fat 25.99g 10.14g of which saturates 12.60g 4.91g Carbohydrate 52.72g 20.56g of which sugars 17.60g 6.86g Salt 0.00g 0.00g of which sodium 0.00g 0.00g Vitamins and Minerals Ingredients: Flour : Plain (flour (**Wheat**, calcium carbonate, niacin, iron, folic acid, thiamine).), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Sugar : Caster (Cane Sugar) Contains: Cereals containing gluten, Wheat",
-    "ingredients": "Flour : Plain (flour (**Wheat**, calcium carbonate, niacin, iron, folic acid, thiamine).), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Sugar : Caster (Cane Sugar)",
-    "contains": "Cereals containing gluten, Wheat"
-  },
-  "5203000": {
-    "id": "5203000",
-    "venueId": "18",
-    "dish": "Lemon & Poppy Seed Cake",
-    "dateText": "Saturday, December 26, 2026",
-    "meal": "Cafe Menu",
-    "fetchedAtUTC": "2026-12-25T17:54:47.122560+00:00",
-    "labelText": "Lemon & Poppy Seed Cake Nutrition Typical values per 100g per Portion Energy kJ 1272 1654 Energy kcal 303.72 394.96 Protein 4.09g 5.31g Fat 23.31g 30.31g of which saturates 7.19g 9.35g Carbohydrate 20.08g 26.11g of which sugars 19.33g 25.14g Salt 0.01g 0.01g of which sodium 0.00g 0.01g Vitamins and Minerals Ingredients: Potato : Jelly, Eggs : Free Range : Medium, Almonds : Ground (Almond), Sugar : Caster (Cane Sugar), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Lemon : Zest (Crushed lemon peels 100%.), Poppy Seeds : Vegan (Poppy Seeds), Baking Powder : GF (raising agents (mono calcium phosphate, sodium bicarbonate), corn starch** **organic produce) Contains: Almonds, Eggs, Tree Nuts",
-    "ingredients": "Potato : Jelly, Eggs : Free Range : Medium, Almonds : Ground (Almond), Sugar : Caster (Cane Sugar), Buttery : Flora Buttery (W) (Plant oils (sunflower, rapeseed in varying proportions), coconut oil, water, faba bean preparation, emulsifier (sunflower lecithin), natural flavouring, colour (carotenes).), Lemon : Zest (Crushed lemon peels 100%.), Poppy Seeds : Vegan (Poppy Seeds), Baking Powder : GF (raising agents (mono calcium phosphate, sodium bicarbonate), corn starch** **organic produce)",
-    "contains": "Almonds, Eggs, Tree Nuts"
   }
 }
