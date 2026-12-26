@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-25T23:03:20.524410+00:00",
-  "lastCheckedUTC": "2026-12-26T03:18:35.182444+00:00",
+  "lastCheckedUTC": "2026-12-26T10:32:10.463501+00:00",
   "totalDishEntries": 6075,
-  "withRecentLabels": 6075,
-  "withIngredientsField": 5974,
-  "labelCoveragePercent": 100.0,
+  "withRecentLabels": 5267,
+  "withIngredientsField": 5179,
+  "labelCoveragePercent": 86.7,
   "byVenue": [
     {
       "venue": "Square",
@@ -16,13 +16,13 @@
       "venue": "Park Eat Food",
       "venueId": "1",
       "total": 105,
-      "withLabels": 105
+      "withLabels": 90
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 815,
-      "withLabels": 815
+      "withLabels": 734
     },
     {
       "venue": "Oh Crumbs Bakery",
@@ -40,13 +40,13 @@
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 116,
-      "withLabels": 116
+      "withLabels": 56
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 15,
-      "withLabels": 15
+      "withLabels": 10
     },
     {
       "venue": "Street Food Markets",
@@ -58,19 +58,19 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 245
+      "withLabels": 210
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 894,
-      "withLabels": 894
+      "withLabels": 766
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 1150,
-      "withLabels": 1150
+      "withLabels": 766
     },
     {
       "venue": "Library Cafe",
@@ -112,13 +112,26 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2730,
-      "withLabels": 2730
+      "withLabels": 2630
     }
   ],
   "lastBatch": {
-    "attempted": 41,
-    "newLabels": 41,
-    "errors": []
+    "attempted": 0,
+    "newLabels": 0,
+    "errors": [
+      "Park Eat Food / 4274673: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274674: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274675: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274676: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274677: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274678: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274679: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274680: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274681: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274682: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274683: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274684: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' "
+    ]
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
 }
