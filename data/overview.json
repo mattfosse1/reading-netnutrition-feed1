@@ -1,21 +1,21 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-25T23:03:20.524410+00:00",
+  "capturedAtUTC": "2026-12-26T13:26:17.152798+00:00",
   "status": "success",
   "venuesFound": 18,
-  "menus": 82,
-  "dishEntries": 6075,
-  "uniqueDishes": 936,
+  "menus": 74,
+  "dishEntries": 5735,
+  "uniqueDishes": 913,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Friday, December 25, 2026",
     "Saturday, December 26, 2026",
     "Sunday, December 27, 2026",
     "Monday, December 28, 2026",
     "Tuesday, December 29, 2026",
     "Wednesday, December 30, 2026",
-    "Thursday, December 31, 2026"
+    "Thursday, December 31, 2026",
+    "Friday, January 1, 2027"
   ],
   "locations": [
     {
@@ -31,12 +31,12 @@
     {
       "name": "St Patrick's",
       "menus": 14,
-      "dishEntries": 815
+      "dishEntries": 949
     },
     {
       "name": "Oh Crumbs Bakery",
-      "menus": 2,
-      "dishEntries": 5
+      "menus": 1,
+      "dishEntries": 1
     },
     {
       "name": "Wantage",
@@ -45,13 +45,13 @@
     },
     {
       "name": "Dairy Bar",
-      "menus": 5,
-      "dishEntries": 116
+      "menus": 2,
+      "dishEntries": 56
     },
     {
       "name": "Park House",
-      "menus": 3,
-      "dishEntries": 15
+      "menus": 2,
+      "dishEntries": 10
     },
     {
       "name": "Street Food Markets",
@@ -70,8 +70,8 @@
     },
     {
       "name": "Greenlands Hospitality and Events",
-      "menus": 6,
-      "dishEntries": 1150
+      "menus": 4,
+      "dishEntries": 766
     },
     {
       "name": "Library Cafe",
@@ -105,8 +105,8 @@
     },
     {
       "name": "Reading Hospitality & Events",
-      "menus": 17,
-      "dishEntries": 2730
+      "menus": 16,
+      "dishEntries": 2709
     }
   ],
   "extractionErrors": [],
