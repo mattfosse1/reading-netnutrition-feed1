@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-27T13:36:58.464848+00:00",
-  "lastCheckedUTC": "2026-12-27T13:56:38.641928+00:00",
+  "lastCheckedUTC": "2026-12-27T19:05:49.707797+00:00",
   "totalDishEntries": 5037,
-  "withRecentLabels": 4827,
-  "withIngredientsField": 4730,
-  "labelCoveragePercent": 95.83,
+  "withRecentLabels": 5037,
+  "withIngredientsField": 4939,
+  "labelCoveragePercent": 100.0,
   "byVenue": [
     {
       "venue": "Square",
@@ -64,7 +64,7 @@
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 895,
-      "withLabels": 856
+      "withLabels": 895
     },
     {
       "venue": "Greenlands Hospitality and Events",
@@ -112,12 +112,12 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2443,
-      "withLabels": 2272
+      "withLabels": 2443
     }
   ],
   "lastBatch": {
-    "attempted": 350,
-    "newLabels": 350,
+    "attempted": 210,
+    "newLabels": 210,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
