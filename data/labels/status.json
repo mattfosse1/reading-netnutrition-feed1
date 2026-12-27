@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-26T22:01:50.621400+00:00",
-  "lastCheckedUTC": "2026-12-27T06:24:09.355114+00:00",
-  "totalDishEntries": 5735,
-  "withRecentLabels": 5735,
-  "withIngredientsField": 5633,
-  "labelCoveragePercent": 100.0,
+  "menuCapturedAtUTC": "2026-12-27T13:36:58.464848+00:00",
+  "lastCheckedUTC": "2026-12-27T13:56:38.641928+00:00",
+  "totalDishEntries": 5037,
+  "withRecentLabels": 4827,
+  "withIngredientsField": 4730,
+  "labelCoveragePercent": 95.83,
   "byVenue": [
     {
       "venue": "Square",
@@ -21,14 +21,14 @@
     {
       "venue": "St Patrick's",
       "venueId": "16",
-      "total": 949,
-      "withLabels": 949
+      "total": 933,
+      "withLabels": 933
     },
     {
       "venue": "Oh Crumbs Bakery",
       "venueId": "18",
-      "total": 1,
-      "withLabels": 1
+      "total": 0,
+      "withLabels": 0
     },
     {
       "venue": "Wantage",
@@ -39,14 +39,14 @@
     {
       "venue": "Dairy Bar",
       "venueId": "17",
-      "total": 56,
-      "withLabels": 56
+      "total": 28,
+      "withLabels": 28
     },
     {
       "venue": "Park House",
       "venueId": "12",
-      "total": 10,
-      "withLabels": 10
+      "total": 5,
+      "withLabels": 5
     },
     {
       "venue": "Street Food Markets",
@@ -63,14 +63,14 @@
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
-      "total": 894,
-      "withLabels": 894
+      "total": 895,
+      "withLabels": 856
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
-      "total": 766,
-      "withLabels": 766
+      "total": 383,
+      "withLabels": 383
     },
     {
       "venue": "Library Cafe",
@@ -111,13 +111,13 @@
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
-      "total": 2709,
-      "withLabels": 2709
+      "total": 2443,
+      "withLabels": 2272
     }
   ],
   "lastBatch": {
-    "attempted": 0,
-    "newLabels": 0,
+    "attempted": 350,
+    "newLabels": 350,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
