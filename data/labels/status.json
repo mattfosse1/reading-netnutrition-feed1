@@ -1,6 +1,6 @@
 {
   "menuCapturedAtUTC": "2026-12-26T22:01:50.621400+00:00",
-  "lastCheckedUTC": "2026-12-26T23:59:15.601845+00:00",
+  "lastCheckedUTC": "2026-12-27T06:24:09.355114+00:00",
   "totalDishEntries": 5735,
   "withRecentLabels": 5735,
   "withIngredientsField": 5633,
@@ -116,8 +116,8 @@
     }
   ],
   "lastBatch": {
-    "attempted": 174,
-    "newLabels": 174,
+    "attempted": 0,
+    "newLabels": 0,
     "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
