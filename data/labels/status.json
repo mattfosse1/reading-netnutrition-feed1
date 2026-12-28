@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-27T22:27:29.015212+00:00",
-  "lastCheckedUTC": "2026-12-28T03:11:27.454914+00:00",
+  "lastCheckedUTC": "2026-12-28T12:18:10.937071+00:00",
   "totalDishEntries": 5037,
-  "withRecentLabels": 5037,
-  "withIngredientsField": 4939,
-  "labelCoveragePercent": 100.0,
+  "withRecentLabels": 3920,
+  "withIngredientsField": 3836,
+  "labelCoveragePercent": 77.82,
   "byVenue": [
     {
       "venue": "Square",
@@ -16,13 +16,13 @@
       "venue": "Park Eat Food",
       "venueId": "1",
       "total": 105,
-      "withLabels": 105
+      "withLabels": 90
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 933,
-      "withLabels": 933
+      "withLabels": 850
     },
     {
       "venue": "Oh Crumbs Bakery",
@@ -40,13 +40,13 @@
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 28,
-      "withLabels": 28
+      "withLabels": 0
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 5,
-      "withLabels": 5
+      "withLabels": 0
     },
     {
       "venue": "Street Food Markets",
@@ -58,19 +58,19 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 245
+      "withLabels": 210
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 895,
-      "withLabels": 895
+      "withLabels": 764
     },
     {
       "venue": "Greenlands Hospitality and Events",
       "venueId": "4",
       "total": 383,
-      "withLabels": 383
+      "withLabels": 0
     },
     {
       "venue": "Library Cafe",
@@ -112,13 +112,26 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2443,
-      "withLabels": 2443
+      "withLabels": 2006
     }
   ],
   "lastBatch": {
     "attempted": 0,
     "newLabels": 0,
-    "errors": []
+    "errors": [
+      "Park Eat Food / 4274703: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274704: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274705: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274706: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274707: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274708: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274709: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274710: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274711: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274712: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274713: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274714: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' "
+    ]
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
 }
