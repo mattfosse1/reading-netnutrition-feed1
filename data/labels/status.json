@@ -1,28 +1,28 @@
 {
-  "menuCapturedAtUTC": "2026-12-28T16:56:42.204959+00:00",
-  "lastCheckedUTC": "2026-12-28T22:58:05.002562+00:00",
-  "totalDishEntries": 4990,
-  "withRecentLabels": 4152,
-  "withIngredientsField": 4061,
-  "labelCoveragePercent": 83.21,
+  "menuCapturedAtUTC": "2026-12-29T01:59:12.933463+00:00",
+  "lastCheckedUTC": "2026-12-29T04:55:35.328289+00:00",
+  "totalDishEntries": 5289,
+  "withRecentLabels": 3693,
+  "withIngredientsField": 3614,
+  "labelCoveragePercent": 69.82,
   "byVenue": [
     {
       "venue": "Square",
       "venueId": "11",
-      "total": 0,
+      "total": 88,
       "withLabels": 0
     },
     {
       "venue": "Park Eat Food",
       "venueId": "1",
-      "total": 105,
-      "withLabels": 105
+      "total": 90,
+      "withLabels": 90
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
-      "total": 959,
-      "withLabels": 959
+      "total": 940,
+      "withLabels": 797
     },
     {
       "venue": "Oh Crumbs Bakery",
@@ -39,13 +39,13 @@
     {
       "venue": "Dairy Bar",
       "venueId": "17",
-      "total": 0,
+      "total": 76,
       "withLabels": 0
     },
     {
       "venue": "Park House",
       "venueId": "12",
-      "total": 0,
+      "total": 46,
       "withLabels": 0
     },
     {
@@ -58,13 +58,13 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 245
+      "withLabels": 210
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 895,
-      "withLabels": 837
+      "withLabels": 768
     },
     {
       "venue": "Greenlands Hospitality and Events",
@@ -75,13 +75,13 @@
     {
       "venue": "Library Cafe",
       "venueId": "5",
-      "total": 0,
+      "total": 109,
       "withLabels": 0
     },
     {
       "venue": "Dol.che Vita",
       "venueId": "6",
-      "total": 0,
+      "total": 92,
       "withLabels": 0
     },
     {
@@ -99,20 +99,20 @@
     {
       "venue": "Enterprise",
       "venueId": "9",
-      "total": 0,
+      "total": 45,
       "withLabels": 0
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
-      "total": 0,
+      "total": 45,
       "withLabels": 0
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
-      "total": 2422,
-      "withLabels": 2006
+      "total": 2254,
+      "withLabels": 1828
     }
   ],
   "lastBatch": {
