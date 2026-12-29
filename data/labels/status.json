@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-29T01:59:12.933463+00:00",
-  "lastCheckedUTC": "2026-12-29T13:57:07.840191+00:00",
+  "menuCapturedAtUTC": "2026-12-29T15:12:57.316392+00:00",
+  "lastCheckedUTC": "2026-12-29T21:32:24.639209+00:00",
   "totalDishEntries": 5289,
-  "withRecentLabels": 4043,
-  "withIngredientsField": 3955,
-  "labelCoveragePercent": 76.44,
+  "withRecentLabels": 4393,
+  "withIngredientsField": 4294,
+  "labelCoveragePercent": 83.06,
   "byVenue": [
     {
       "venue": "Square",
@@ -40,13 +40,13 @@
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 76,
-      "withLabels": 29
+      "withLabels": 76
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 46,
-      "withLabels": 0
+      "withLabels": 46
     },
     {
       "venue": "Street Food Markets",
@@ -58,13 +58,13 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 210
+      "withLabels": 245
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 895,
-      "withLabels": 768
+      "withLabels": 895
     },
     {
       "venue": "Greenlands Hospitality and Events",
@@ -82,7 +82,7 @@
       "venue": "Dol.che Vita",
       "venueId": "6",
       "total": 92,
-      "withLabels": 0
+      "withLabels": 92
     },
     {
       "venue": "HBS Cafe (Whiteknights)",
@@ -100,7 +100,7 @@
       "venue": "Enterprise",
       "venueId": "9",
       "total": 45,
-      "withLabels": 0
+      "withLabels": 3
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",

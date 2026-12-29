@@ -1,1 +1,35 @@
-{}
+{
+  "5046227": {
+    "id": "5046227",
+    "venueId": "9",
+    "dish": "Espresso Choc cake GF",
+    "dateText": "Monday, January 4, 2027",
+    "meal": "Cafe Menu",
+    "fetchedAtUTC": "2026-12-29T21:32:23.333733+00:00",
+    "labelText": "Espresso Choc cake GF Nutrition Typical values per 100g per Ea. Energy kJ 1800 1282 Energy kcal 429.97 306.19 Protein 5.10g 3.63g Fat 19.00g 13.53g of which saturates 4.00g 2.85g Carbohydrate 58.00g 41.30g of which sugars 42.00g 29.91g Salt 0.35g 0.25g of which sodium 0.14g 0.10g Vitamins and Minerals Ingredients: Chocolate & Coffee Sponge (68%)(Sugar, **egg**, **Gluten** Free Flour[Rice Flour, Potato Flour, Tapioca Starch, Maize Flour, Buckwheat Flour], Rapeseed Oil, Fat-Reduced Cocoa Powder (5.0%), Water, Raising Agents(Sodium Bicarbonate, Glucono-delta-lactone, Monopotassium Tartrate), Skimmed **Milk** Powder, Stabiliser(Xanthan Gum), Coffee Powder, Maize Starch), Coffee Icing (31%)(Sugar, Vegetable Margarine[Palm Oil, Rapeseed Oil, Water, Emulsifier(Mono- and Diglycerides of Fatty Acids)], Skimmed **Milk** Powder, Water, Coffee Powder), Caramelised Sugar Syrup. Contains: Eggs, Milk",
+    "ingredients": "Chocolate & Coffee Sponge (68%)(Sugar, **egg**, **Gluten** Free Flour[Rice Flour, Potato Flour, Tapioca Starch, Maize Flour, Buckwheat Flour], Rapeseed Oil, Fat-Reduced Cocoa Powder (5.0%), Water, Raising Agents(Sodium Bicarbonate, Glucono-delta-lactone, Monopotassium Tartrate), Skimmed **Milk** Powder, Stabiliser(Xanthan Gum), Coffee Powder, Maize Starch), Coffee Icing (31%)(Sugar, Vegetable Margarine[Palm Oil, Rapeseed Oil, Water, Emulsifier(Mono- and Diglycerides of Fatty Acids)], Skimmed **Milk** Powder, Water, Coffee Powder), Caramelised Sugar Syrup.",
+    "contains": "Eggs, Milk"
+  },
+  "5046234": {
+    "id": "5046234",
+    "venueId": "9",
+    "dish": "Raspberry & White choc Tray bake",
+    "dateText": "Monday, January 4, 2027",
+    "meal": "Cafe Menu",
+    "fetchedAtUTC": "2026-12-29T21:32:23.934408+00:00",
+    "labelText": "Raspberry & White choc Tray bake Nutrition Typical values per 100g per Ea. Energy kJ 1943 648 Energy kcal 464.15 154.70 Protein 3.50g 1.17g Fat 28.00g 9.33g of which saturates 7.00g 2.33g Carbohydrate 48.00g 16.00g of which sugars 36.00g 12.00g Salt 0.52g 0.17g of which sodium 0.21g 0.07g Vitamins and Minerals Ingredients: White Chocolate Sponge(**Wheat** Flour[**Wheat** Flour, Calcium Carbonate, Niacin, Iron, Thiamin], Sugar, Rapeseed Oil, **egg**, Humectant(Glycerol), Water, White Chocolate (4.0%)[Sugar, Cocoa Butter, Whole **Milk** Powder, Lactose (**Milk**), Whey Powder (**Milk**), Emulsifier(**Soya** Lecithin), Vanilla Extract], Baking Powder[Raising Agents(Disodium Diphosphate, Sodium Bicarbonate), **Wheat** Flour, Calcium Carbonate, Iron, Niacin, Thiamin], Whole **Milk** Powder, Emulsifier Blend[Water, Sugar, Emulsifiers(Polyglycerol Esters of Fatty Acids, Mono- and Di-Glycerides of Fatty Acids), Preservative(Alcohol), Anti Caking Agent(Stearic Acid), Acidity Regulator(Potassium Hydroxide)], Flavouring), White Chocolate Frosting(Icing Sugar[Sugar, Cornflour], Butter (**Milk**)[Butter (**Milk**), Salt], Margarine[Palm Oil, Rapeseed Oil, Water, Salt, Emulsifier(Polyglycerol Esters of Fatty Acids), Colours(Curcumin, Annatto Bixin), Flavourings(Flavouring)], Flavourings(Flavouring)), Raspberry Sponge(**Wheat** Flour[**Wheat** Flour, Calcium Carbonate, Niacin, Iron, Thiamin], Sugar, Rapeseed Oil, **egg**, Raspberries (7%), Humectant(Glycerol), Colour(Carmines, Paprika Extract), Emulsifier Blend[Water, Sugar, Emulsifiers(Polyglycerol Esters of Fatty Acids, Mono- and Di-Glycerides of Fatty Acids), Preservative(Alcohol), Anti-caking Agent(Stearic Acid), Acidity Regulator(Potassium Hydroxide)], Baking Powder[Raising Agents(Disodium Diphosphate, Sodium Bicarbonate), **Wheat** Flour, Calcium Carbonate, Iron, Niacin, Thiamin], Flavouring), Raspberry Topping(Raspberries (44%), Sugar, Water, Modified Maize Starch, Acidity Regulator(Citric Acid), Preservative(Potassium Sorbate)). Contains: Cereals containing gluten, Eggs, Milk, Soy, Wheat",
+    "ingredients": "White Chocolate Sponge(**Wheat** Flour[**Wheat** Flour, Calcium Carbonate, Niacin, Iron, Thiamin], Sugar, Rapeseed Oil, **egg**, Humectant(Glycerol), Water, White Chocolate (4.0%)[Sugar, Cocoa Butter, Whole **Milk** Powder, Lactose (**Milk**), Whey Powder (**Milk**), Emulsifier(**Soya** Lecithin), Vanilla Extract], Baking Powder[Raising Agents(Disodium Diphosphate, Sodium Bicarbonate), **Wheat** Flour, Calcium Carbonate, Iron, Niacin, Thiamin], Whole **Milk** Powder, Emulsifier Blend[Water, Sugar, Emulsifiers(Polyglycerol Esters of Fatty Acids, Mono- and Di-Glycerides of Fatty Acids), Preservative(Alcohol), Anti Caking Agent(Stearic Acid), Acidity Regulator(Potassium Hydroxide)], Flavouring), White Chocolate Frosting(Icing Sugar[Sugar, Cornflour], Butter (**Milk**)[Butter (**Milk**), Salt], Margarine[Palm Oil, Rapeseed Oil, Water, Salt, Emulsifier(Polyglycerol Esters of Fatty Acids), Colours(Curcumin, Annatto Bixin), Flavourings(Flavouring)], Flavourings(Flavouring)), Raspberry Sponge(**Wheat** Flour[**Wheat** Flour, Calcium Carbonate, Niacin, Iron, Thiamin], Sugar, Rapeseed Oil, **egg**, Raspberries (7%), Humectant(Glycerol), Colour(Carmines, Paprika Extract), Emulsifier Blend[Water, Sugar, Emulsifiers(Polyglycerol Esters of Fatty Acids, Mono- and Di-Glycerides of Fatty Acids), Preservative(Alcohol), Anti-caking Agent(Stearic Acid), Acidity Regulator(Potassium Hydroxide)], Baking Powder[Raising Agents(Disodium Diphosphate, Sodium Bicarbonate), **Wheat** Flour, Calcium Carbonate, Iron, Niacin, Thiamin], Flavouring), Raspberry Topping(Raspberries (44%), Sugar, Water, Modified Maize Starch, Acidity Regulator(Citric Acid), Preservative(Potassium Sorbate)).",
+    "contains": "Cereals containing gluten, Eggs, Milk, Soy, Wheat"
+  },
+  "5046223": {
+    "id": "5046223",
+    "venueId": "9",
+    "dish": "Citrus Traycake",
+    "dateText": "Monday, January 4, 2027",
+    "meal": "Cafe Menu",
+    "fetchedAtUTC": "2026-12-29T21:32:24.525730+00:00",
+    "labelText": "Citrus Traycake Nutrition Typical values per 100g per Ea. Vitamins and Minerals",
+    "ingredients": "",
+    "contains": ""
+  }
+}
