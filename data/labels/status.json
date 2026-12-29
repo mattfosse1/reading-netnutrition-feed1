@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-29T01:59:12.933463+00:00",
-  "lastCheckedUTC": "2026-12-29T04:55:35.328289+00:00",
+  "lastCheckedUTC": "2026-12-29T13:57:07.840191+00:00",
   "totalDishEntries": 5289,
-  "withRecentLabels": 3693,
-  "withIngredientsField": 3614,
-  "labelCoveragePercent": 69.82,
+  "withRecentLabels": 4043,
+  "withIngredientsField": 3955,
+  "labelCoveragePercent": 76.44,
   "byVenue": [
     {
       "venue": "Square",
@@ -22,7 +22,7 @@
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 940,
-      "withLabels": 797
+      "withLabels": 940
     },
     {
       "venue": "Oh Crumbs Bakery",
@@ -40,7 +40,7 @@
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 76,
-      "withLabels": 0
+      "withLabels": 29
     },
     {
       "venue": "Park House",
@@ -112,7 +112,7 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2254,
-      "withLabels": 1828
+      "withLabels": 2006
     }
   ],
   "lastBatch": {
