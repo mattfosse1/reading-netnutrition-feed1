@@ -1,37 +1,37 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-28T16:56:42.204959+00:00",
+  "capturedAtUTC": "2026-12-29T01:59:12.933463+00:00",
   "status": "success",
   "venuesFound": 18,
-  "menus": 64,
-  "dishEntries": 4990,
-  "uniqueDishes": 861,
+  "menus": 72,
+  "dishEntries": 5289,
+  "uniqueDishes": 1128,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Monday, December 28, 2026",
     "Tuesday, December 29, 2026",
     "Wednesday, December 30, 2026",
     "Thursday, December 31, 2026",
     "Friday, January 1, 2027",
     "Saturday, January 2, 2027",
-    "Sunday, January 3, 2027"
+    "Sunday, January 3, 2027",
+    "Monday, January 4, 2027"
   ],
   "locations": [
     {
       "name": "Square",
-      "menus": 0,
-      "dishEntries": 0
+      "menus": 1,
+      "dishEntries": 88
     },
     {
       "name": "Park Eat Food",
-      "menus": 7,
-      "dishEntries": 105
+      "menus": 6,
+      "dishEntries": 90
     },
     {
       "name": "St Patrick's",
       "menus": 14,
-      "dishEntries": 959
+      "dishEntries": 940
     },
     {
       "name": "Oh Crumbs Bakery",
@@ -45,13 +45,13 @@
     },
     {
       "name": "Dairy Bar",
-      "menus": 0,
-      "dishEntries": 0
+      "menus": 3,
+      "dishEntries": 76
     },
     {
       "name": "Park House",
-      "menus": 0,
-      "dishEntries": 0
+      "menus": 1,
+      "dishEntries": 46
     },
     {
       "name": "Street Food Markets",
@@ -75,13 +75,13 @@
     },
     {
       "name": "Library Cafe",
-      "menus": 0,
-      "dishEntries": 0
+      "menus": 1,
+      "dishEntries": 109
     },
     {
       "name": "Dol.che Vita",
-      "menus": 0,
-      "dishEntries": 0
+      "menus": 1,
+      "dishEntries": 92
     },
     {
       "name": "HBS Cafe (Whiteknights)",
@@ -95,18 +95,18 @@
     },
     {
       "name": "Enterprise",
-      "menus": 0,
-      "dishEntries": 0
+      "menus": 1,
+      "dishEntries": 45
     },
     {
       "name": "Cafe No.1 at Thames Valley Science Park",
-      "menus": 0,
-      "dishEntries": 0
+      "menus": 1,
+      "dishEntries": 45
     },
     {
       "name": "Reading Hospitality & Events",
       "menus": 14,
-      "dishEntries": 2422
+      "dishEntries": 2254
     }
   ],
   "extractionErrors": [],
