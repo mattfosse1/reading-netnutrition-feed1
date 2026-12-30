@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-29T23:46:20.855671+00:00",
-  "lastCheckedUTC": "2026-12-30T02:12:25.159545+00:00",
+  "lastCheckedUTC": "2026-12-30T09:48:03.929348+00:00",
   "totalDishEntries": 5289,
-  "withRecentLabels": 4728,
-  "withIngredientsField": 4619,
-  "labelCoveragePercent": 89.39,
+  "withRecentLabels": 4028,
+  "withIngredientsField": 3934,
+  "labelCoveragePercent": 76.16,
   "byVenue": [
     {
       "venue": "Square",
@@ -16,13 +16,13 @@
       "venue": "Park Eat Food",
       "venueId": "1",
       "total": 90,
-      "withLabels": 90
+      "withLabels": 75
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 940,
-      "withLabels": 940
+      "withLabels": 798
     },
     {
       "venue": "Oh Crumbs Bakery",
@@ -58,13 +58,13 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 245
+      "withLabels": 210
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 895,
-      "withLabels": 895
+      "withLabels": 767
     },
     {
       "venue": "Greenlands Hospitality and Events",
@@ -112,25 +112,25 @@
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2254,
-      "withLabels": 2254
+      "withLabels": 1874
     }
   ],
   "lastBatch": {
-    "attempted": 347,
-    "newLabels": 335,
+    "attempted": 0,
+    "newLabels": 0,
     "errors": [
-      "Square / 4832309: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832314: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832315: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832310: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832311: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832316: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832313: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832312: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832319: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832321: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832320: RuntimeError: Empty or unrecognised nutrition label",
-      "Square / 4832317: RuntimeError: Empty or unrecognised nutrition label"
+      "Park Eat Food / 4274733: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274734: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274735: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274736: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274737: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274738: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274739: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274740: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274741: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274742: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274743: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' ",
+      "Park Eat Food / 4274744: RuntimeError: Menu/SelectMenu: not successful panels: {'success': False, 'errorID': 'menuPanel', 'errorHTML': '<div id=\\'errorPanel\\' "
     ]
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
