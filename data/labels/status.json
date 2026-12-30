@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-29T15:12:57.316392+00:00",
-  "lastCheckedUTC": "2026-12-29T21:32:24.639209+00:00",
+  "menuCapturedAtUTC": "2026-12-29T23:46:20.855671+00:00",
+  "lastCheckedUTC": "2026-12-30T02:12:25.159545+00:00",
   "totalDishEntries": 5289,
-  "withRecentLabels": 4393,
-  "withIngredientsField": 4294,
-  "labelCoveragePercent": 83.06,
+  "withRecentLabels": 4728,
+  "withIngredientsField": 4619,
+  "labelCoveragePercent": 89.39,
   "byVenue": [
     {
       "venue": "Square",
@@ -100,25 +100,38 @@
       "venue": "Enterprise",
       "venueId": "9",
       "total": 45,
-      "withLabels": 3
+      "withLabels": 45
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
       "total": 45,
-      "withLabels": 0
+      "withLabels": 45
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 2254,
-      "withLabels": 2006
+      "withLabels": 2254
     }
   ],
   "lastBatch": {
-    "attempted": 350,
-    "newLabels": 350,
-    "errors": []
+    "attempted": 347,
+    "newLabels": 335,
+    "errors": [
+      "Square / 4832309: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832314: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832315: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832310: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832311: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832316: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832313: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832312: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832319: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832321: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832320: RuntimeError: Empty or unrecognised nutrition label",
+      "Square / 4832317: RuntimeError: Empty or unrecognised nutrition label"
+    ]
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
 }
