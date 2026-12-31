@@ -1,27 +1,12 @@
 # University of Reading: public NetNutrition snapshot
 
-Captured: 2026-12-30T23:45:33.838709+00:00
+Captured: 2026-12-31T14:43:37.256229+00:00
 Status: success
-Venues: 18; dishes: 5426
+Venues: 18; dishes: 5453
 **Not authoritative allergen information.**
 
 | Venue | Date | Meal | Category | Dish | Listed icons |
 | --- | --- | --- | --- | --- | --- |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Arrabbiata Meal (W) | Halal; Vegan; Vegetarian |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Bean Catalan Meal (W) | Halal; Vegan; Vegetarian |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Bean Chilli Meal (W) | Halal; Vegan; Vegetarian |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Bolognese Meal (W) |  |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Chicken Tikka Meal (W) | Halal |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Grilled Chicken Meal (W) | Halal |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Italian Chicken Meal (W) | Halal |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Lamb Catalan Meal (W) | Halal |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Ratatouille Meal (W) | Halal; Vegan; Vegetarian |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Scandi Style Meatballs Meal (W) |  |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Turkey Chilli Meal (W) | Halal |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Vegetable Hot Pot Meal (W) | Halal; Vegan; Vegetarian |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Vegetable Thai Curry Meal (W) | Halal; Vegan; Vegetarian |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Vegetable Tikka Meal (W) | Halal; Vegan; Vegetarian |
-| Park Eat Food | Wednesday, December 30, 2026 | Specials | Mains | Venison Stew Meal (W) |  |
 | Park Eat Food | Thursday, December 31, 2026 | Specials | Mains | Arrabbiata Meal (W) | Halal; Vegan; Vegetarian |
 | Park Eat Food | Thursday, December 31, 2026 | Specials | Mains | Bean Catalan Meal (W) | Halal; Vegan; Vegetarian |
 | Park Eat Food | Thursday, December 31, 2026 | Specials | Mains | Bean Chilli Meal (W) | Halal; Vegan; Vegetarian |
@@ -82,199 +67,6 @@ Venues: 18; dishes: 5426
 | Park Eat Food | Sunday, January 3, 2027 | Specials | Mains | Vegetable Thai Curry Meal (W) | Halal; Vegan; Vegetarian |
 | Park Eat Food | Sunday, January 3, 2027 | Specials | Mains | Vegetable Tikka Meal (W) | Halal; Vegan; Vegetarian |
 | Park Eat Food | Sunday, January 3, 2027 | Specials | Mains | Venison Stew Meal (W) |  |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Baked Beans | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Plant Sausage | Soy; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Pork Sausage | Sulphur Dioxide and Sulphites |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Potato Puffs | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Roasted Chestnut Mushrooms | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Scrambled Eggs | Eggs; Milk; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Slow Roasted Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Streaky Bacon |  |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Cereal | Chocolate Stars Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Cereal | Cornflakes Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Cereal | Fibre Flakes Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Cereal | Hoops Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Cereal | Porridge Mix Just Add Hot water | Milk; Oat (gluten containing grain); Halal; Low Carbon Footprint; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Cereal | Rice Krispies Cereal | Barley (gluten containing grain); Halal; Low Carbon Footprint; Vegan |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Cereal | Weetabix Cereal | Barley (gluten containing grain); Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Pizza | Arla Diced Mozzarella | Milk; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Pizza | BBQ Chicken Pizza Topping | Mustard; Halal |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Pizza | Cirio Pizza Sauce | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Pizza | Grated Vegan Mozzarella Cheese | Oat (gluten containing grain); Halal; Vegan |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Pizza | Pepperoni |  |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Pizza | Pizza : Base : 9" : Baked | Cereals containing gluten; Wheat |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Chia Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Flora Spread | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Linseed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Maple Syrup | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Marmite | Barley (gluten containing grain); Celery; Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Raisins : Seedless | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Sliced Fruit Selection (W) | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Strawberry Jam | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Sultanas | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Sunflower Seeds | Halal; Low Carbon Footprint; Vegan |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Whole Fruits | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Wow Butter | Soy; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Juice | Honey | Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Juice | Orange Juice | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Juice | Oxford Farmhouse Apple Juice | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Milk and Yogurts | Coconut Yoghurt | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Milk and Yogurts | Natural Yoghurt | Milk; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Milk and Yogurts | Semi Skimmed Milk | Milk; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Deli | Cheddar Cheese Grated | Milk; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Deli | Deli Roast Turkey Breast | Halal |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Deli | Flora Spread | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Deli | MSC Tuna Flakes | Fish; Halal |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Deli | Sliced Ham |  |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Bakery | Bap | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Bakery | Croissant With Charentes Butter | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Bakery | Panini | Cereals containing gluten; Wheat |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Bakery | Sliced Granary Bread | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Bakery | Sliced Seeded Bread GA | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Bakery | Thick Sliced White Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Bakery | Tortilla Wrap 10" | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Bakery | Triple Chocolate Pain Au Chocolat | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Bakery | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Balsamic Dressing | Mustard; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Balsamic Vinegar | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Caesar Dressing | Eggs; Milk; Mustard; Halal; Low Carbon Footprint |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Chilli Oil | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Chillies : Crushed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Classic Vinaigrette | Mustard; Sulphur Dioxide and Sulphites; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Crispy Onions | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Extra Virgin Olive Oil | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Gluten Alternative Soy Sauce | Soy; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Honey & Mustard Dressing | Mustard; Halal; Low Carbon Footprint; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Malt Vinegar | Barley (gluten containing grain); Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Pepper : Black : Cracked | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Pepper : White : Ground | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Rubies Mayonnaise | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Sauce : Habanero : Southdevon |  |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Sauce : Sriracha | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Sauce : Sweet Chilli : Southdevon |  |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Sesame Oil | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | sesame seeds | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Tabasco Sauce | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Table Salt | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Tomato : Ketchup (W) | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Condiments | Whole Black Sesame Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Salad | Cucumber Sliced | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Salad | Iceberg Lettuce | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Salad | Sliced Red Onion | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Breakfast | Salad | Sliced Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Soups | Daily Soup | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Pizza | Arla Diced Mozzarella | Milk; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Pizza | BBQ Chicken Pizza Topping | Mustard; Halal |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Pizza | Cirio Pizza Sauce | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Pizza | Grated Vegan Mozzarella Cheese | Oat (gluten containing grain); Halal; Vegan |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Pizza | Pepperoni |  |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Pizza | Pizza : Base : 9" : Baked | Cereals containing gluten; Wheat |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Counter 1 | Baked Beans | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Counter 1 | Jacket Potato | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Counter 1 | Sweetcorn | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Middle Counter | Turkey Chilli Con Carne | Halal |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Middle Counter | Smokey Bean Chilli | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Middle Counter | Nachos | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Middle Counter | Sour Cream | Milk; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Deli | Cheddar Cheese Grated | Milk; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Deli | Deli Roast Turkey Breast | Halal |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Deli | Flora Spread | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Deli | MSC Tuna Flakes | Fish; Halal |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Deli | Sliced Ham |  |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Bakery | Bap | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Bakery | Panini | Cereals containing gluten; Wheat |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Bakery | Sliced Granary Bread | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Bakery | Sliced Seeded Bread GA | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Bakery | Thick Sliced White Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Bakery | Tortilla Wrap 10" | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Balsamic Dressing | Mustard; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Balsamic Vinegar | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Caesar Dressing | Eggs; Milk; Mustard; Halal; Low Carbon Footprint |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Chilli Oil | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Chillies : Crushed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Classic Vinaigrette | Mustard; Sulphur Dioxide and Sulphites; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Crispy Onions | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Extra Virgin Olive Oil | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Gluten Alternative Soy Sauce | Soy; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Honey & Mustard Dressing | Mustard; Halal; Low Carbon Footprint; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Malt Vinegar | Barley (gluten containing grain); Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Pepper : Black : Cracked | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Pepper : White : Ground | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Rubies Mayonnaise | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Sauce : Habanero : Southdevon |  |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Sauce : Sriracha | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Sauce : Sweet Chilli : Southdevon |  |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Sesame Oil | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | sesame seeds | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Tabasco Sauce | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Table Salt | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Tomato : Ketchup (W) | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Condiments | Whole Black Sesame Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Rice Station | Long Grain Rice | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Rice Station | Wild Rice | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Salad | Chia Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Salad | Cucumber Sliced | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Salad | House Croutons | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Salad | Iceberg Lettuce | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Salad | Linseed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Salad | Sliced Red Onion | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Salad | Sliced Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Salad | Sunflower Seeds | Halal; Low Carbon Footprint; Vegan |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Apple & Sultanas Traybake | Cereals containing gluten; Eggs; Wheat; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Fruits of Forest Crumble Traybake | Cereals containing gluten; Eggs; Oat (gluten containing grain); Wheat; Halal; Medium Carbon; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Gooey-Heart Chocolate Cookie VG | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Lemon Drizzle Cake | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Mince Pie | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Mince Pie GA/VG | Almonds; Sulphur Dioxide and Sulphites; Tree Nuts; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Oat & Cranberry Cookie | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Soups | Daily Soup | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Counter 1 | Ricotta, Spinach Tortellini in Tom Sauce | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Counter 1 | Wild Mushroom Ravioli with Kale Pesto | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Vegetable Bar | Carrots | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Vegetable Bar | Sautéed Cabbage with Caraway | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Vegetable Bar | Steamed Bok Choi | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Vegetable Bar | Roast Swede | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Middle Counter | Celeriac Mash | Celery; Milk; Halal; Low Carbon Footprint; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Middle Counter | Roasted Root Vegetable Rosti | Celery; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Middle Counter | Pork Mexballs | Eggs; Milk |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Counter 3 | Chicken Bulgogi Bowl | Sesame seeds; Soy; Sulphur Dioxide and Sulphites; Halal |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Counter 3 | Mushroom Bulgogi Bowl | Sesame seeds; Soy; Sulphur Dioxide and Sulphites; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Balsamic Dressing | Mustard; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Balsamic Vinegar | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Caesar Dressing | Eggs; Milk; Mustard; Halal; Low Carbon Footprint |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Chilli Oil | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Chillies : Crushed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Classic Vinaigrette | Mustard; Sulphur Dioxide and Sulphites; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Crispy Onions | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Extra Virgin Olive Oil | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Gluten Alternative Soy Sauce | Soy; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Honey & Mustard Dressing | Mustard; Halal; Low Carbon Footprint; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Malt Vinegar | Barley (gluten containing grain); Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Pepper : Black : Cracked | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Pepper : White : Ground | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Rubies Mayonnaise | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Sauce : Habanero : Southdevon |  |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Sauce : Sriracha | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Sauce : Sweet Chilli : Southdevon |  |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Sesame Oil | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | sesame seeds | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Tabasco Sauce | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Table Salt | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Tomato : Ketchup (W) | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Condiments | Whole Black Sesame Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Rice Station | Long Grain Rice | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Rice Station | Wild Rice | Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Salad | Chia Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Salad | House Croutons | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Salad | Linseed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Salad | Sunflower Seeds | Halal; Low Carbon Footprint; Vegan |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Sweet Treats | Apple & Sultanas Traybake | Cereals containing gluten; Eggs; Wheat; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Sweet Treats | Fruits of Forest Crumble Traybake | Cereals containing gluten; Eggs; Oat (gluten containing grain); Wheat; Halal; Medium Carbon; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Sweet Treats | Gooey-Heart Chocolate Cookie VG | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Sweet Treats | Lemon Drizzle Cake | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Sweet Treats | Mince Pie | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Sweet Treats | Mince Pie GA/VG | Almonds; Sulphur Dioxide and Sulphites; Tree Nuts; Halal; Vegan; Vegetarian |
-| St Patrick's | Wednesday, December 30, 2026 | Dinner | Sweet Treats | Oat & Cranberry Cookie | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
 | St Patrick's | Thursday, December 31, 2026 | Breakfast | Hot Breakfast | Baked Beans | Halal; Vegan; Vegetarian |
 | St Patrick's | Thursday, December 31, 2026 | Breakfast | Hot Breakfast | Plant Sausage | Soy; Halal; Vegan; Vegetarian |
 | St Patrick's | Thursday, December 31, 2026 | Breakfast | Hot Breakfast | Pork Sausage | Sulphur Dioxide and Sulphites |
@@ -660,24 +452,30 @@ Venues: 18; dishes: 5426
 | St Patrick's | Friday, January 1, 2027 | Dinner | Sweet Treats | Mince Pie | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | St Patrick's | Friday, January 1, 2027 | Dinner | Sweet Treats | Mince Pie GA/VG | Almonds; Sulphur Dioxide and Sulphites; Tree Nuts; Halal; Vegan; Vegetarian |
 | St Patrick's | Friday, January 1, 2027 | Dinner | Sweet Treats | Oat & Cranberry Cookie | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Saturday, January 2, 2027 | Breakfast | Hot Breakfast | Scrambled Eggs | Eggs; Milk; Halal; Vegetarian |
+| St Patrick's | Saturday, January 2, 2027 | Breakfast | Hot Breakfast | Roasted Chestnut Mushrooms | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Hot Breakfast | Slow Roasted Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Hot Breakfast | Streaky Bacon |  |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Hot Breakfast | Waffle Cook to Order | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| St Patrick's | Saturday, January 2, 2027 | Breakfast | Cereal | Rice Krispies Cereal | Barley (gluten containing grain); Halal; Low Carbon Footprint; Vegan |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Cereal | Weetabix Cereal | Barley (gluten containing grain); Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Saturday, January 2, 2027 | Breakfast | Fruit, Spreads and Toppers | Raisins : Seedless | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Saturday, January 2, 2027 | Breakfast | Fruit, Spreads and Toppers | Sliced Fruit Selection (W) | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Fruit, Spreads and Toppers | Strawberry Jam | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Fruit, Spreads and Toppers | Sultanas | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Fruit, Spreads and Toppers | Sunflower Seeds | Halal; Low Carbon Footprint; Vegan |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Fruit, Spreads and Toppers | Whole Fruits | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Fruit, Spreads and Toppers | Wow Butter | Soy; Halal; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Milk and Yogurts | Semi Skimmed Milk | Milk; Halal; Vegetarian |
+| St Patrick's | Saturday, January 2, 2027 | Breakfast | Deli | Sliced Ham |  |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Bakery | Sliced Granary Bread | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Bakery | Sliced Seeded Bread GA | Halal; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Bakery | Thick Sliced White Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Bakery | Tortilla Wrap 10" | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Bakery | Triple Chocolate Pain Au Chocolat | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Bakery | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Saturday, January 2, 2027 | Breakfast | Condiments | Sesame Oil | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Saturday, January 2, 2027 | Breakfast | Condiments | Rubies Mayonnaise | Halal; Vegan; Vegetarian |
+| St Patrick's | Saturday, January 2, 2027 | Breakfast | Condiments | Sauce : Habanero : Southdevon |  |
+| St Patrick's | Saturday, January 2, 2027 | Breakfast | Condiments | Sauce : Sriracha | Halal; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Condiments | sesame seeds | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Condiments | Tabasco Sauce | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Breakfast | Condiments | Table Salt | Halal; Low Carbon Footprint; Vegan; Vegetarian |
@@ -799,89 +597,24 @@ Venues: 18; dishes: 5426
 | St Patrick's | Saturday, January 2, 2027 | Dinner | Sweet Treats | Mince Pie | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Dinner | Sweet Treats | Mince Pie GA/VG | Almonds; Sulphur Dioxide and Sulphites; Tree Nuts; Halal; Vegan; Vegetarian |
 | St Patrick's | Saturday, January 2, 2027 | Dinner | Sweet Treats | Oat & Cranberry Cookie | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Baked Beans | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Crispy Fried Egg | Eggs; Halal; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Pancakes | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Plant Sausage | Soy; Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Pork Sausage | Sulphur Dioxide and Sulphites |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Potato Puffs | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Roasted Chestnut Mushrooms | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Scrambled Eggs | Eggs; Milk; Halal; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Slow Roasted Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Streaky Bacon |  |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Hot Breakfast | Waffle Cook to Order | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Cereal | Chocolate Stars Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Cereal | Cornflakes Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Cereal | Fibre Flakes Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Cereal | Hoops Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Cereal | Porridge Mix Just Add Hot water | Milk; Oat (gluten containing grain); Halal; Low Carbon Footprint; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Cereal | Rice Krispies Cereal | Barley (gluten containing grain); Halal; Low Carbon Footprint; Vegan |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Cereal | Weetabix Cereal | Barley (gluten containing grain); Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Pizza | Arla Diced Mozzarella | Milk; Halal; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Pizza | BBQ Chicken Pizza Topping | Mustard; Halal |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Pizza | Cirio Pizza Sauce | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Pizza | Grated Vegan Mozzarella Cheese | Oat (gluten containing grain); Halal; Vegan |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Pizza | Pepperoni |  |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Pizza | Pizza : Base : 9" : Baked | Cereals containing gluten; Wheat |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Chia Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Flora Spread | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Linseed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Maple Syrup | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Marmite | Barley (gluten containing grain); Celery; Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Raisins : Seedless | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Sliced Fruit Selection (W) | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Strawberry Jam | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Sultanas | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Sunflower Seeds | Halal; Low Carbon Footprint; Vegan |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Whole Fruits | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Fruit, Spreads and Toppers | Wow Butter | Soy; Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Juice | Honey | Halal; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Juice | Orange Juice | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Juice | Oxford Farmhouse Apple Juice | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Milk and Yogurts | Coconut Yoghurt | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Milk and Yogurts | Natural Yoghurt | Milk; Halal; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Milk and Yogurts | Semi Skimmed Milk | Milk; Halal; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Deli | Cheddar Cheese Grated | Milk; Halal; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Deli | Deli Roast Turkey Breast | Halal |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Deli | Flora Spread | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Deli | MSC Tuna Flakes | Fish; Halal |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Deli | Sliced Ham |  |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Bakery | Bap | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Bakery | Croissant With Charentes Butter | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Bakery | Panini | Cereals containing gluten; Wheat |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Bakery | Sliced Granary Bread | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Bakery | Sliced Seeded Bread GA | Halal; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Bakery | Thick Sliced White Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Bakery | Tortilla Wrap 10" | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Bakery | Triple Chocolate Pain Au Chocolat | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Bakery | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Balsamic Dressing | Mustard; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Balsamic Vinegar | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Caesar Dressing | Eggs; Milk; Mustard; Halal; Low Carbon Footprint |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Chilli Oil | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Chillies : Crushed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Classic Vinaigrette | Mustard; Sulphur Dioxide and Sulphites; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Crispy Onions | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Extra Virgin Olive Oil | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Gluten Alternative Soy Sauce | Soy; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Honey & Mustard Dressing | Mustard; Halal; Low Carbon Footprint; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Malt Vinegar | Barley (gluten containing grain); Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Pepper : Black : Cracked | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Pepper : White : Ground | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Rubies Mayonnaise | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Sauce : Habanero : Southdevon |  |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Sauce : Sriracha | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Sauce : Sweet Chilli : Southdevon |  |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Sesame Oil | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | sesame seeds | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Tabasco Sauce | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Table Salt | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Tomato : Ketchup (W) | Halal; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Breakfast | Condiments | Whole Black Sesame Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Salad | Cucumber Sliced | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Salad | Iceberg Lettuce | Halal; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Salad | Sliced Red Onion | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| St Patrick's | Sunday, January 3, 2027 | Breakfast | Salad | Sliced Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Lunch | Pizza | Arla Diced Mozzarella | Milk; Halal; Vegetarian |
 | St Patrick's | Sunday, January 3, 2027 | Lunch | Pizza | BBQ Chicken Pizza Topping | Mustard; Halal |
 | St Patrick's | Sunday, January 3, 2027 | Lunch | Pizza | Cirio Pizza Sauce | Halal; Vegan; Vegetarian |
@@ -1234,6 +967,149 @@ Venues: 18; dishes: 5426
 | St Patrick's | Tuesday, January 5, 2027 | Lunch | Sweet Treats | Mince Pie | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
 | St Patrick's | Tuesday, January 5, 2027 | Lunch | Sweet Treats | Mince Pie GA/VG | Almonds; Sulphur Dioxide and Sulphites; Tree Nuts; Halal; Vegan; Vegetarian |
 | St Patrick's | Tuesday, January 5, 2027 | Lunch | Sweet Treats | Oat & Cranberry Cookie | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Baked Beans | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Plant Sausage | Soy; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Pork Sausage | Sulphur Dioxide and Sulphites |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Potato Puffs | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Roasted Chestnut Mushrooms | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Scrambled Eggs | Eggs; Milk; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Slow Roasted Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Streaky Bacon |  |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Cereal | Chocolate Stars Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Cereal | Cornflakes Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Cereal | Fibre Flakes Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Cereal | Hoops Cereal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Cereal | Porridge Mix Just Add Hot water | Milk; Oat (gluten containing grain); Halal; Low Carbon Footprint; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Cereal | Rice Krispies Cereal | Barley (gluten containing grain); Halal; Low Carbon Footprint; Vegan |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Cereal | Weetabix Cereal | Barley (gluten containing grain); Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Pizza | Arla Diced Mozzarella | Milk; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Pizza | BBQ Chicken Pizza Topping | Mustard; Halal |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Pizza | Cirio Pizza Sauce | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Pizza | Grated Vegan Mozzarella Cheese | Oat (gluten containing grain); Halal; Vegan |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Pizza | Pepperoni |  |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Pizza | Pizza : Base : 9" : Baked | Cereals containing gluten; Wheat |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Chia Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Flora Spread | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Linseed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Maple Syrup | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Marmite | Barley (gluten containing grain); Celery; Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Raisins : Seedless | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Sliced Fruit Selection (W) | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Strawberry Jam | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Sultanas | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Sunflower Seeds | Halal; Low Carbon Footprint; Vegan |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Whole Fruits | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Wow Butter | Soy; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Juice | Honey | Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Juice | Orange Juice | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Juice | Oxford Farmhouse Apple Juice | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Milk and Yogurts | Coconut Yoghurt | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Milk and Yogurts | Natural Yoghurt | Milk; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Milk and Yogurts | Semi Skimmed Milk | Milk; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Deli | Cheddar Cheese Grated | Milk; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Deli | Deli Roast Turkey Breast | Halal |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Deli | Flora Spread | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Deli | MSC Tuna Flakes | Fish; Halal |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Deli | Sliced Ham |  |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Bakery | Bap | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Bakery | Croissant With Charentes Butter | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Bakery | Panini | Cereals containing gluten; Wheat |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Bakery | Sliced Granary Bread | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Bakery | Sliced Seeded Bread GA | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Bakery | Thick Sliced White Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Bakery | Tortilla Wrap 10" | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Bakery | Triple Chocolate Pain Au Chocolat | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Bakery | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Balsamic Dressing | Mustard; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Balsamic Vinegar | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Caesar Dressing | Eggs; Milk; Mustard; Halal; Low Carbon Footprint |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Chilli Oil | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Chillies : Crushed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Classic Vinaigrette | Mustard; Sulphur Dioxide and Sulphites; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Crispy Onions | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Extra Virgin Olive Oil | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Gluten Alternative Soy Sauce | Soy; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Honey & Mustard Dressing | Mustard; Halal; Low Carbon Footprint; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Malt Vinegar | Barley (gluten containing grain); Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Pepper : Black : Cracked | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Pepper : White : Ground | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Rubies Mayonnaise | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Sauce : Habanero : Southdevon |  |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Sauce : Sriracha | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Sauce : Sweet Chilli : Southdevon |  |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Sesame Oil | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | sesame seeds | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Tabasco Sauce | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Table Salt | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Tomato : Ketchup (W) | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Condiments | Whole Black Sesame Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Salad | Cucumber Sliced | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Salad | Iceberg Lettuce | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Salad | Sliced Red Onion | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Breakfast | Salad | Sliced Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Pizza | Arla Diced Mozzarella | Milk; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Pizza | BBQ Chicken Pizza Topping | Mustard; Halal |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Pizza | Cirio Pizza Sauce | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Pizza | Grated Vegan Mozzarella Cheese | Oat (gluten containing grain); Halal; Vegan |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Pizza | Pepperoni |  |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Pizza | Pizza : Base : 9" : Baked | Cereals containing gluten; Wheat |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Counter 1 | Seasoned Chips | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Counter 1 | Battered Pollock Goujon | Cereals containing gluten; Fish; Wheat; Halal |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Counter 1 | Garden Peas | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Counter 1 | Vegan Sausage Bap | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Middle Counter | Maize Penne | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Middle Counter | Chicken Pesto Sauce | Cereals containing gluten; Milk; Pine Nuts; Sulphur Dioxide and Sulphites; Wheat; Halal |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Middle Counter | Ratatouille | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Middle Counter | Broccoli Florets | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Deli | Cheddar Cheese Grated | Milk; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Deli | Deli Roast Turkey Breast | Halal |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Deli | Flora Spread | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Deli | MSC Tuna Flakes | Fish; Halal |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Deli | Sliced Ham |  |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Bakery | Bap | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Bakery | Panini | Cereals containing gluten; Wheat |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Bakery | Sliced Granary Bread | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Bakery | Sliced Seeded Bread GA | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Bakery | Thick Sliced White Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Bakery | Tortilla Wrap 10" | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Balsamic Dressing | Mustard; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Balsamic Vinegar | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Caesar Dressing | Eggs; Milk; Mustard; Halal; Low Carbon Footprint |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Chilli Oil | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Chillies : Crushed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Classic Vinaigrette | Mustard; Sulphur Dioxide and Sulphites; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Crispy Onions | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Extra Virgin Olive Oil | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Gluten Alternative Soy Sauce | Soy; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Honey & Mustard Dressing | Mustard; Halal; Low Carbon Footprint; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Malt Vinegar | Barley (gluten containing grain); Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Pepper : Black : Cracked | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Pepper : White : Ground | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Rubies Mayonnaise | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Sauce : Habanero : Southdevon |  |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Sauce : Sriracha | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Sauce : Sweet Chilli : Southdevon |  |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Sesame Oil | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | sesame seeds | Sesame seeds; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Tabasco Sauce | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Table Salt | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Tomato : Ketchup (W) | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Condiments | Whole Black Sesame Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Salad | Chia Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Salad | Cucumber Sliced | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Salad | House Croutons | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Salad | Iceberg Lettuce | Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Salad | Linseed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Salad | Sliced Red Onion | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Salad | Sliced Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Salad | Sunflower Seeds | Halal; Low Carbon Footprint; Vegan |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Sweet Treats | Apple & Sultanas Traybake | Cereals containing gluten; Eggs; Wheat; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Sweet Treats | Fruits of Forest Crumble Traybake | Cereals containing gluten; Eggs; Oat (gluten containing grain); Wheat; Halal; Medium Carbon; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Sweet Treats | Gooey-Heart Chocolate Cookie VG | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Sweet Treats | Lemon Drizzle Cake | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Sweet Treats | Mince Pie | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Sweet Treats | Mince Pie GA/VG | Almonds; Sulphur Dioxide and Sulphites; Tree Nuts; Halal; Vegan; Vegetarian |
+| St Patrick's | Wednesday, January 6, 2027 | Lunch | Sweet Treats | Oat & Cranberry Cookie | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
 | Dairy Bar | Monday, January 4, 2027 | Breakfast | Hot Breakfast | Bacon & Egg Ciabatta | Cereals containing gluten; Eggs; Wheat |
 | Dairy Bar | Monday, January 4, 2027 | Breakfast | Hot Breakfast | Bacon & Egg Ciabatta GA | Eggs; Soy |
 | Dairy Bar | Monday, January 4, 2027 | Breakfast | Hot Breakfast | Bacon Ciabatta | Cereals containing gluten; Wheat |
@@ -1386,6 +1262,82 @@ Venues: 18; dishes: 5426
 | Dairy Bar | Tuesday, January 5, 2027 | Dinner | Sides | Boston Beans | Mustard; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
 | Dairy Bar | Tuesday, January 5, 2027 | Dinner | Desserts | Ice Cream Selection (VG, V, H) | Soy; Halal; Vegan; Vegetarian |
 | Dairy Bar | Tuesday, January 5, 2027 | Dinner | Desserts | Sticky Toffee Pudding with Toffee Sauce | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Bacon & Egg Ciabatta | Cereals containing gluten; Eggs; Wheat |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Bacon & Egg Ciabatta GA | Eggs; Soy |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Bacon Ciabatta | Cereals containing gluten; Wheat |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Bacon Ciabatta GA | Soy |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Egg Ciabatta | Cereals containing gluten; Eggs; Wheat; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Egg Ciabatta GA | Eggs; Soy; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Bakery | Warrings - Croissants | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Bakery | Warings Pain Au Chocolate | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Bakery | Warrings - Double Knot Doughnut | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Bakery | Warings Belgian Buns | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Sweet Treats | Warrings Jam Doughnut | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Breakfast | Sweet Treats | Cinnamon Ring Doughnut | Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Soups | Soup of the Day served with Bread | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Soups | Soup of the Day served with GA Bread | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Mains | Filthy Beast Loaded Fries | Milk |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Mains | Filthy Beast Loaded Jacket | Milk |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Mains | Jerked Up Loaded Fries | Mustard; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Mains | Jerked Up Loaded Jacket | Mustard; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Mains | Boston Bean & Cheese Loaded Jacket | Milk; Mustard; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Beetroot Falafel & Tzatziki Ciabatta GA | Soy; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Beetroot Falafel & Tzatziki Ciabatta | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Ham Salad Ciabatta GA | Soy |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Ham Salad Ciabatta | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Tuna Melt Ciabatta | Cereals containing gluten; Fish; Milk; Mustard; Wheat; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Tuna Melt Ciabatta GA | Fish; Milk; Mustard; Soy; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Smoked Salmon & Gruyere Toastie GA | Fish; Milk; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Smoked Salmon & Gruyere Toastie | Cereals containing gluten; Fish; Milk; Rye; Wheat; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Chicken, Cheese & Chilli Jam Toastie GA | Milk; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Chicken, Cheese & Chilli Jam Toastie | Cereals containing gluten; Milk; Rye; Wheat; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Turkey, Cranberry & Brie Toastie GA | Milk; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Turkey, Cranberry & Brie Toastie | Cereals containing gluten; Milk; Rye; Wheat; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Feta & Med Veg Topped Focaccia | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sandwiches | Chicken & Sun-dried Tomato Open Focaccia | Cereals containing gluten; Sesame seeds; Wheat; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sides | Shoestring Fries | Halal; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Lunch | Sides | Gem & Ranch Salad | Milk; Mustard; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Nibbles | Buffalo Wing with Blue Cheese Sauce | Celery; Milk; Mustard; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Nibbles | Halloumi Fries & Sweet Chilli Sauce | Milk; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Nibbles | Frickles with Chipotle & Lime Aioli | Milk; Mustard; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Nibbles | Buffalo Fried Blossom & Lime Mayo | Mustard; Halal; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Crispy Cluckin Buffalo Burger | Cereals containing gluten; Milk; Mustard; Sulphur Dioxide and Sulphites; Wheat; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Crispy Cluckin Buffalo Burger GA | Milk; Mustard; Sulphur Dioxide and Sulphites; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Buffalo Bloom Melt Burger | Cereals containing gluten; Milk; Mustard; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Buffalo Bloom Melt Burger GA | Milk; Mustard; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | American Melt Burger | Cereals containing gluten; Milk; Wheat |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | American Melt Burger GA | Milk |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | The Naked Burger | Cereals containing gluten; Wheat |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | The Naked Burger GA |  |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Old Skool Classic | Cereals containing gluten; Mustard; Wheat |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Old Skool Classic GA | Mustard |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Blue Moo-Less Burger | Almonds; Cereals containing gluten; Mustard; Soy; Sulphur Dioxide and Sulphites; Tree Nuts; Wheat; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Blue Moo-Less Burger GA | Almonds; Mustard; Soy; Sulphur Dioxide and Sulphites; Tree Nuts; Halal; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Jerked Up Chicken Burger | Cereals containing gluten; Milk; Mustard; Wheat; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Jerked Up Chicken Burger GA | Milk; Mustard; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Filthy Beast Burger | Cereals containing gluten; Milk; Wheat |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Filthy Beast Burger GA | Milk |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | BBQ Pork Ribs & Chipotle Slaw | Mustard |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Buffalo Wings & Chipotle Slaw | Milk; Mustard; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Mains | Buffalo Blossom & Chipotle Slaw | Mustard; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Additions | Add a Pattie |  |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Additions | Streaky Bacon |  |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Additions | Buffalo Sauce | Mustard; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Additions | Lime Mayonnaise | Mustard; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Additions | Ranch Dressing | Milk; Mustard; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Additions | Chipotle Mayonnaise | Mustard; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Sides | Filthy Beast Loaded Fries | Milk |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Sides | Fancy Pants Loaded Fries | Milk; Mustard; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Sides | Jerked Up Loaded Fries | Mustard; Halal |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Sides | Cheesy Does It Loaded Fries | Milk; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Sides | Shoestring Fries | Halal; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Sides | Charred Corn on The Cob | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Sides | Gem & Ranch Salad | Milk; Mustard; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Sides | Smoked Mac & Cheese | Cereals containing gluten; Milk; Wheat; Halal; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Sides | Jacket Potato | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Sides | Boston Beans | Mustard; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Desserts | Ice Cream Selection (VG, V, H) | Soy; Halal; Vegan; Vegetarian |
+| Dairy Bar | Wednesday, January 6, 2027 | Dinner | Desserts | Sticky Toffee Pudding with Toffee Sauce | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
 | Park House | Monday, January 4, 2027 | Bar Menu | Nibbles | Celeriac & Apple Soup Meal | Celery; Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | Park House | Monday, January 4, 2027 | Bar Menu | Nibbles | Celeriac & Apple Soup Meal GA | Celery; Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | Park House | Monday, January 4, 2027 | Bar Menu | Nibbles | Creamy Vegetable Soup Meal | Cereals containing gluten; Milk; Wheat; Halal; Low Carbon Footprint; Vegetarian |
@@ -1478,41 +1430,52 @@ Venues: 18; dishes: 5426
 | Park House | Tuesday, January 5, 2027 | Bar Menu | Sides | Mash | Halal; Vegan; Vegetarian |
 | Park House | Tuesday, January 5, 2027 | Bar Menu | Desserts | Apricot Rhubarb Sponge Pudding & Custard | Almonds; Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Tree Nuts; Wheat; Halal; Vegetarian |
 | Park House | Tuesday, January 5, 2027 | Bar Menu | Desserts | Pear & Apple Crumble with Custard | Almonds; Sulphur Dioxide and Sulphites; Tree Nuts; Walnuts; Halal; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Starters | Soup of the Day served with GA Bread | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Starters | Soup of the Day served with Bread | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Starters | Crispy Fried Calamari & Aioli | Molluscs; Mustard; Shellfish; Halal |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Starters | Ham Hock & Gruyere Croquettes with Picca | Cereals containing gluten; Eggs; Milk; Mustard; Sulphur Dioxide and Sulphites; Wheat |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Starters | Spicy Chicken Wings with Cucumber Salad | Sesame seeds; Soy; Sulphur Dioxide and Sulphites; Halal |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | Margherita Pizza GA | Milk; Halal; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | 9" Margarita Pizza | Cereals containing gluten; Milk; Wheat; Halal; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | 9"Margarita Pizza VG | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | Sliced Black Olives | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | Rocket | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | Sun Dried Tomatoes | Halal; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | Sliced Red Onion | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | Sliced Red & Green Peppers Pizza |  |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | Sliced Mushrooms |  |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | Pepperoni |  |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Pizza | Sliced Ham |  |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Mains | Ribeye Steak, Tomato ,Chips & Rocket | Milk; Sulphur Dioxide and Sulphites |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Mains | House Smoked Half Roast Chicken, Chips & Chimi Churri Corn on the Cob | Sulphur Dioxide and Sulphites; Halal |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Mains | Creamy Fish Pie & Seasonal Vegetables | Celery; Crustaceans; Fish; Milk; Mustard; Shellfish; Sulphur Dioxide and Sulphites; Halal |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Mains | Chicken Tikka Masala, Rice & Poppadum | Milk; Sulphur Dioxide and Sulphites; Halal |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Mains | Hunan Braised Tofu, Rice & Bok Choy | Soy; Halal; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Mains | Korean Blossom Burger with Chips | Cereals containing gluten; Mustard; Sesame seeds; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Mains | Korean Blossom Burger with Chips GA | Mustard; Sesame seeds; Soy; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Mains | Barkham Blue & Bacon Burger with Chips | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Mains | Blue & Bacon Burger Served with Chips GA | Milk |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Salad | Freekeh Tabbouleh | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Salad | Seared Salmon | Fish; Halal |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Salad | Grilled Chicken Breast | Halal |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Salad | Herb Marinated Halloumi | Milk; Halal; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Sides | Fresh Garden Salad | Mustard; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Sides | Sweet Potato Fries | Halal; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Sides | Seasoned Chips | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Desserts | Sticky Toffee Pudding & Ice Cream | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Desserts | British Cheese Board | Barley (gluten containing grain); Celery; Cereals containing gluten; Milk; Sesame seeds; Wheat; Halal; Vegetarian |
-| Greenlands Bar | Wednesday, December 30, 2026 | Bar Menu | Desserts | Ice Cream Selection (VG, V, H) | Soy; Halal; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Celeriac & Apple Soup Meal | Celery; Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Celeriac & Apple Soup Meal GA | Celery; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Creamy Vegetable Soup Meal | Cereals containing gluten; Milk; Wheat; Halal; Low Carbon Footprint; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Creamy Vegetable Soup Meal GA | Milk; Halal; Low Carbon Footprint; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Leek & Potato Soup Meal | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Leek & Potato Soup Meal GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Roast Carrot Soup Meal | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Roast Carrot Soup Meal GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Watercress Soup Meal | Cereals containing gluten; Milk; Wheat; Halal; Low Carbon Footprint; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Watercress Soup Meal GA | Milk; Halal; Low Carbon Footprint; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Black Pudding & Apple Fritters | Barley (gluten containing grain); Cereals containing gluten; Wheat |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Barkham Blue Rarebit on Focaccia | Cereals containing gluten; Eggs; Milk; Mustard; Soy; Sulphur Dioxide and Sulphites; Wheat; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Pork Crackling served with Apple Sauce |  |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Nibbles | Homemade Chicken Sausage Roll & Chutney | Cereals containing gluten; Eggs; Soy; Wheat; Halal |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Crispy Battered Catch of Day Meal | Fish; Halal |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Crispy Battered Umami Tofu Meal | Soy; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Tofu & Brixton Blue Burger Meal | Almonds; Cereals containing gluten; Soy; Tree Nuts; Wheat; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Tofu & Brixton Blue Burger Meal GA | Almonds; Soy; Tree Nuts; Halal; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | 100% Beef & Cheese Burger Meal | Cereals containing gluten; Milk; Soy; Wheat |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | 100% Beef & Cheese Burger Meal GA | Milk |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Beet & Red Wine Pie Meal | Barley (gluten containing grain); Celery; Cereals containing gluten; Eggs; Milk; Oat (gluten containing grain); Rye; Sulphur Dioxide and Sulphites; Wheat; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Chicken & Leek Pie with Seasonal Vegetables | Cereals containing gluten; Eggs; Milk; Wheat; Halal |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Steak & Highmoor Pie Meal | Barley (gluten containing grain); Celery; Cereals containing gluten; Eggs; Fish; Milk; Sulphur Dioxide and Sulphites; Wheat |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Sausage, Leek Mash & Seasonal Vege | Barley (gluten containing grain); Celery; Cereals containing gluten; Oat (gluten containing grain); Rye; Sulphur Dioxide and Sulphites; Wheat |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Celeriac Steak, Mash & Seasonal Vege | Barley (gluten containing grain); Celery; Cereals containing gluten; Mustard; Oat (gluten containing grain); Rye; Soy; Sulphur Dioxide and Sulphites; Wheat; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Ribeye Steak, Watercress Puree, Chips | Milk |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Chicken & Barley Broth Meal | Barley (gluten containing grain); Cereals containing gluten; Wheat; Halal |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Mains | Black Garlic Pasta Spirals with Kale | Barley (gluten containing grain); Cereals containing gluten; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Kids | Chicken Burger with Fries & Peas Childs | Cereals containing gluten; Soy; Wheat; Halal |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Kids | Cheese Burger, Fries & Peas Child | Cereals containing gluten; Milk; Soy; Wheat |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Kids | Childs Pesto Pasta | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Kids | Sausage, Mash & Seasonal Vege Child | Sulphur Dioxide and Sulphites |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Kids | Child Ice Cream scoop | Soy; Halal; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Kids | Childs Crispy Battered Fish Chips & Peas | Barley (gluten containing grain); Cereals containing gluten; Fish; Mustard; Oat (gluten containing grain); Wheat |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Kids | Nofish, Fries & Peas Childs | Soy; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Sandwiches | Beetroot & Blue Cheese Topped Pitta GA | Almonds; Tree Nuts; Halal; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Sandwiches | Chicken & Watercress Topped Focaccia | Cereals containing gluten; Milk; Wheat; Halal |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Sandwiches | Beetroot & Blue Cheese Topped Focaccia | Almonds; Cereals containing gluten; Tree Nuts; Wheat; Halal; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Sandwiches | Chicken & Cheese Pitta GA | Milk; Halal |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Sandwiches | Fish Finger Topped Focaccia | Cereals containing gluten; Fish; Wheat; Halal |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Sandwiches | Crispy Batter Fish Goujons Flatbread GA | Fish; Halal |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Sides | Fries | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Sides | Seasonal Vegetables | Halal; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Sides | Mash | Halal; Vegan; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Desserts | Apricot Rhubarb Sponge Pudding & Custard | Almonds; Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Tree Nuts; Wheat; Halal; Vegetarian |
+| Park House | Wednesday, January 6, 2027 | Bar Menu | Desserts | Pear & Apple Crumble with Custard | Almonds; Sulphur Dioxide and Sulphites; Tree Nuts; Walnuts; Halal; Vegan; Vegetarian |
 | Greenlands Bar | Thursday, December 31, 2026 | Bar Menu | Starters | Soup of the Day served with GA Bread | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | Greenlands Bar | Thursday, December 31, 2026 | Bar Menu | Starters | Soup of the Day served with Bread | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | Greenlands Bar | Thursday, December 31, 2026 | Bar Menu | Starters | Crispy Fried Calamari & Aioli | Molluscs; Mustard; Shellfish; Halal |
@@ -1723,134 +1686,41 @@ Venues: 18; dishes: 5426
 | Greenlands Bar | Tuesday, January 5, 2027 | Bar Menu | Desserts | Sticky Toffee Pudding & Ice Cream | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
 | Greenlands Bar | Tuesday, January 5, 2027 | Bar Menu | Desserts | British Cheese Board | Barley (gluten containing grain); Celery; Cereals containing gluten; Milk; Sesame seeds; Wheat; Halal; Vegetarian |
 | Greenlands Bar | Tuesday, January 5, 2027 | Bar Menu | Desserts | Ice Cream Selection (VG, V, H) | Soy; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Baked Beans | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Boiled Egg | Eggs; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Crispy Fried Egg | Eggs; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Grilled Back Bacon |  |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Hash Brown | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Plant Sausage | Soy; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Poached Eggs | Barley (gluten containing grain); Eggs; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Pork Sausage | Sulphur Dioxide and Sulphites |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Roasted Chestnut Mushrooms | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Scrambled Eggs | Eggs; Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Hot Breakfast | Slow Roasted Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Chia Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Dried Banana Chips | Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Dried Cranberries | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Flax Seeds | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Flora Sunflower Spread | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Homemade Blackberry Jam | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Honey | Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Linseed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Maple Syrup | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Pumpkin Seeds (rec) | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Seedless Raisins | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Spiced Apple & Blackberry Jam | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Strawberry Jam | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Sultanas | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit, Spreads and Toppers | Sunflower Seeds | Halal; Low Carbon Footprint; Vegan |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit | Fruit Platter | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit | Mixed Fruit Salad Pot | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Fruit | Whole Fruits | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Juice | Cranberry Juice | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Juice | Orange Juice | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Juice | Oxford Farmhouse Apple Juice | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Milk and Yogurts | Almond Milk | Almonds; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Milk and Yogurts | Alpro Yoghurt | Soy; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Milk and Yogurts | Coconut Milk | Soy; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Milk and Yogurts | Coconut Yoghurt | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Milk and Yogurts | Natural Yoghurt | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Milk and Yogurts | Semi Skimmed Milk | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Bakery | Croissant | Almonds; Brazil Nuts; Cashew; Cereals containing gluten; Eggs; Hazelnut and Hazelnut Products; Macadamia nut; Milk; Pecan nut; Pistachio; Sesame seeds; Soy; Tree Nuts; Walnuts; Wheat; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Bakery | Pain Au Chocolate | Almonds; Brazil Nuts; Cashew; Cereals containing gluten; Eggs; Hazelnut and Hazelnut Products; Macadamia nut; Milk; Pecan nut; Pistachio; Sesame seeds; Soy; Tree Nuts; Walnuts; Wheat; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Breads | Bread Pain de Campagne | Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Breads | Bread Sherston Loaf | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Breads | Fig Loaf | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Breads | Harvester Toast | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Breads | Malted Six Seeded Loaf | Barley (gluten containing grain); Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Breads | Organic Light Rye Sourdough Loaf | Cereals containing gluten; Rye; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Breads | Sliced White Bread GF | Eggs; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Breads | Spelt Seeded Organic Loaf | Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Breads | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Breads | White Toast | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cereals | House Chocolate Muesli | Cereals containing gluten; Oat (gluten containing grain); Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cereals | House Muesli | Almonds; Cereals containing gluten; Oat (gluten containing grain); Sulphur Dioxide and Sulphites; Tree Nuts; Walnuts; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cereals | Maple & Banana Granola (GA) | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cereals | Strawberry Granola | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cereals | Weetabix Cereal | Barley (gluten containing grain); Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cereals | ZzzzzzzzzRice Krispies Cereal | Barley (gluten containing grain); Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cold Breakfast | Emmental Cheese | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cold Breakfast | Prosciutto |  |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cold Breakfast | Sliced Ham |  |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cold Breakfast | Sliced Smoked Ham |  |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Breakfast | Cold Breakfast | Smoked Salmon | Fish; Halal |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Bath Blue | Milk; Halal |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Brixton Blue | Almonds; Tree Nuts; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Celery | Celery; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Cheese : Wyfe of Bath | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Cheese Biscuits Selection | Barley (gluten containing grain); Cereals containing gluten; Milk; Sesame seeds; Wheat; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Cotswold Organic Brie | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Gruyere Cheese | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Holy Smoked Cheese | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Manchego Cheese | Eggs; Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Mixed Grapes | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Nettlebed Creamery Bix (rec) | Milk |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Nettlebed Witheridge in Hay | Milk |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Old Winchester Cheese | Eggs; Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Oxford Blue Cheese | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Red Onion Chutney | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Spiced Apple & Honey Chutney | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Cheese Board | Village Maid Barkham Blue | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Soups | Daily Soup | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Mains | Parmigiana Di Melanzane | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Mains | Seared Rump Steak |  |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Mains | Homemade Chips | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Mains | Red Wine Jus | Sulphur Dioxide and Sulphites |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Mains | Mushroom Stroganoff & Orzo | Cereals containing gluten; Mustard; Sesame seeds; Sulphur Dioxide and Sulphites; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Mains | Mange Tout, Watercress, Broccoli Medley | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Mains | Honey Roasted Shallots | Halal; Low Carbon Footprint; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Mains | House-made Smoked Haddock Fish Cake | Fish; Milk; Mustard; Halal |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Bakery | Bread Pain de Campagne | Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Bakery | Flora Sunflower Spread | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Bakery | Malted Six Seeded Loaf | Barley (gluten containing grain); Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Bakery | Sliced Seeded Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Bakery | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Desserts | Apple & Berry Crumble with Custard | Almonds; Eggs; Milk; Sulphur Dioxide and Sulphites; Tree Nuts; Walnuts; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Desserts | Raspberry Cranachan | Cereals containing gluten; Milk; Oat (gluten containing grain); Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Desserts | Natural Yoghurt | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Desserts | Chocolate Cheese Cake Pot | Cereals containing gluten; Milk; Soy; Wheat |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Lunch | Desserts | Alpro Yoghurt | Soy; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Bath Blue | Milk; Halal |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Brixton Blue | Almonds; Tree Nuts; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Celery | Celery; Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Cheese : Wyfe of Bath | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Cheese Biscuits Selection | Barley (gluten containing grain); Cereals containing gluten; Milk; Sesame seeds; Wheat; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Cotswold Organic Brie | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Gruyere Cheese | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Holy Smoked Cheese | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Manchego Cheese | Eggs; Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Mixed Grapes | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Nettlebed Creamery Bix (rec) | Milk |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Nettlebed Witheridge in Hay | Milk |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Old Winchester Cheese | Eggs; Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Oxford Blue Cheese | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Red Onion Chutney | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Spiced Apple & Honey Chutney | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Cheese Board | Village Maid Barkham Blue | Milk; Halal; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Plated Starters | French Onion Soup with Cheese Croute | Barley (gluten containing grain); Cereals containing gluten; Milk; Rye; Sulphur Dioxide and Sulphites; Wheat |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Soups | Daily Soup | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Mains | Pont Neuf Potatoes | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Mains | Spinach & Chick Pea Dhal | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Mains | Tandoori Cod Loin | Fish; Halal |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Mains | Seasonal Vegetables | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Mains | Med. Vegetable Tart & Romesco | Almonds; Cereals containing gluten; Sulphur Dioxide and Sulphites; Tree Nuts; Wheat; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Mains | Lamp Chop, Vine Tomato & Puy Lentil | Sulphur Dioxide and Sulphites |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Bakery | Bread Pain de Campagne | Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Bakery | Flora Sunflower Spread | Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Bakery | Malted Six Seeded Loaf | Barley (gluten containing grain); Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat; Halal; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Bakery | Sliced Seeded Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Bakery | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Greenlands Heyworth | Wednesday, December 30, 2026 | Dinner | Desserts | Vanilla Crème Brûlée Shortbread Biscuit | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Starters | Soup of the Day served with GA Bread | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Starters | Soup of the Day served with Bread | Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Starters | Crispy Fried Calamari & Aioli | Molluscs; Mustard; Shellfish; Halal |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Starters | Ham Hock & Gruyere Croquettes with Picca | Cereals containing gluten; Eggs; Milk; Mustard; Sulphur Dioxide and Sulphites; Wheat |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Starters | Spicy Chicken Wings with Cucumber Salad | Sesame seeds; Soy; Sulphur Dioxide and Sulphites; Halal |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | Margherita Pizza GA | Milk; Halal; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | 9" Margarita Pizza | Cereals containing gluten; Milk; Wheat; Halal; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | 9"Margarita Pizza VG | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | Sliced Black Olives | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | Rocket | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | Sun Dried Tomatoes | Halal; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | Sliced Red Onion | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | Sliced Red & Green Peppers Pizza |  |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | Sliced Mushrooms |  |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | Pepperoni |  |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Pizza | Sliced Ham |  |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Mains | Ribeye Steak, Tomato ,Chips & Rocket | Milk; Sulphur Dioxide and Sulphites |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Mains | House Smoked Half Roast Chicken, Chips & Chimi Churri Corn on the Cob | Sulphur Dioxide and Sulphites; Halal |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Mains | Creamy Fish Pie & Seasonal Vegetables | Celery; Crustaceans; Fish; Milk; Mustard; Shellfish; Sulphur Dioxide and Sulphites; Halal |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Mains | Chicken Tikka Masala, Rice & Poppadum | Milk; Sulphur Dioxide and Sulphites; Halal |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Mains | Hunan Braised Tofu, Rice & Bok Choy | Soy; Halal; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Mains | Korean Blossom Burger with Chips | Cereals containing gluten; Mustard; Sesame seeds; Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Mains | Korean Blossom Burger with Chips GA | Mustard; Sesame seeds; Soy; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Mains | Barkham Blue & Bacon Burger with Chips | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Mains | Blue & Bacon Burger Served with Chips GA | Milk |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Salad | Freekeh Tabbouleh | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Salad | Seared Salmon | Fish; Halal |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Salad | Grilled Chicken Breast | Halal |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Salad | Herb Marinated Halloumi | Milk; Halal; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Sides | Fresh Garden Salad | Mustard; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Sides | Sweet Potato Fries | Halal; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Sides | Seasoned Chips | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Desserts | Sticky Toffee Pudding & Ice Cream | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Desserts | British Cheese Board | Barley (gluten containing grain); Celery; Cereals containing gluten; Milk; Sesame seeds; Wheat; Halal; Vegetarian |
+| Greenlands Bar | Wednesday, January 6, 2027 | Bar Menu | Desserts | Ice Cream Selection (VG, V, H) | Soy; Halal; Vegan; Vegetarian |
 | Greenlands Heyworth | Thursday, December 31, 2026 | Breakfast | Hot Breakfast | Baked Beans | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | Greenlands Heyworth | Thursday, December 31, 2026 | Breakfast | Hot Breakfast | Boiled Egg | Eggs; Halal; Vegetarian |
 | Greenlands Heyworth | Thursday, December 31, 2026 | Breakfast | Hot Breakfast | Crispy Fried Egg | Eggs; Halal; Vegetarian |
@@ -2619,6 +2489,133 @@ Venues: 18; dishes: 5426
 | Greenlands Heyworth | Tuesday, January 5, 2027 | Dinner | Bakery | Sliced Seeded Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | Greenlands Heyworth | Tuesday, January 5, 2027 | Dinner | Bakery | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
 | Greenlands Heyworth | Tuesday, January 5, 2027 | Dinner | Desserts | Apricot Rhubarb Sponge Pudding & Custard | Almonds; Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Tree Nuts; Wheat; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Baked Beans | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Boiled Egg | Eggs; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Crispy Fried Egg | Eggs; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Grilled Back Bacon |  |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Hash Brown | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Plant Sausage | Soy; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Poached Eggs | Barley (gluten containing grain); Eggs; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Pork Sausage | Sulphur Dioxide and Sulphites |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Roasted Chestnut Mushrooms | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Scrambled Eggs | Eggs; Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Hot Breakfast | Slow Roasted Tomatoes | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Chia Seeds | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Dried Banana Chips | Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Dried Cranberries | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Flax Seeds | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Flora Sunflower Spread | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Homemade Blackberry Jam | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Honey | Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Linseed | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Maple Syrup | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Pumpkin Seeds (rec) | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Seedless Raisins | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Spiced Apple & Blackberry Jam | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Strawberry Jam | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Sultanas | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit, Spreads and Toppers | Sunflower Seeds | Halal; Low Carbon Footprint; Vegan |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit | Fruit Platter | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit | Mixed Fruit Salad Pot | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Fruit | Whole Fruits | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Juice | Cranberry Juice | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Juice | Orange Juice | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Juice | Oxford Farmhouse Apple Juice | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Milk and Yogurts | Almond Milk | Almonds; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Milk and Yogurts | Alpro Yoghurt | Soy; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Milk and Yogurts | Coconut Milk | Soy; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Milk and Yogurts | Coconut Yoghurt | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Milk and Yogurts | Natural Yoghurt | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Milk and Yogurts | Semi Skimmed Milk | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Bakery | Croissant | Almonds; Brazil Nuts; Cashew; Cereals containing gluten; Eggs; Hazelnut and Hazelnut Products; Macadamia nut; Milk; Pecan nut; Pistachio; Sesame seeds; Soy; Tree Nuts; Walnuts; Wheat; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Bakery | Pain Au Chocolate | Almonds; Brazil Nuts; Cashew; Cereals containing gluten; Eggs; Hazelnut and Hazelnut Products; Macadamia nut; Milk; Pecan nut; Pistachio; Sesame seeds; Soy; Tree Nuts; Walnuts; Wheat; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Breads | Bread Pain de Campagne | Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Breads | Bread Sherston Loaf | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Breads | Fig Loaf | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Breads | Harvester Toast | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Breads | Malted Six Seeded Loaf | Barley (gluten containing grain); Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Breads | Organic Light Rye Sourdough Loaf | Cereals containing gluten; Rye; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Breads | Sliced White Bread GF | Eggs; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Breads | Spelt Seeded Organic Loaf | Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Breads | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Breads | White Toast | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cereals | House Chocolate Muesli | Cereals containing gluten; Oat (gluten containing grain); Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cereals | House Muesli | Almonds; Cereals containing gluten; Oat (gluten containing grain); Sulphur Dioxide and Sulphites; Tree Nuts; Walnuts; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cereals | Maple & Banana Granola (GA) | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cereals | Strawberry Granola | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cereals | Weetabix Cereal | Barley (gluten containing grain); Cereals containing gluten; Wheat; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cereals | ZzzzzzzzzRice Krispies Cereal | Barley (gluten containing grain); Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cold Breakfast | Emmental Cheese | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cold Breakfast | Prosciutto |  |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cold Breakfast | Sliced Ham |  |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cold Breakfast | Sliced Smoked Ham |  |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Breakfast | Cold Breakfast | Smoked Salmon | Fish; Halal |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Bath Blue | Milk; Halal |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Brixton Blue | Almonds; Tree Nuts; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Celery | Celery; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Cheese : Wyfe of Bath | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Cheese Biscuits Selection | Barley (gluten containing grain); Cereals containing gluten; Milk; Sesame seeds; Wheat; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Cotswold Organic Brie | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Gruyere Cheese | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Holy Smoked Cheese | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Manchego Cheese | Eggs; Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Mixed Grapes | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Nettlebed Creamery Bix (rec) | Milk |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Nettlebed Witheridge in Hay | Milk |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Old Winchester Cheese | Eggs; Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Oxford Blue Cheese | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Red Onion Chutney | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Spiced Apple & Honey Chutney | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Cheese Board | Village Maid Barkham Blue | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Soups | Daily Soup | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Mains | Grilled Sardines with Lemon Salsa | Fish; Sulphur Dioxide and Sulphites; Halal |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Mains | Jeera Pilaf | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Mains | Murgh Makhani- Butter Chicken Curry | Milk; Halal |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Mains | Butternut Squash & Lentil Dhal | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Mains | Black Mustard Seed & Fennel Bhaji | Mustard |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Mains | Saag Aloo : Spinach & Potato | Mustard; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Mains | Steamed Spinach & Mange Tout | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Bakery | Bread Pain de Campagne | Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Bakery | Flora Sunflower Spread | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Bakery | Malted Six Seeded Loaf | Barley (gluten containing grain); Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Bakery | Sliced Seeded Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Bakery | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Desserts | Maple Creme Brûlée | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Desserts | Rhubarb & Apple Crumble | Cereals containing gluten; Milk; Oat (gluten containing grain); Wheat; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Desserts | Crème Anglaise | Eggs; Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Desserts | Chocolate Cheesecake & Orange Marmalade | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Desserts | Natural Yoghurt | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Lunch | Desserts | Alpro Yoghurt | Soy; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Bath Blue | Milk; Halal |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Brixton Blue | Almonds; Tree Nuts; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Celery | Celery; Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Cheese : Wyfe of Bath | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Cheese Biscuits Selection | Barley (gluten containing grain); Cereals containing gluten; Milk; Sesame seeds; Wheat; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Cotswold Organic Brie | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Gruyere Cheese | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Holy Smoked Cheese | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Manchego Cheese | Eggs; Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Mixed Grapes | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Nettlebed Creamery Bix (rec) | Milk |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Nettlebed Witheridge in Hay | Milk |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Old Winchester Cheese | Eggs; Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Oxford Blue Cheese | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Red Onion Chutney | Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Spiced Apple & Honey Chutney | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Cheese Board | Village Maid Barkham Blue | Milk; Halal; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Plated Starters | Mussels in Chermoula Sauce & Walnut | Cereals containing gluten; Crustaceans; Milk; Molluscs; Shellfish; Sulphur Dioxide and Sulphites; Tree Nuts; Walnuts; Wheat |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Soups | Daily Soup | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Mains | Leek Mash | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Mains | Fillet of Grey Mullet with Grilled Leeks, Cucumber, Confit Tomatoes & Citrus Sauce Vierge | Halal |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Mains | Imam biyaldi- Turkish stuffed aubergine | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Mains | Roasted Heritage Carrots | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Mains | Peas & Sweetcorn | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Bakery | Bread Pain de Campagne | Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Bakery | Flora Sunflower Spread | Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Bakery | Malted Six Seeded Loaf | Barley (gluten containing grain); Cereals containing gluten; Oat (gluten containing grain); Rye; Wheat; Halal; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Bakery | Sliced Seeded Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Bakery | White Sliced Bread GA | Halal; Low Carbon Footprint; Vegan; Vegetarian |
+| Greenlands Heyworth | Wednesday, January 6, 2027 | Dinner | Desserts | Lavender & White Chocolate Posset | Milk; Soy; Halal; Vegetarian |
 | Greenlands Hospitality and Events |  | Current | Autumn/Winter Afternoon Tea | Roasted Ham & Plum Chutney Sandwich | Barley (gluten containing grain); Cereals containing gluten; Mustard; Rye; Sulphur Dioxide and Sulphites; Wheat |
 | Greenlands Hospitality and Events |  | Current | Autumn/Winter Afternoon Tea | Honey Ham & Plum Chutney Sandwich | Cereals containing gluten; Mustard; Sulphur Dioxide and Sulphites; Wheat |
 | Greenlands Hospitality and Events |  | Current | Autumn/Winter Afternoon Tea | Roasted Ham & Plum Chutney Sandwich | Mustard; Sulphur Dioxide and Sulphites |
@@ -3167,6 +3164,98 @@ Venues: 18; dishes: 5426
 | Dol.che Vita | Tuesday, January 5, 2027 | Cafe Menu | Sweet Treats | Fudge Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
 | Dol.che Vita | Tuesday, January 5, 2027 | Cafe Menu | Sweet Treats | Chocolate Teaser Tiffin | Barley (gluten containing grain); Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Dol.che Vita | Tuesday, January 5, 2027 | Cafe Menu | Sweet Treats | Bis'toff & White Chocolate Tiffi | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Chocolate Fudge Cake GF | Eggs; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Espresso Choc cake GF | Eggs; Milk; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Raspberry & White choc Tray bake | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Citrus Traycake | Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Raspberry Bakewell | Almonds; Cereals containing gluten; Eggs; Tree Nuts; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Millionaire's Shortbread (GF)-Cafe | Milk; Soy; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Coffee & Walnut Cake | Cereals containing gluten; Eggs; Milk; Tree Nuts; Walnuts; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Double Chocolate Chunk Cookie (VG) | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Chocolate Chunk Cookie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Oat Raisin Lemon Cookie | Cereals containing gluten; Eggs; Milk; Oat (gluten containing grain); Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | White Choc Chunk Cookie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | LaBo Crumble Tulip Muffin : Blueberry | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Mixed Berry Muffin Vegan | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Triple Chocolate Muffin | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Muffin : Lotus Biscoff | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Croissant With Charentes Butter | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Raspberry Filled Croissant VG | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Triple Chocolate Pain Au Chocolat | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Delifrance Cinnamon Bun RTB | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Bridor Pain au Chocolat | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | LaBo Croissant : Fully Baked | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Lotus Biscoff Croissant | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Pistachio Filled Croissant | Cereals containing gluten; Eggs; Milk; Pistachio; Tree Nuts; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Swedish Knot Cardamom | Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Maple and Pecan Plait | Cereals containing gluten; Eggs; Milk; Pecan nut; Tree Nuts; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Vanilla & hazelnut crown VG | Barley (gluten containing grain); Cereals containing gluten; Hazelnut and Hazelnut Products; Rye; Tree Nuts; Wheat; Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Cherry Crown VG | Almonds; Barley (gluten containing grain); Cereals containing gluten; Rye; Tree Nuts; Wheat; Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Americano : 12oz : Bridge Blossom | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Americano : 8oz : Bridge Blossom | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Cappuccino : 12oz : Bridge Blossom | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Cappuccino : 8oz : Bridge Blossom | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Single espresso | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Latte : 12oz : Bridge Blossom | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Latte : 8oz :Bridge Blossom | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Macchiato : Double : Bridge bloss | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Macchiato :Single : Bridge Blossom | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Mocha : 12oz : Bridge Blossom | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Mocha | Milk; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Flat White : 8oz : Bridge Blossom | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Large Hot Chocolate | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Chai Latte | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Matcha | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | VG Vanilla Protein Latte | Oat (gluten containing grain) |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Pumpkin Spiced Matcha | Milk; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Caramel Chocolate chip Cold Coffee | Milk; Soy; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Pash N Shoot Smoothie | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Smoothie Wild Wild Zest | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | smoothie Detox zing | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Smoothie Coco Loco | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Avo Go Go Smoothie | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Iced Coffee Float | Hazelnut and Hazelnut Products; Milk; Soy; Tree Nuts; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Mocha Shake | Milk; Soy; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Biscoff protein shake | Cereals containing gluten; Milk; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Chocolate protein shake | Cereals containing gluten; Milk; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Mocha protein shake | Milk; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Protein shake : vanilla | Milk; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Smoothies & Shakes | Vanilla & coconut protein shake | Oat (gluten containing grain); Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Cheddar & Red Onion GF Sandhwhich | Eggs; Milk; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Cheddar Ploughmans Sandwich | Barley (gluten containing grain); Cereals containing gluten; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Roast Chicken Salad Sandwich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Wheat |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Chicken caesar Gluten free Sandwhich |  |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Chicken Caesar Wrap | Barley (gluten containing grain); Cereals containing gluten; Eggs; Milk; Mustard; Wheat |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Tuna Mayo Sandwich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Fish; Wheat; Halal |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Classic Ham Sandwich | Barley (gluten containing grain); Cereals containing gluten; Wheat |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | BLT Sandwich |  |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | British Ham & Cheese Sandwich | Cereals containing gluten; Eggs; Milk; Wheat |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Cheddar & Red Onion Sandwhich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Prawn Mayo Sandwich | Barley (gluten containing grain); Cereals containing gluten; Crustaceans; Eggs; Oat (gluten containing grain); Shellfish; Wheat; Halal |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Mexican Bean & Avocado Sandwich | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Vegan Falafel & Red Pepper Wrap | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Hoisin Duck Wrap | Cereals containing gluten; Soy; Wheat |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Ice Cream | Jude's Vanilla Ice Cream VG | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Ice Cream | Jude's Salted Caramel VG | Soy; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Ice Cream | Jude's Strawberry Ice CreamVG | Soy; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Ice Cream | Jude's Vanilla Ice Cream VG | Soy; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Ice Cream | Jude's Coconut Ice Cream VG | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Ice Cream | Judes : Mango Crush : Sorbet | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Oreo Cookies & Cream Shake | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Simply Crunchie Milkshake | Milk; Soy; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Frozen : 3 Berry : Smoothie : Berry Go R | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Love Struck Cherry Poppins -30x140g | Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Vanilla power brew | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Cacao & toffee power latte | Oat (gluten containing grain); Halal; Vegan; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Chocolate power brew | Cereals containing gluten; Milk; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Mocha Power Brew | Milk; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Biscoff Power brew | Cereals containing gluten; Milk; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Maple Spiced Latte | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Specials | Toasted Marshmallow Coffee | Milk |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Coffee Caramel Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Fudge Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Chocolate Teaser Tiffin | Barley (gluten containing grain); Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
+| Dol.che Vita | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Bis'toff & White Chocolate Tiffi | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Enterprise | Monday, January 4, 2027 | Cafe Menu | Bakery | Espresso Choc cake GF | Eggs; Milk; Halal; Vegetarian |
 | Enterprise | Monday, January 4, 2027 | Cafe Menu | Bakery | Raspberry & White choc Tray bake | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Vegetarian |
 | Enterprise | Monday, January 4, 2027 | Cafe Menu | Bakery | Citrus Traycake | Vegetarian |
@@ -3257,6 +3346,51 @@ Venues: 18; dishes: 5426
 | Enterprise | Tuesday, January 5, 2027 | Cafe Menu | Sweet Treats | Fudge Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
 | Enterprise | Tuesday, January 5, 2027 | Cafe Menu | Sweet Treats | Chocolate Teaser Tiffin | Barley (gluten containing grain); Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Enterprise | Tuesday, January 5, 2027 | Cafe Menu | Sweet Treats | Bis'toff & White Chocolate Tiffi | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Espresso Choc cake GF | Eggs; Milk; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Raspberry & White choc Tray bake | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Citrus Traycake | Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Raspberry Bakewell | Almonds; Cereals containing gluten; Eggs; Tree Nuts; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Millionaire's Shortbread (GF)-Cafe | Milk; Soy; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Coffee & Walnut Cake | Cereals containing gluten; Eggs; Milk; Tree Nuts; Walnuts; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Double Chocolate Chunk Cookie (VG) | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | LaBo Crumble Tulip Muffin : Blueberry | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Mixed Berry Muffin Vegan | Halal; Vegan; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Triple Chocolate Muffin | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Muffin : Lotus Biscoff | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Bridor Pain au Chocolat | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Bakery | LaBo Croissant : Fully Baked | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Americano : 12oz : Bridge Blossom | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Americano : 8oz : Bridge Blossom | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Cappuccino : 12oz : Bridge Blossom | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Cappuccino : 8oz : Bridge Blossom | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Single espresso | Halal; Vegan; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Latte : 12oz : Bridge Blossom | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Latte : 8oz :Bridge Blossom | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Macchiato : Double : Bridge bloss | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Macchiato :Single : Bridge Blossom | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Mocha : 12oz : Bridge Blossom | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Mocha :8oz : Bridge Blossom | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Flat White : 8oz : Bridge Blossom | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Large Hot Chocolate | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Chai Latte | Milk |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Cheddar Ploughmans Sandwich | Barley (gluten containing grain); Cereals containing gluten; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Roast Chicken Salad Sandwich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Wheat |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Cheddar & Red Onion GF Sandhwhich | Eggs; Milk; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Chicken caesar Gluten free Sandwhich |  |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Chicken Caesar Wrap | Barley (gluten containing grain); Cereals containing gluten; Eggs; Milk; Mustard; Wheat |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Tuna Mayo Sandwich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Fish; Wheat; Halal |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Classic Ham Sandwich | Barley (gluten containing grain); Cereals containing gluten; Wheat |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | BLT Sandwich |  |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | British Ham & Cheese Sandwich | Cereals containing gluten; Eggs; Milk; Wheat |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Cheddar & Red Onion Sandwhich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Prawn Mayo Sandwich | Barley (gluten containing grain); Cereals containing gluten; Crustaceans; Eggs; Oat (gluten containing grain); Shellfish; Wheat; Halal |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Mexican Bean & Avocado Sandwich | Halal; Vegan; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Vegan Falafel & Red Pepper Wrap | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Hoisin Duck Wrap | Cereals containing gluten; Soy; Wheat |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Coffee Caramel Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Fudge Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Chocolate Teaser Tiffin | Barley (gluten containing grain); Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
+| Enterprise | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Bis'toff & White Chocolate Tiffi | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Cafe No.1 at Thames Valley Science Park | Monday, January 4, 2027 | Cafe Menu | Bakery | Espresso Choc cake GF | Eggs; Milk; Halal; Vegetarian |
 | Cafe No.1 at Thames Valley Science Park | Monday, January 4, 2027 | Cafe Menu | Bakery | Raspberry & White choc Tray bake | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Vegetarian |
 | Cafe No.1 at Thames Valley Science Park | Monday, January 4, 2027 | Cafe Menu | Bakery | Citrus Traycake | Vegetarian |
@@ -3347,177 +3481,51 @@ Venues: 18; dishes: 5426
 | Cafe No.1 at Thames Valley Science Park | Tuesday, January 5, 2027 | Cafe Menu | Sweet Treats | Fudge Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
 | Cafe No.1 at Thames Valley Science Park | Tuesday, January 5, 2027 | Cafe Menu | Sweet Treats | Chocolate Teaser Tiffin | Barley (gluten containing grain); Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Cafe No.1 at Thames Valley Science Park | Tuesday, January 5, 2027 | Cafe Menu | Sweet Treats | Bis'toff & White Chocolate Tiffi | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Chicken Thigh on Leek & Pea Fricasse | Milk; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Steak & Barkham Blue Pie | Barley (gluten containing grain); Celery; Cereals containing gluten; Eggs; Fish; Milk; Sulphur Dioxide and Sulphites; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Garden Cottage Pie | Sulphur Dioxide and Sulphites; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Creamy Fish Pie | Celery; Crustaceans; Fish; Milk; Mustard; Shellfish; Sulphur Dioxide and Sulphites; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Seafood Raisukaree Curry | Crustaceans; Fish; Molluscs; Shellfish; Soy; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Murgh Makhani- Butter Chicken Curry | Milk; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Hunan Style Braised Red Tofu | Soy; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Chickpea, Pepper & Kale Rogan Josh | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Catalan Lamb Stew | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Chicken Tagine | Sulphur Dioxide and Sulphites; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | West African Sweet Potato Peanut Stew | Peanuts; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Beetroot, Balsamic Roast Red Onion Tart | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Oxtail & Barley Stew | Barley (gluten containing grain); Cereals containing gluten; Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Slow Cooked Pork Belly Served with Salsa Verde | Mustard; Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Bulgur Wheat Tabbouleh | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Basmati Rice | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Sweet Potato Mash | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Thyme Roasted Baby Potatoes | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Steamed Bok Choi | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Broccolini & Shallots | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Roasted Heritage Carrots | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Roasted Jerusalem Artichokes | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Sauted Kale with Lemon & Garlic | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Roasted Celeriac & Roasted Beets | Celery; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Roasted Sweet Potato & Squash | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Mango Chutney | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Poppadum | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Raitha Plant | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Prawn Crackers | Crustaceans; Shellfish; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Chocolate Quinoa Chia Cake | Soy; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Lemon Drizzle Cake | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Apple & Blackberry Bakewell Tart | Almonds; Cereals containing gluten; Eggs; Milk; Tree Nuts; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Hot Fork | Fresh Fruit Salad | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Starters | Mushroom & White Truffle Pate & Fig Brea | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Starters | Grilled Goats Cheese, Beetroot & Orange | Milk; Mustard; Sulphur Dioxide and Sulphites; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Starters | Potted Hot Smoked Trout & Cucumber | Cereals containing gluten; Fish; Milk; Rye; Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Starters | Rabbit & Chicken Terrine & Fig Bread | Barley (gluten containing grain); Celery; Cereals containing gluten; Milk; Mustard; Rye; Sulphur Dioxide and Sulphites; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Starters | Chestnut, Roasted Butternut Squash Soup | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Starters | Ham Hock & Gruyere Croquettes with Picca | Cereals containing gluten; Eggs; Milk; Mustard; Sulphur Dioxide and Sulphites; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Pizza | Margherita Pizza | Cereals containing gluten; Milk; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Pizza | New Yorker Style Pizza | Cereals containing gluten; Milk; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Pizza | BBQ Chicken Pizza | Cereals containing gluten; Milk; Mustard; Wheat; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Pizza | Plant Feta & Olive Pizza Hospit | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Pizza | Garlic Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Pizza | Garlic Pizza GA | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Pizza | Margherita Pizza GA | Milk; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Pizza | New Yorker Pizza GA | Milk |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Pizza | BBQ Chicken Pizza GA | Milk; Mustard; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Pizza | Plant Feta & Olive Pizza GA | Oat (gluten containing grain); Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Breakfast | Dry Cured Back Bacon Bap | Cereals containing gluten; Soy; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Breakfast | Vegan Sausage Bap | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Breakfast | British Sausage Bap | Cereals containing gluten; Soy; Sulphur Dioxide and Sulphites; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | UoR Beef Burger | Cereals containing gluten; Soy; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Grilled Chicken Breast Burger | Cereals containing gluten; Soy; Wheat; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | UoR Beef Burger GF |  |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Grilled Chicken Breast Burger GF | Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Allotment Burger | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Allotment Burger GA | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Bratwurst Sausage, Fried Onion in a Bun | Cereals containing gluten; Milk; Soy; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Plant Sausage in Finger Roll with Onions | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Garlic Chilli & Lemon King Prawns | Crustaceans; Shellfish; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Halloumi & Squash Zaatar Skewer | Milk; Sesame seeds; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Seared Flat Iron Steak with Chimi Churri | Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Piri Piri Chicken Thigh | Sulphur Dioxide and Sulphites; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | House Slaw | Mustard; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Classic Potato salad | Mustard; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Charred Corn on the Cob | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Caesar Salad VG | Cereals containing gluten; Mustard; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Panzanella Salad | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Fennel, Broad Bean & Pea Salad V | Milk; Mustard; Soy; Sulphur Dioxide and Sulphites; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Gem & Ranch Salad | Milk; Mustard; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Chocolate Quinoa Chia Cake | Soy; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Lemon Drizzle Cake | Cereals containing gluten; Eggs; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Apple & Blackberry Bakewell Tart | Almonds; Cereals containing gluten; Eggs; Milk; Tree Nuts; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | BBQ | Fresh Fruit Salad | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Smoked Chicken, Celeriac Remoulade Croute Canapé | Celery; Cereals containing gluten; Milk; Mustard; Rye; Sulphur Dioxide and Sulphites; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Rolled Fragrant Chicken Mousse with Pickled Cucumber Canapé | Celery; Eggs; Milk; Sulphur Dioxide and Sulphites; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Masala Pulled Chicken & Raitha Slaw | Eggs; Milk; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Rolled Ham Hock, Quince & Basil Canapé | Mustard |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Peppered Beef, Beetroot Chutney Canapé | Cereals containing gluten; Milk; Rye; Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Korean Pulled Beef Cup & Kimchi Canapé | Eggs; Sesame seeds; Soy; Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Hoi Sin Duck Cucumber Cup Canapé | Cereals containing gluten; Sesame seeds; Soy; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Compressed Watermelon & Olive Canapé | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Mushroom Pate on Crisp Fig Bread Canapé | Barley (gluten containing grain); Cereals containing gluten; Rye; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Blue Cheese & Caramelised Tartlet Canapé | Eggs; Milk; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Lentil Hummus, Beets & Za'atar Carrot | Eggs; Sesame seeds; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Tomato, Watermelon & Pesto Brochette Canapé (W) | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Artichoke, Feta & Olive Tapenade Canapé | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Crab Blini Canapé | Cereals containing gluten; Crustaceans; Eggs; Milk; Molluscs; Shellfish; Wheat; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Smoked Salmon & Goats Cheese Canapé | Fish; Milk; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Canapes | Smoked Mackerel & Horseradish Canapé | Cereals containing gluten; Fish; Milk; Rye; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Tortilla Chips with Onion & Sour Cream | Milk; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Roasted Red Pepper Houmous & Crudites | Sesame seeds; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Pork Sausage with Honey & Mustard | Mustard; Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Cheese & Onion Pastry Roll | Cereals containing gluten; Eggs; Milk; Mustard; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Sausage Roll | Barley (gluten containing grain); Cereals containing gluten; Eggs; Fish; Sulphur Dioxide and Sulphites; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Moroccan Chicken Sausage Roll | Cereals containing gluten; Eggs; Sulphur Dioxide and Sulphites; Wheat; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Roasted Mediterranean Vegetable Tart | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Hand Made Falloumi Patties served with Tzatziki | Milk; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Sweet Potato Falafel with Salsa | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Piri Piri Chicken Thigh | Sulphur Dioxide and Sulphites; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Jerusalem Artichoke, Feta & Spinach Tart | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Beetroot, Balsamic Roast Red Onion Tart | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Feta Beet Balls with Pesto Calabrese | Almonds; Cereals containing gluten; Eggs; Milk; Oat (gluten containing grain); Tree Nuts; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Rosemary & Thyme Chicken Sausage Roll | Cereals containing gluten; Eggs; Soy; Wheat; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Pork & Chorizo Sausage Roll | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Carrot, Beetroot & Bean Puff Roll | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Pitta Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Khobez Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Rosemary Focaccia | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Brown Ciabatta Gluten Alternative | Soy |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Buffet Item | Kale Pesto | Milk; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Desserts | Seasonal Crumble with Ice Cream | Almonds; Sulphur Dioxide and Sulphites; Tree Nuts; Walnuts; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Desserts | Greek Yoghurt Pannacotta with Rhubarb | Milk; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Desserts | Spiced Apple & Walnut Tart | Almonds; Cereals containing gluten; Eggs; Milk; Tree Nuts; Walnuts; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Desserts | Chocolate & Marmalade Cheesecake | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Desserts | Espresso Creme Caramel & Pistachio Biscotti | Almonds; Cereals containing gluten; Pistachio; Soy; Tree Nuts; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Mains | Celeriac Steak with Salsa Verde, Sweet Potato Mash & Greens | Celery; Mustard; Soy; Sulphur Dioxide and Sulphites; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Mains | Cauliflower Steak with Hollandaise, Polenta Fries Wilted Greens | Cashew; Soy; Sulphur Dioxide and Sulphites; Tree Nuts; Walnuts; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Mains | Blue Cheese Pithivier on Celeriac Puree | Almonds; Celery; Cereals containing gluten; Soy; Tree Nuts; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Mains | Braised Chicory Tart Tatin, Feta Crumb | Celery; Cereals containing gluten; Eggs; Mustard; Sulphur Dioxide and Sulphites; Tree Nuts; Walnuts; Wheat; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Mains | Buttermilk Chicken Breast & Freekah | Cereals containing gluten; Milk; Wheat; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Mains | Breast Of Duck On Confit Duck Rosti | Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Mains | Pork FIllet, Fennel Fritta & Bean Puree |  |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Mains | Roasted Fillet of Cod, BBQ Leek Hearts | Fish; Hazelnut and Hazelnut Products; Milk; Sulphur Dioxide and Sulphites; Tree Nuts; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Plated Mains | Pan Seared Seabass on Sweet Potato Puree, Sautéed Kale & Creamed Mussels | Crustaceans; Fish; Milk; Molluscs; Shellfish; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Flapjack | Cereals containing gluten; Oat (gluten containing grain); Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Cookie Platter VG | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Coffee & Chocolate Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Blackberry Crumble Traybake | Cereals containing gluten; Eggs; Oat (gluten containing grain); Wheat; Halal; Medium Carbon; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Lemon & Poppy Seed Cake | Almonds; Eggs; Tree Nuts; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Sweet Treats | Fresh Fruit Salad | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Pressed Goats Cheese Focaccia | Cereals containing gluten; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Pressed Smoked Ham Focaccia | Cereals containing gluten; Milk; Mustard; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Tortilla Chips with Onion & Sour Cream | Milk; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Roasted Red Pepper Houmous & Crudites | Sesame seeds; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Pressed Chicken Salad Focaccia | Cereals containing gluten; Wheat; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Pressed Plant Feta & Rocket Focaccia | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Pressed Roasted Veg Focaccia | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Pork Sausage with Honey & Mustard | Mustard; Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Piri Piri Chicken Thigh | Sulphur Dioxide and Sulphites; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Jerusalem Artichoke, Feta & Spinach Tart | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Beetroot, Balsamic Roast Red Onion Tart | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Feta Beet Balls with Pesto Calabrese | Almonds; Cereals containing gluten; Eggs; Milk; Oat (gluten containing grain); Tree Nuts; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Rosemary & Thyme Chicken Sausage Roll | Cereals containing gluten; Eggs; Soy; Wheat; Halal |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Pork & Chorizo Sausage Roll | Cereals containing gluten; Eggs; Milk; Soy; Sulphur Dioxide and Sulphites; Wheat |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Carrot, Beetroot & Bean Puff Roll | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Honey Roast Gammon with Piccalilli | Mustard; Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Wasabi Salmon Balls & Citrus Dipping | Eggs; Fish; Sesame seeds; Soy; Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Confit Duck Salad Honey Miso Dressing | Sesame seeds; Soy; Sulphur Dioxide and Sulphites |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Classic Potato salad | Mustard; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Fresh Garden Salad | Mustard; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Nicoise Salad | Eggs; Mustard; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Autumn Leaf & Apple Salad | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Cayenne Roasted Cauliflower & Kale Salad | Mustard; Sulphur Dioxide and Sulphites; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Crispy Kale & Roots Salad | Halal; Low Carbon Footprint; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Puy Lentil, Quinoa, Lemon & Sumac Salad | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | White Onion & Lams Side Salad | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Roasted Squash & Fennel Pasta Salad | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Pitta Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Khobez Bread | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Rosemary Focaccia | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Pico De Gallo Salsa | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Sun Dried Tomato Hummus | Sesame seeds; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Kale Pesto | Milk; Sulphur Dioxide and Sulphites; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | British Cheese Board | Barley (gluten containing grain); Celery; Cereals containing gluten; Milk; Sesame seeds; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Pecan Blondie | Cereals containing gluten; Eggs; Milk; Pecan nut; Soy; Tree Nuts; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Lunch | Working Lunch | Fresh Fruit Salad | Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Hospitality Events | Pizza | Margherita Pizza | Cereals containing gluten; Milk; Wheat; Halal; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Hospitality Events | Pizza | Plant Feta & Olive Pizza Hospit | Cereals containing gluten; Oat (gluten containing grain); Wheat; Halal; Vegan; Vegetarian |
-| Reading Hospitality & Events | Wednesday, December 30, 2026 | Hospitality Events | Pizza | Plant Feta & Olive Pizza GA | Oat (gluten containing grain); Halal; Vegan; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Espresso Choc cake GF | Eggs; Milk; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Raspberry & White choc Tray bake | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Citrus Traycake | Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Raspberry Bakewell | Almonds; Cereals containing gluten; Eggs; Tree Nuts; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Millionaire's Shortbread (GF)-Cafe | Milk; Soy; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Coffee & Walnut Cake | Cereals containing gluten; Eggs; Milk; Tree Nuts; Walnuts; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Double Chocolate Chunk Cookie (VG) | Cereals containing gluten; Soy; Wheat; Halal; Vegan; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | LaBo Crumble Tulip Muffin : Blueberry | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Mixed Berry Muffin Vegan | Halal; Vegan; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Triple Chocolate Muffin | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Muffin : Lotus Biscoff | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | Bridor Pain au Chocolat | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Bakery | LaBo Croissant : Fully Baked | Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Americano : 12oz : Bridge Blossom | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Americano : 8oz : Bridge Blossom | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Cappuccino : 12oz : Bridge Blossom | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Cappuccino : 8oz : Bridge Blossom | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Single espresso | Halal; Vegan; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Latte : 12oz : Bridge Blossom | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Latte : 8oz :Bridge Blossom | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Macchiato : Double : Bridge bloss | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Macchiato :Single : Bridge Blossom | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Mocha : 12oz : Bridge Blossom | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Mocha :8oz : Bridge Blossom | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Flat White : 8oz : Bridge Blossom | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Large Hot Chocolate | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Hot Drinks | Chai Latte | Milk |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Cheddar Ploughmans Sandwich | Barley (gluten containing grain); Cereals containing gluten; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Roast Chicken Salad Sandwich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Wheat |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Cheddar & Red Onion GF Sandhwhich | Eggs; Milk; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Chicken caesar Gluten free Sandwhich |  |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Individual Items | Chicken Caesar Wrap | Barley (gluten containing grain); Cereals containing gluten; Eggs; Milk; Mustard; Wheat |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Tuna Mayo Sandwich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Fish; Wheat; Halal |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Classic Ham Sandwich | Barley (gluten containing grain); Cereals containing gluten; Wheat |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | BLT Sandwich |  |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | British Ham & Cheese Sandwich | Cereals containing gluten; Eggs; Milk; Wheat |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Cheddar & Red Onion Sandwhich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Milk; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Prawn Mayo Sandwich | Barley (gluten containing grain); Cereals containing gluten; Crustaceans; Eggs; Oat (gluten containing grain); Shellfish; Wheat; Halal |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Mexican Bean & Avocado Sandwich | Halal; Vegan; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Vegan Falafel & Red Pepper Wrap | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sandwiches | Hoisin Duck Wrap | Cereals containing gluten; Soy; Wheat |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Coffee Caramel Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Fudge Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Chocolate Teaser Tiffin | Barley (gluten containing grain); Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
+| Cafe No.1 at Thames Valley Science Park | Wednesday, January 6, 2027 | Cafe Menu | Sweet Treats | Bis'toff & White Chocolate Tiffi | Cereals containing gluten; Milk; Soy; Wheat; Halal; Vegetarian |
 | Reading Hospitality & Events | Thursday, December 31, 2026 | Lunch | Hot Fork | Chicken Thigh on Leek & Pea Fricasse | Milk; Halal |
 | Reading Hospitality & Events | Thursday, December 31, 2026 | Lunch | Hot Fork | Steak & Barkham Blue Pie | Barley (gluten containing grain); Celery; Cereals containing gluten; Eggs; Fish; Milk; Sulphur Dioxide and Sulphites; Wheat |
 | Reading Hospitality & Events | Thursday, December 31, 2026 | Lunch | Hot Fork | Garden Cottage Pie | Sulphur Dioxide and Sulphites; Vegan; Vegetarian |
@@ -5433,3 +5441,22 @@ Venues: 18; dishes: 5426
 | Reading Hospitality & Events | Tuesday, January 5, 2027 | Hospitality Events | Working Lunch | White Onion & Lams Side Salad | Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Tuesday, January 5, 2027 | Hospitality Events | Working Lunch | Roasted Squash & Fennel Pasta Salad | Cereals containing gluten; Wheat; Halal; Vegan; Vegetarian |
 | Reading Hospitality & Events | Tuesday, January 5, 2027 | Hospitality Events | Working Lunch | Pecan Blondie | Cereals containing gluten; Eggs; Milk; Pecan nut; Soy; Tree Nuts; Wheat; Halal; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Cheddar Ploughman's Sandwich | Barley (gluten containing grain); Cereals containing gluten; Milk; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | New York Style Vegan Deli Sandwhich | Barley (gluten containing grain); Cereals containing gluten; Mustard; Oat (gluten containing grain); Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Cheddar & Red Onion GF Sandhwhich | Eggs; Milk; Halal; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Classic Ham Sandwich | Barley (gluten containing grain); Cereals containing gluten; Wheat |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | British Ham & Mature Cheddar Sandwich | Cereals containing gluten; Eggs; Milk; Wheat |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | BLT Sandwich |  |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Chicken caesar Gluten free Sandwhich |  |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Roast Chicken Salad Sandwich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Wheat |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Tuna Mayo Sandwich | Barley (gluten containing grain); Cereals containing gluten; Eggs; Fish; Wheat; Halal |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Classic Cheese Sandwich | Barley (gluten containing grain); Cereals containing gluten; Milk; Wheat; Halal; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Chicken Caesar Wrap | Barley (gluten containing grain); Cereals containing gluten; Eggs; Milk; Mustard; Wheat |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Hoisin Duck Wrap | Cereals containing gluten; Soy; Wheat |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Vegan Falafel & Red Pepper Wrap | Cereals containing gluten; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Individual Items | Vegan Falafel Mezze Salad | Cereals containing gluten; Sesame seeds; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Sweet Treats | Flapjack | Cereals containing gluten; Oat (gluten containing grain); Halal; Vegan; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Sweet Treats | Lemon & Poppy Seed Cake | Almonds; Eggs; Tree Nuts; Halal; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Sweet Treats | Coffee & Chocolate Brownie | Cereals containing gluten; Eggs; Milk; Soy; Wheat; Halal; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Sweet Treats | Blackberry Crumble Traybake | Cereals containing gluten; Eggs; Oat (gluten containing grain); Wheat; Halal; Medium Carbon; Vegetarian |
+| Reading Hospitality & Events | Wednesday, January 6, 2027 | Hospitality Events | Sweet Treats | Cookie Platter | Cereals containing gluten; Oat (gluten containing grain); Soy; Sulphur Dioxide and Sulphites; Wheat; Halal; Vegan; Vegetarian |
