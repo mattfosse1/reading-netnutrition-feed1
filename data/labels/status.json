@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-30T23:45:33.838709+00:00",
-  "lastCheckedUTC": "2026-12-31T00:00:41.182087+00:00",
-  "totalDishEntries": 5426,
-  "withRecentLabels": 4171,
-  "withIngredientsField": 4068,
-  "labelCoveragePercent": 76.87,
+  "menuCapturedAtUTC": "2026-12-31T14:43:37.256229+00:00",
+  "lastCheckedUTC": "2026-12-31T15:43:39.612618+00:00",
+  "totalDishEntries": 5453,
+  "withRecentLabels": 3490,
+  "withIngredientsField": 3409,
+  "labelCoveragePercent": 64.0,
   "byVenue": [
     {
       "venue": "Square",
@@ -15,14 +15,14 @@
     {
       "venue": "Park Eat Food",
       "venueId": "1",
-      "total": 75,
-      "withLabels": 75
+      "total": 60,
+      "withLabels": 60
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
-      "total": 1152,
-      "withLabels": 977
+      "total": 1043,
+      "withLabels": 645
     },
     {
       "venue": "Oh Crumbs Bakery",
@@ -39,13 +39,13 @@
     {
       "venue": "Dairy Bar",
       "venueId": "17",
-      "total": 152,
+      "total": 228,
       "withLabels": 76
     },
     {
       "venue": "Park House",
       "venueId": "12",
-      "total": 92,
+      "total": 138,
       "withLabels": 46
     },
     {
@@ -58,13 +58,13 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 210
+      "withLabels": 175
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
-      "total": 896,
-      "withLabels": 767
+      "total": 895,
+      "withLabels": 639
     },
     {
       "venue": "Greenlands Hospitality and Events",
@@ -81,7 +81,7 @@
     {
       "venue": "Dol.che Vita",
       "venueId": "6",
-      "total": 184,
+      "total": 276,
       "withLabels": 92
     },
     {
@@ -99,39 +99,26 @@
     {
       "venue": "Enterprise",
       "venueId": "9",
-      "total": 90,
+      "total": 135,
       "withLabels": 45
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
-      "total": 90,
+      "total": 135,
       "withLabels": 45
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
-      "total": 2086,
-      "withLabels": 1838
+      "total": 1934,
+      "withLabels": 1667
     }
   ],
   "lastBatch": {
-    "attempted": 349,
-    "newLabels": 337,
-    "errors": [
-      "St Patrick's / -774: ReadTimeout: HTTPSConnectionPool(host='netmenu.cbord.co.uk', port=443): Read timed out. (read timeout=25)",
-      "St Patrick's / -764: RuntimeError: Empty or unrecognised nutrition label",
-      "St Patrick's / -759: RuntimeError: Empty or unrecognised nutrition label",
-      "St Patrick's / -783: RuntimeError: Empty or unrecognised nutrition label",
-      "St Patrick's / -763: RuntimeError: Empty or unrecognised nutrition label",
-      "St Patrick's / -758: RuntimeError: Empty or unrecognised nutrition label",
-      "St Patrick's / -766: RuntimeError: Empty or unrecognised nutrition label",
-      "St Patrick's / -770: RuntimeError: Empty or unrecognised nutrition label",
-      "St Patrick's / -789: RuntimeError: Empty or unrecognised nutrition label",
-      "St Patrick's / -768: RuntimeError: Empty or unrecognised nutrition label",
-      "St Patrick's / -788: RuntimeError: Empty or unrecognised nutrition label",
-      "St Patrick's / -760: RuntimeError: Empty or unrecognised nutrition label"
-    ]
+    "attempted": 350,
+    "newLabels": 350,
+    "errors": []
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
 }
