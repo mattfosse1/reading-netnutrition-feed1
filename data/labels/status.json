@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-30T14:31:05.307840+00:00",
-  "lastCheckedUTC": "2026-12-30T17:59:36.915659+00:00",
+  "menuCapturedAtUTC": "2026-12-30T23:45:33.838709+00:00",
+  "lastCheckedUTC": "2026-12-31T00:00:41.182087+00:00",
   "totalDishEntries": 5426,
-  "withRecentLabels": 3834,
-  "withIngredientsField": 3748,
-  "labelCoveragePercent": 70.66,
+  "withRecentLabels": 4171,
+  "withIngredientsField": 4068,
+  "labelCoveragePercent": 76.87,
   "byVenue": [
     {
       "venue": "Square",
@@ -22,7 +22,7 @@
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 1152,
-      "withLabels": 640
+      "withLabels": 977
     },
     {
       "venue": "Oh Crumbs Bakery",
@@ -116,9 +116,22 @@
     }
   ],
   "lastBatch": {
-    "attempted": 350,
-    "newLabels": 350,
-    "errors": []
+    "attempted": 349,
+    "newLabels": 337,
+    "errors": [
+      "St Patrick's / -774: ReadTimeout: HTTPSConnectionPool(host='netmenu.cbord.co.uk', port=443): Read timed out. (read timeout=25)",
+      "St Patrick's / -764: RuntimeError: Empty or unrecognised nutrition label",
+      "St Patrick's / -759: RuntimeError: Empty or unrecognised nutrition label",
+      "St Patrick's / -783: RuntimeError: Empty or unrecognised nutrition label",
+      "St Patrick's / -763: RuntimeError: Empty or unrecognised nutrition label",
+      "St Patrick's / -758: RuntimeError: Empty or unrecognised nutrition label",
+      "St Patrick's / -766: RuntimeError: Empty or unrecognised nutrition label",
+      "St Patrick's / -770: RuntimeError: Empty or unrecognised nutrition label",
+      "St Patrick's / -789: RuntimeError: Empty or unrecognised nutrition label",
+      "St Patrick's / -768: RuntimeError: Empty or unrecognised nutrition label",
+      "St Patrick's / -788: RuntimeError: Empty or unrecognised nutrition label",
+      "St Patrick's / -760: RuntimeError: Empty or unrecognised nutrition label"
+    ]
   },
   "note": "Labels are public CBORD snapshots. Ingredient and allergen fields are not authoritative for food safety; verify with Dining."
 }
