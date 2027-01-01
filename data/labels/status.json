@@ -1,10 +1,10 @@
 {
-  "menuCapturedAtUTC": "2026-12-31T23:42:55.399417+00:00",
-  "lastCheckedUTC": "2027-01-01T11:48:05.154743+00:00",
-  "totalDishEntries": 5453,
-  "withRecentLabels": 4540,
-  "withIngredientsField": 4419,
-  "labelCoveragePercent": 83.26,
+  "menuCapturedAtUTC": "2027-01-01T15:08:47.149933+00:00",
+  "lastCheckedUTC": "2027-01-01T20:26:07.569286+00:00",
+  "totalDishEntries": 5551,
+  "withRecentLabels": 4055,
+  "withIngredientsField": 3941,
+  "labelCoveragePercent": 73.05,
   "byVenue": [
     {
       "venue": "Square",
@@ -15,14 +15,14 @@
     {
       "venue": "Park Eat Food",
       "venueId": "1",
-      "total": 60,
-      "withLabels": 60
+      "total": 45,
+      "withLabels": 45
     },
     {
       "venue": "St Patrick's",
       "venueId": "16",
-      "total": 1043,
-      "withLabels": 979
+      "total": 1020,
+      "withLabels": 877
     },
     {
       "venue": "Oh Crumbs Bakery",
@@ -39,14 +39,14 @@
     {
       "venue": "Dairy Bar",
       "venueId": "17",
-      "total": 228,
-      "withLabels": 152
+      "total": 304,
+      "withLabels": 228
     },
     {
       "venue": "Park House",
       "venueId": "12",
-      "total": 138,
-      "withLabels": 92
+      "total": 184,
+      "withLabels": 138
     },
     {
       "venue": "Street Food Markets",
@@ -64,7 +64,7 @@
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 895,
-      "withLabels": 768
+      "withLabels": 694
     },
     {
       "venue": "Greenlands Hospitality and Events",
@@ -81,7 +81,7 @@
     {
       "venue": "Dol.che Vita",
       "venueId": "6",
-      "total": 276,
+      "total": 368,
       "withLabels": 184
     },
     {
@@ -99,20 +99,20 @@
     {
       "venue": "Enterprise",
       "venueId": "9",
-      "total": 135,
+      "total": 180,
       "withLabels": 90
     },
     {
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
-      "total": 135,
+      "total": 180,
       "withLabels": 90
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
-      "total": 1934,
-      "withLabels": 1915
+      "total": 1766,
+      "withLabels": 1499
     }
   ],
   "lastBatch": {
