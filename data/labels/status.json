@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2026-12-31T23:42:55.399417+00:00",
-  "lastCheckedUTC": "2027-01-01T03:11:33.569790+00:00",
+  "lastCheckedUTC": "2027-01-01T11:48:05.154743+00:00",
   "totalDishEntries": 5453,
-  "withRecentLabels": 4190,
-  "withIngredientsField": 4078,
-  "labelCoveragePercent": 76.84,
+  "withRecentLabels": 4540,
+  "withIngredientsField": 4419,
+  "labelCoveragePercent": 83.26,
   "byVenue": [
     {
       "venue": "Square",
@@ -22,7 +22,7 @@
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 1043,
-      "withLabels": 900
+      "withLabels": 979
     },
     {
       "venue": "Oh Crumbs Bakery",
@@ -106,13 +106,13 @@
       "venue": "Cafe No.1 at Thames Valley Science Park",
       "venueId": "10",
       "total": 135,
-      "withLabels": 67
+      "withLabels": 90
     },
     {
       "venue": "Reading Hospitality & Events",
       "venueId": "14",
       "total": 1934,
-      "withLabels": 1667
+      "withLabels": 1915
     }
   ],
   "lastBatch": {
