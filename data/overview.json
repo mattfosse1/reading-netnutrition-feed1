@@ -1,21 +1,21 @@
 {
   "source": "https://netmenu.cbord.co.uk/NetNutrition/UniversityofReading",
-  "capturedAtUTC": "2026-12-31T23:42:55.399417+00:00",
+  "capturedAtUTC": "2027-01-01T15:08:47.149933+00:00",
   "status": "success",
   "venuesFound": 18,
-  "menus": 85,
-  "dishEntries": 5453,
-  "uniqueDishes": 1066,
+  "menus": 90,
+  "dishEntries": 5551,
+  "uniqueDishes": 1064,
   "uniqueDishesMethod": "Distinct non-empty displayed dish names, case-insensitive, with whitespace normalised; not confirmed unique recipes.",
   "uniqueRecipesNotMeasured": true,
   "menuDates": [
-    "Thursday, December 31, 2026",
     "Friday, January 1, 2027",
     "Saturday, January 2, 2027",
     "Sunday, January 3, 2027",
     "Monday, January 4, 2027",
     "Tuesday, January 5, 2027",
-    "Wednesday, January 6, 2027"
+    "Wednesday, January 6, 2027",
+    "Thursday, January 7, 2027"
   ],
   "locations": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "name": "Park Eat Food",
-      "menus": 4,
-      "dishEntries": 60
+      "menus": 3,
+      "dishEntries": 45
     },
     {
       "name": "St Patrick's",
-      "menus": 17,
-      "dishEntries": 1043
+      "menus": 16,
+      "dishEntries": 1020
     },
     {
       "name": "Oh Crumbs Bakery",
@@ -45,13 +45,13 @@
     },
     {
       "name": "Dairy Bar",
-      "menus": 9,
-      "dishEntries": 228
+      "menus": 12,
+      "dishEntries": 304
     },
     {
       "name": "Park House",
-      "menus": 3,
-      "dishEntries": 138
+      "menus": 4,
+      "dishEntries": 184
     },
     {
       "name": "Street Food Markets",
@@ -80,8 +80,8 @@
     },
     {
       "name": "Dol.che Vita",
-      "menus": 3,
-      "dishEntries": 276
+      "menus": 4,
+      "dishEntries": 368
     },
     {
       "name": "HBS Cafe (Whiteknights)",
@@ -95,18 +95,18 @@
     },
     {
       "name": "Enterprise",
-      "menus": 3,
-      "dishEntries": 135
+      "menus": 4,
+      "dishEntries": 180
     },
     {
       "name": "Cafe No.1 at Thames Valley Science Park",
-      "menus": 3,
-      "dishEntries": 135
+      "menus": 4,
+      "dishEntries": 180
     },
     {
       "name": "Reading Hospitality & Events",
       "menus": 14,
-      "dishEntries": 1934
+      "dishEntries": 1766
     }
   ],
   "extractionErrors": [],
