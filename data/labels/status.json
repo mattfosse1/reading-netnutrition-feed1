@@ -1,10 +1,10 @@
 {
   "menuCapturedAtUTC": "2027-01-01T23:50:48.091276+00:00",
-  "lastCheckedUTC": "2027-01-02T01:35:12.372517+00:00",
+  "lastCheckedUTC": "2027-01-02T08:25:45.686989+00:00",
   "totalDishEntries": 5551,
-  "withRecentLabels": 4405,
-  "withIngredientsField": 4272,
-  "labelCoveragePercent": 79.36,
+  "withRecentLabels": 4755,
+  "withIngredientsField": 4613,
+  "labelCoveragePercent": 85.66,
   "byVenue": [
     {
       "venue": "Square",
@@ -22,7 +22,7 @@
       "venue": "St Patrick's",
       "venueId": "16",
       "total": 1020,
-      "withLabels": 951
+      "withLabels": 1020
     },
     {
       "venue": "Oh Crumbs Bakery",
@@ -40,13 +40,13 @@
       "venue": "Dairy Bar",
       "venueId": "17",
       "total": 304,
-      "withLabels": 228
+      "withLabels": 304
     },
     {
       "venue": "Park House",
       "venueId": "12",
       "total": 184,
-      "withLabels": 138
+      "withLabels": 184
     },
     {
       "venue": "Street Food Markets",
@@ -58,13 +58,13 @@
       "venue": "Greenlands Bar",
       "venueId": "2",
       "total": 245,
-      "withLabels": 210
+      "withLabels": 245
     },
     {
       "venue": "Greenlands Heyworth",
       "venueId": "3",
       "total": 895,
-      "withLabels": 769
+      "withLabels": 893
     },
     {
       "venue": "Greenlands Hospitality and Events",
